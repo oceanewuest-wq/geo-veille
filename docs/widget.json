@@ -1,86 +1,86 @@
 {
- "genere_le": "2026-11-30T16:32:55+00:00",
+ "genere_le": "2026-12-01T23:30:54+00:00",
  "url": "https://oceanewuest-wq.github.io/geo-veille/",
  "sujets": [
   {
    "emoji": "🕊️",
    "theme": "Politique & Diplomatie",
-   "titre": "Condamnation en appel de Nicolas Sarkozy",
+   "titre": "Extradition vers la France de l'ex-général syrien Bassam al-Hassan",
+   "zone": "Moyen-Orient / Syrie / Liban / France",
+   "resume": "Le Liban a accepté de livrer à la France un ancien haut responsable militaire du régime de Bachar al-Assad, accusé d'implication dans des attaques chimiques en Syrie. Recherché par la justice française pour crimes contre",
+   "source": "© Compte Facebook de la présidence syrienne via AFP · 01/12 21:02"
+  },
+  {
+   "emoji": "🕊️",
+   "theme": "Politique & Diplomatie",
+   "titre": "Sommet diplomatique entre Kim Jong-un et Xi Jinping à Pékin",
+   "zone": "Asie / Chine / Corée du Nord",
+   "resume": "Kim Jong-un s'est rendu en Chine pour afficher sa proximité avec Xi Jinping. La Corée du Nord cherche à consolider son alliance avec Pékin tout en tirant profit de la rivalité geopolitique entre la Chine et les États-Uni",
+   "source": "Le Monde — International · 01/12 18:30"
+  },
+  {
+   "emoji": "🕊️",
+   "theme": "Politique & Diplomatie",
+   "titre": "Accord électoral LFI-Les Écologistes pour la présidentielle 2027",
    "zone": "France",
-   "resume": "L'ex-président français Nicolas Sarkozy a été condamné en appel à cinq ans de prison ferme pour association de malfaiteurs concernant des soupçons de financement libyen pour sa campagne de 2007. Il ne retourne pas immédi",
-   "source": ""
-  },
-  {
-   "emoji": "🕊️",
-   "theme": "Politique & Diplomatie",
-   "titre": "Victoire de la droite et démission de Pedro Sánchez en Espagne",
-   "zone": "Espagne",
-   "resume": "La droite et l'extrême droite ont remporté les élections législatives en Espagne, mettant fin au gouvernement socialiste de Pedro Sánchez. Ce dernier a immédiatement démissionné de la direction de son parti. C'est un bou",
-   "source": ""
-  },
-  {
-   "emoji": "🕊️",
-   "theme": "Politique & Diplomatie",
-   "titre": "Visite d'État de Kim Jong-un en Chine",
-   "zone": "Asie / Corée du Nord / Chine",
-   "resume": "Le dirigeant de la Corée du Nord, Kim Jong-un, se rend en Chine pour une visite officielle de premier plan auprès du président Xi Jinping. Cet événement diplomatique survient peu après des discussions infructueuses avec ",
-   "source": "Le Monde — International · 30/11 11:56"
+   "resume": "LFI et Les Écologistes se sont entendus sur une alliance électorale en vue de 2027 derrière Jean-Luc Mélenchon. En contrepartie, les Verts ont accepté des compromis sur des thèmes diplomatiques majeurs comme le retrait d",
+   "source": "© AFP / Studio graphique, France Médias Monde · 01/12 20:02"
   },
   {
    "emoji": "🛡️",
    "theme": "Conflits & Sécurité",
-   "titre": "Gouvernement d'union en Israël et situation à Gaza",
-   "zone": "Israël / Palestine",
-   "resume": "En Israël, les discussions pour former un gouvernement d'union nationale sont bloquées, tandis que l'ancien chef militaire Gadi Eisenkot promet de neutraliser le Hamas s'il dirige le pays. En parallèle, Israël a accepté ",
-   "source": "Le Monde — International · 30/11 15:16"
+   "titre": "L'ONU dénonce de probables crimes contre l'humanité israéliens au Liban",
+   "zone": "Moyen-Orient / Liban",
+   "resume": "L'ONU accuse formellement Israël d'avoir commis de possibles crimes de guerre et contre l'humanité lors de ses opérations militaires au Liban. L'organisation demande des enquêtes internationales urgentes pour établir les",
+   "source": "France 24 — Moyen-Orient · 01/12 16:55"
   },
   {
    "emoji": "🛡️",
    "theme": "Conflits & Sécurité",
-   "titre": "Fermeture de la frontière estonienne avec la Russie",
-   "zone": "Europe de l'Est / Russie",
-   "resume": "L'Estonie a fermé sa frontière avec la Russie après avoir arrêté de prétendus saboteurs agissant pour le compte de Moscou. Cette mesure illustre la méfiance croissante des pays baltes face à la menace russe et leur volon",
-   "source": ""
-  },
-  {
-   "emoji": "🛡️",
-   "theme": "Conflits & Sécurité",
-   "titre": "Procès et détention de jihadistes français en Irak",
-   "zone": "Moyen-Orient / Irak / Syrie",
-   "resume": "Sept ressortissants français engagés dans le jihad, dont Adrien Guihal, ont été condamnés à la prison à vie par un tribunal en Irak. Ils faisaient partie d'un groupe de 47 prisonniers islamistes transférés depuis la Syri",
-   "source": "Le Monde — International · 30/11 08:38"
-  },
-  {
-   "emoji": "🛡️",
-   "theme": "Conflits & Sécurité",
-   "titre": "Enlèvement d'un ressortissant saoudien au Niger",
-   "zone": "Sahel / Niger",
-   "resume": "Au Niger, un citoyen saoudien a été kidnappé par des hommes armés sur une route sensible de la zone sahélienne. Les analystes soulignent que ces enlèvements relèvent d'un business lucratif mené par des groupes armés pour",
-   "source": ""
+   "titre": "Déclarations de l'OTAN à la Russie sur la guerre en Ukraine",
+   "zone": "Europe / Ukraine / Russie",
+   "resume": "Le chef de l'OTAN a envoyé un message direct au gouvernement russe en rappelant que l'Alliance alliée reste unie et militairement plus puissante que la Russie. Ce rappel ferme intervient alors que les combats de drones e",
+   "source": "Le Monde — International · 01/12 21:44"
   },
   {
    "emoji": "📈",
    "theme": "Économie & Énergie",
-   "titre": "Débats sur le climat et bilan de la COP31 en Turquie",
-   "zone": "Turquie / International",
-   "resume": "La conférence climatique de la COP31 en Turquie s'est soldée par un échec, aucun accord majeur n'ayant été signé. L'opposition politique locale dénonce une gestion inefficace, ce qui relance les inquiétudes sur la capaci",
-   "source": "Le Monde — International · 30/11 11:45"
+   "titre": "Guerre des semi-conducteurs entre les États-Unis et la Chine",
+   "zone": "Amérique du Nord / Asie / Europe",
+   "resume": "Les États-Unis durcissent leur embargo technologique contre la Chine pour freiner l'accès du pays aux puces électroniques avancées. Cette décision met sous pression l'américain Nvidia et le géant néerlandais ASML, essent",
+   "source": "France 24 — Monde · 01/12 23:03"
+  },
+  {
+   "emoji": "📈",
+   "theme": "Économie & Énergie",
+   "titre": "Introduction en Bourse historique de la raffinerie Dangote au Nigeria",
+   "zone": "Afrique / Nigeria",
+   "resume": "La plus grande raffinerie de pétrole d'Afrique a fait une entrée fracassante à la Bourse du Nigeria en levant deux milliards de dollars. L'objectif est de permettre au premier producteur de pétrole brut du continent de r",
+   "source": "France 24 — Monde · 01/12 19:33"
   },
   {
    "emoji": "🎭",
    "theme": "Société",
-   "titre": "Veto présidentiel en Pologne sur l'avortement",
-   "zone": "Pologne",
-   "resume": "Le président de la Pologne, Karol Nawrocki, a officiellement bloqué la loi adoptée en octobre qui cherchait à assouplir les règles encadrant l'avortement. Proche de l'opposition nationaliste, il a empêché cette libéralis",
-   "source": ""
+   "titre": "Témoignages sur les violations des droits dans les prisons israéliennes",
+   "zone": "Moyen-Orient / Israël / Palestine",
+   "resume": "Des prisonniers palestiniens libérés racontent les maltraitances et tortures systématiques subies dans les centres de détention israéliens depuis le début du conflit. Ces déclarations visent à alerter la communauté inter",
+   "source": "Le Monde — International · 01/12 19:00"
   },
   {
    "emoji": "🎭",
    "theme": "Société",
-   "titre": "Impact climatique et migration des forêts",
-   "zone": "Monde / France",
-   "resume": "Les arbres et les forêts migrent naturellement pour s'adapter au climat, mais le réchauffement actuel se produit beaucoup trop vite pour eux. Ce décalage temporel met en péril la pérennité de nombreux écosystèmes végétau",
-   "source": ""
+   "titre": "Alerte aux inondations meurtrières dans le sud de la Californie",
+   "zone": "Amérique du Nord / États-Unis",
+   "resume": "Le sud de la Californie subit des tempêtes et pluies diluviennes torrentielles provoquant des risques majeurs d'inondations à Los Angeles et dans ses environs. Écoles et lieux touristiques ont fermé leurs portes en urgen",
+   "source": "© Mike Blake, Reuters · 01/12 22:49"
+  },
+  {
+   "emoji": "🎭",
+   "theme": "Société",
+   "titre": "Naufrage tragique de bateaux de migrants au large de la Mauritanie",
+   "zone": "Afrique / Mauritanie / Sénégal",
+   "resume": "Au moins cent migrants sont mortes au large de la Mauritanie après le naufrage de leurs embarcations venues du Sénégal. Ce drame rappelle les énormes dangers de la route migratoire maritime vers l'Europe.",
+   "source": "France 24 — Monde · 01/12 21:44"
   }
  ]
 }
