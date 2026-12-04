@@ -1,86 +1,86 @@
 {
- "genere_le": "2026-12-03T04:43:15+00:00",
+ "genere_le": "2026-12-04T05:50:00+00:00",
  "url": "https://oceanewuest-wq.github.io/geo-veille/",
  "sujets": [
   {
    "emoji": "🕊️",
    "theme": "Politique & Diplomatie",
-   "titre": "Tensions politiques autour de la formation d'un gouvernement en Israël",
-   "zone": "Israël / Palestine / Liban",
-   "resume": "En Israël, les opposants à Benyamin Netanyahou tentent de s'allier pour former un nouveau gouvernement, mais manquent encore de soutiens suffisants au Parlement. L'ancien Premier ministre Naftali Bennett a compliqué la t",
-   "source": "France 24 — Moyen-Orient · 02/12 22:46"
+   "titre": "Négociations politiques en Israël sous la conduite de Gadi Eisenkot",
+   "zone": "Moyen-Orient (Israël)",
+   "resume": "La scène politique israélienne cherche à sortir d'une période d'instabilité grâce à de nouvelles tractations pour former un gouvernement. Le dirigeant centriste Gadi Eisenkot a pris le dessus sur son rival Naftali Bennet",
+   "source": "© Ilia Yefimovich, AFP · 03/12 17:29"
   },
   {
    "emoji": "🕊️",
    "theme": "Politique & Diplomatie",
-   "titre": "Rapprochement américano-syrien et aide militaire autorisée",
-   "zone": "Moyen-Orient",
-   "resume": "Les États-Unis ont décidé d'envoyer de l'aide militaire à la Syrie, un an après le renversement de Bachar Al-Assad par le nouveau dirigeant Ahmed Al-Charaa. En parallèle, un ancien général syrien accusé de crimes contre ",
-   "source": "Le Monde — International · 02/12 20:59"
-  },
-  {
-   "emoji": "🕊️",
-   "theme": "Politique & Diplomatie",
-   "titre": "L'Union européenne interdit les applications d'IA de nudité non consentie",
-   "zone": "Europe",
-   "resume": "L'Union européenne a officiellement interdit les applications et logiciels d'intelligence artificielle qui permettent de retirer numériquement les vêtements des personnes sur des photos. Cette décision vise à protéger la",
-   "source": ""
-  },
-  {
-   "emoji": "🕊️",
-   "theme": "Politique & Diplomatie",
-   "titre": "Hausse des tensions diplomatiques entre Washington et la CPI",
-   "zone": "Moyen-Orient",
-   "resume": "Les États-Unis s'opposent fermement à la Cour pénale internationale depuis que celle-ci a émis un mandat d'arrêt contre le Premier ministre israélien Benyamin Netanyahou. Washington tente de discréditer cette instance po",
-   "source": "RFI — Monde · 02/12 17:33"
+   "titre": "Retour à Caracas de l'opposant vénézuélien Edmundo González Urrutia",
+   "zone": "Amérique latine (Venezuela)",
+   "resume": "Après plus de deux ans passés en Espagne pour fuir les poursuites, le principal candidat de l'opposition vénézuélienne de 2024 a fait son retour à Caracas. Il a été accueilli par d'autres figures de l'opposition politiqu",
+   "source": "Le Monde — International · 04/12 04:37"
   },
   {
    "emoji": "🛡️",
    "theme": "Conflits & Sécurité",
-   "titre": "Frappes croisées entre Houthis et Saoudiens",
-   "zone": "Moyen-Orient",
-   "resume": "Des tirs et des frappes ont touché les capitales de l'Arabie saoudite et du Yémen, faisant quatre blessés légers à Riyad. Ce regain de tension entre les Houthis et l'Arabie saoudite montre que la paix dans la région rest",
-   "source": "AP Photo/Baraa Anwer - Baraa Anwer · 03/12 03:18"
+   "titre": "Frappe inédite des Houthis sur le centre de Riyad",
+   "zone": "Moyen-Orient (Arabie saoudite / Yémen)",
+   "resume": "Pour la première fois depuis le début du conflit au Yémen, des débris d'un missile tiré par les rebelles Houthis sont tombés au cœur de la capitale saoudienne, Riyad. Même si l'engin a été détruit en vol par l'armée saou",
+   "source": "© AFP · 03/12 17:03"
+  },
+  {
+   "emoji": "🛡️",
+   "theme": "Conflits & Sécurité",
+   "titre": "L'ONU accuse Israël et le Hezbollah de crimes de guerre au Liban",
+   "zone": "Moyen-Orient (Israël / Liban)",
+   "resume": "Un rapport des Nations unies accuse l'armée israélienne et le mouvement armé Hezbollah d'avoir commis des crimes de guerre lors des violences au Liban. L'ONU pointe particulièrement la destruction totale de plusieurs vil",
+   "source": "Le Monde — International · 03/12 16:30"
+  },
+  {
+   "emoji": "🛡️",
+   "theme": "Conflits & Sécurité",
+   "titre": "Mis en examen en France d'un ex-général syrien impliqué dans des attaques chimiques",
+   "zone": "Moyen-Orient (Syrie / France)",
+   "resume": "Un ancien haut responsable militaire du régime syrien a été extradé du Liban vers la France pour y être traduit en justice. Il est poursuivi pour son rôle dans les attaques à l'arme chimique commises près de Damas en 201",
+   "source": "© Hassan Ammar, AP · 03/12 18:00"
+  },
+  {
+   "emoji": "🛡️",
+   "theme": "Conflits & Sécurité",
+   "titre": "Lutte contre la flotte fantôme russe et tensions diplomatiques croisées",
+   "zone": "Europe (Ukraine / Russie / France)",
+   "resume": "Les pays soutenant l'Ukraine s'organisent à Paris pour interdire aux navires clandestins d'exporter le pétrole russe et de financer la guerre. Dans le même temps, la Russie a convoqué les ambassadeurs français et britann",
+   "source": "Le Monde — International · 04/12 04:00"
   },
   {
    "emoji": "📈",
    "theme": "Économie & Énergie",
-   "titre": "Introduction en Bourse historique pour la raffinerie d'Aliko Dangote",
-   "zone": "Afrique",
-   "resume": "La gigantesque raffinerie d'Aliko Dangote est entrée à la Bourse du Nigeria, battant tous les records historiques du continent. Cette opération financière majeure fait grimper la fortune de son propriétaire à plus de 68 ",
-   "source": "Le Monde — International · 02/12 15:42"
+   "titre": "Conséquences économiques de la crise pétrolière dans le détroit d'Ormuz",
+   "zone": "Moyen-Orient (Détroit d'Ormuz / Iran / Irak)",
+   "resume": "Le détroit d'Ormuz, voie maritime clé par où passe le pétrole de la région, a subi de graves perturbations qui ont bloqué les ventes irakiennes pendant près d'un an. Cette paralysie a fait perdre des dizaines de milliard",
+   "source": "France 24 — Moyen-Orient · 03/12 14:07"
   },
   {
    "emoji": "📈",
    "theme": "Économie & Énergie",
-   "titre": "Affaire Nvidia : révélations au Congrès américain",
-   "zone": "Amérique du Nord",
-   "resume": "Le Congrès américain auditionne des responsables politiques et des dirigeants d'entreprise dans le cadre d'une enquête sur l'entreprise technologique Nvidia. Le ministre américain du Commerce doit notamment s'expliquer s",
-   "source": "Le Monde — International · 03/12 02:59"
+   "titre": "Audition de Jensen Huang au Sénat américain sur la contrebande de puces Nvidia",
+   "zone": "États-Unis / Chine",
+   "resume": "Le patron de l'entreprise Nvidia a dû répondre aux questions embarrassantes des sénateurs américains à Washington. Il a admis que des puces graphiques de dernière génération avaient été envoyées illégalement vers la Chin",
+   "source": "France 24 — Monde · 03/12 18:00"
   },
   {
    "emoji": "🎭",
    "theme": "Société",
-   "titre": "Défilé de mode senior à Bayeux",
-   "zone": "Europe",
-   "resume": "Une maison de retraite de Bayeux a organisé un défilé de mode où des résidents âgés de 74 à 101 ans ont marché sur un tapis rouge. Cet événement festif visait à montrer que l'on peut garder le goût de plaire et de s'appr",
-   "source": "Ouest-France · 02/12 19:28"
+   "titre": "Naufrage tragique d'une pirogue de migrants au départ de Bargny au Sénégal",
+   "zone": "Afrique (Sénégal)",
+   "resume": "Une pirogue transportant près de 400 personnes qui tentaient d'atteindre l'Europe s'est brisée en mer, provoquant un deuil immense dans la ville sénégalaise de Bargny. Plus de 200 passagers sont morts ou portés disparus ",
+   "source": "France 24 — Monde · 03/12 20:04"
   },
   {
    "emoji": "🎭",
    "theme": "Société",
-   "titre": "Déploiement du nouveau traitement préventif du VIH au Rwanda",
-   "zone": "Afrique",
-   "resume": "Le Rwanda commence à utiliser un nouveau traitement révolutionnaire contre le VIH qui ne demande que deux piqûres par an pour protéger du virus. L'Organisation mondiale de la santé applaudit cette avancée, car elle est b",
-   "source": "France 24 — Monde · 02/12 16:56"
-  },
-  {
-   "emoji": "⚽",
-   "theme": "Sport",
-   "titre": "Achraf Hakimi sacré Ballon d'Or africain aux CAF Awards 2026",
-   "zone": "Afrique",
-   "resume": "Le joueur marocain Achraf Hakimi a été élu meilleur joueur africain de l'année lors des CAF Awards au Nigeria, un titre qu'il avait déjà remporté en 2025. Cette récompense salue ses excellentes performances avec le Paris",
-   "source": "© Toyin Adedokun, AFP · 02/12 21:09"
+   "titre": "Rapport critique du Vatican sur le traitement des agressions sexuelles par l'Église",
+   "zone": "Europe (Vatican)",
+   "resume": "Un organe officiel du Vatican vient de diffuser un rapport très sévère sur la gestion des abus sexuels dans l'Église catholique. Le texte regrette que la hiérarchie continue souvent d'ignorer ou de traiter avec retard la",
+   "source": "© Filippo Monteforte, AFP · 03/12 16:47"
   }
  ]
 }
