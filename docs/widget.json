@@ -1,86 +1,86 @@
 {
- "genere_le": "2026-12-04T05:50:00+00:00",
+ "genere_le": "2026-12-05T14:12:34+00:00",
  "url": "https://oceanewuest-wq.github.io/geo-veille/",
  "sujets": [
   {
    "emoji": "🕊️",
    "theme": "Politique & Diplomatie",
-   "titre": "Négociations politiques en Israël sous la conduite de Gadi Eisenkot",
-   "zone": "Moyen-Orient (Israël)",
-   "resume": "La scène politique israélienne cherche à sortir d'une période d'instabilité grâce à de nouvelles tractations pour former un gouvernement. Le dirigeant centriste Gadi Eisenkot a pris le dessus sur son rival Naftali Bennet",
-   "source": "© Ilia Yefimovich, AFP · 03/12 17:29"
+   "titre": "Rôle de médiation du Qatar au Forum de Doha",
+   "zone": "Moyen-Orient / Qatar",
+   "resume": "Le Qatar réunit ce week-end des dirigeants et experts du monde entier pour discuter des conflits majeurs au Moyen-Orient. Grâce à ses relations ouvertes avec presque tous les camps, l'émirat apparaît comme un intermédiai",
+   "source": "RFI — Monde · 05/12 07:46"
   },
   {
    "emoji": "🕊️",
    "theme": "Politique & Diplomatie",
-   "titre": "Retour à Caracas de l'opposant vénézuélien Edmundo González Urrutia",
-   "zone": "Amérique latine (Venezuela)",
-   "resume": "Après plus de deux ans passés en Espagne pour fuir les poursuites, le principal candidat de l'opposition vénézuélienne de 2024 a fait son retour à Caracas. Il a été accueilli par d'autres figures de l'opposition politiqu",
-   "source": "Le Monde — International · 04/12 04:37"
+   "titre": "Bilan de la transition politique en Syrie deux ans après la chute de Bachar el-Assad",
+   "zone": "Moyen-Orient / Syrie",
+   "resume": "Voilà presque deux ans que le régime de Bachar el-Assad s'est effondré en Syrie, laissant place à une nouvelle direction politique. Le pays doit désormais rebâtir ses villes, son économie et réconcilier une population di",
+   "source": "RFI — Monde · 05/12 06:00"
+  },
+  {
+   "emoji": "🕊️",
+   "theme": "Politique & Diplomatie",
+   "titre": "Réforme constitutionnelle en Éthiopie ouvrant la voie à un maintien d'Abiy Ahmed",
+   "zone": "Afrique / Éthiopie",
+   "resume": "Le Parlement d'Éthiopie a voté une modification majeure de la Constitution. Ce texte permet potentiellement au Premier ministre en place de diriger le pays pendant encore treize années. Cette décision suscite de nombreus",
+   "source": "France 24 — Monde · 05/12 10:59"
+  },
+  {
+   "emoji": "🕊️",
+   "theme": "Politique & Diplomatie",
+   "titre": "Élection présidentielle en Gambie sous le poids de l'héritage politique",
+   "zone": "Afrique / Gambie",
+   "resume": "Les habitants de la Gambie ont voté pour choisir leur président dans un scrutin crucial pour le pays. Dix ans après le départ du dictateur Yahya Jammeh, les citoyens s'interrogent toujours sur la justice et les réformes ",
+   "source": "France 24 — Monde · 05/12 10:37"
+  },
+  {
+   "emoji": "🕊️",
+   "theme": "Politique & Diplomatie",
+   "titre": "Nomination de Mike Waltz au poste de porte-parole de la Maison Blanche",
+   "zone": "États-Unis",
+   "resume": "Donald Trump a désigné Mike Waltz comme nouveau porte-parole officiel de la Maison Blanche à partir du 1er janvier. Cet homme politique occupait auparavant le poste d'ambassadeur des États-Unis à l'ONU. C'est lui qui ser",
+   "source": "Le Monde — International · 05/12 04:48"
+  },
+  {
+   "emoji": "🕊️",
+   "theme": "Politique & Diplomatie",
+   "titre": "Réduction des visas touristiques français délivrés aux citoyens russes",
+   "zone": "Europe / France / Russie",
+   "resume": "La France a annoncé qu'elle allait diviser par deux le nombre de visas touristiques accordés aux citoyens russes d'ici deux ans. Le gouvernement s'associe également aux pays baltes pour mieux contrôler les frontières eur",
+   "source": "Le Monde — International · 05/12 13:43"
   },
   {
    "emoji": "🛡️",
    "theme": "Conflits & Sécurité",
-   "titre": "Frappe inédite des Houthis sur le centre de Riyad",
-   "zone": "Moyen-Orient (Arabie saoudite / Yémen)",
-   "resume": "Pour la première fois depuis le début du conflit au Yémen, des débris d'un missile tiré par les rebelles Houthis sont tombés au cœur de la capitale saoudienne, Riyad. Même si l'engin a été détruit en vol par l'armée saou",
-   "source": "© AFP · 03/12 17:03"
+   "titre": "Crash d'un chasseur américain F-16 au large du détroit d'Ormuz",
+   "zone": "Détroit d'Ormuz / Iran",
+   "resume": "Un avion de combat américain F-16 s'est abîmé en mer près de l'Iran, mais son pilote a pu être secouru sain et sauf. Téhéran affirme que l'appareil a été abattu par accident par un autre avion américain, ce que les États",
+   "source": "Le Monde — International · 05/12 08:00"
   },
   {
    "emoji": "🛡️",
    "theme": "Conflits & Sécurité",
-   "titre": "L'ONU accuse Israël et le Hezbollah de crimes de guerre au Liban",
-   "zone": "Moyen-Orient (Israël / Liban)",
-   "resume": "Un rapport des Nations unies accuse l'armée israélienne et le mouvement armé Hezbollah d'avoir commis des crimes de guerre lors des violences au Liban. L'ONU pointe particulièrement la destruction totale de plusieurs vil",
-   "source": "Le Monde — International · 03/12 16:30"
+   "titre": "Multiplication des attaques navales dans le détroit d'Ormuz",
+   "zone": "Détroit d'Ormuz / Moyen-Orient",
+   "resume": "Le trafic des pétroliers et navires de marchandise dans le détroit d'Ormuz subit des attaques de plus en plus fréquentes. Malgré la présence de navires de guerre américains, la zone reste difficile à sécuriser entièremen",
+   "source": "Le Monde — International · 05/12 04:00"
   },
   {
    "emoji": "🛡️",
    "theme": "Conflits & Sécurité",
-   "titre": "Mis en examen en France d'un ex-général syrien impliqué dans des attaques chimiques",
-   "zone": "Moyen-Orient (Syrie / France)",
-   "resume": "Un ancien haut responsable militaire du régime syrien a été extradé du Liban vers la France pour y être traduit en justice. Il est poursuivi pour son rôle dans les attaques à l'arme chimique commises près de Damas en 201",
-   "source": "© Hassan Ammar, AP · 03/12 18:00"
-  },
-  {
-   "emoji": "🛡️",
-   "theme": "Conflits & Sécurité",
-   "titre": "Lutte contre la flotte fantôme russe et tensions diplomatiques croisées",
-   "zone": "Europe (Ukraine / Russie / France)",
-   "resume": "Les pays soutenant l'Ukraine s'organisent à Paris pour interdire aux navires clandestins d'exporter le pétrole russe et de financer la guerre. Dans le même temps, la Russie a convoqué les ambassadeurs français et britann",
-   "source": "Le Monde — International · 04/12 04:00"
+   "titre": "Attaque séparatiste et prise d'otages sur un complexe minier au Balouchistan",
+   "zone": "Pakistan / Baloutchistan",
+   "resume": "Des rebelles séparatistes ont attaqué une importante mine pakistanaise gérée par une entreprise canadienne, faisant plusieurs morts et prenant des employés en otage. Les forces de l'ordre ont dû intervenir pour mettre fi",
+   "source": "Le Monde — International · 05/12 13:00"
   },
   {
    "emoji": "📈",
    "theme": "Économie & Énergie",
-   "titre": "Conséquences économiques de la crise pétrolière dans le détroit d'Ormuz",
-   "zone": "Moyen-Orient (Détroit d'Ormuz / Iran / Irak)",
-   "resume": "Le détroit d'Ormuz, voie maritime clé par où passe le pétrole de la région, a subi de graves perturbations qui ont bloqué les ventes irakiennes pendant près d'un an. Cette paralysie a fait perdre des dizaines de milliard",
-   "source": "France 24 — Moyen-Orient · 03/12 14:07"
-  },
-  {
-   "emoji": "📈",
-   "theme": "Économie & Énergie",
-   "titre": "Audition de Jensen Huang au Sénat américain sur la contrebande de puces Nvidia",
-   "zone": "États-Unis / Chine",
-   "resume": "Le patron de l'entreprise Nvidia a dû répondre aux questions embarrassantes des sénateurs américains à Washington. Il a admis que des puces graphiques de dernière génération avaient été envoyées illégalement vers la Chin",
-   "source": "France 24 — Monde · 03/12 18:00"
-  },
-  {
-   "emoji": "🎭",
-   "theme": "Société",
-   "titre": "Naufrage tragique d'une pirogue de migrants au départ de Bargny au Sénégal",
-   "zone": "Afrique (Sénégal)",
-   "resume": "Une pirogue transportant près de 400 personnes qui tentaient d'atteindre l'Europe s'est brisée en mer, provoquant un deuil immense dans la ville sénégalaise de Bargny. Plus de 200 passagers sont morts ou portés disparus ",
-   "source": "France 24 — Monde · 03/12 20:04"
-  },
-  {
-   "emoji": "🎭",
-   "theme": "Société",
-   "titre": "Rapport critique du Vatican sur le traitement des agressions sexuelles par l'Église",
-   "zone": "Europe (Vatican)",
-   "resume": "Un organe officiel du Vatican vient de diffuser un rapport très sévère sur la gestion des abus sexuels dans l'Église catholique. Le texte regrette que la hiérarchie continue souvent d'ignorer ou de traiter avec retard la",
-   "source": "© Filippo Monteforte, AFP · 03/12 16:47"
+   "titre": "Accord bancaire de 60 milliards de FCFA pour l'électricité au Congo",
+   "zone": "Afrique / Congo",
+   "resume": "Cinq banques congolaises ont débloqué un prêt massif pour moderniser le réseau électrique de la République du Congo. L'objectif est de mettre fin aux fréquentes coupures de courant à Brazzaville et Pointe-Noire. Cette am",
+   "source": "France 24 — Monde · 05/12 10:58"
   }
  ]
 }
