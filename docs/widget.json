@@ -1,86 +1,86 @@
 {
- "genere_le": "2026-12-05T14:12:34+00:00",
+ "genere_le": "2026-12-06T14:29:40+00:00",
  "url": "https://oceanewuest-wq.github.io/geo-veille/",
  "sujets": [
   {
    "emoji": "🕊️",
    "theme": "Politique & Diplomatie",
-   "titre": "Rôle de médiation du Qatar au Forum de Doha",
-   "zone": "Moyen-Orient / Qatar",
-   "resume": "Le Qatar réunit ce week-end des dirigeants et experts du monde entier pour discuter des conflits majeurs au Moyen-Orient. Grâce à ses relations ouvertes avec presque tous les camps, l'émirat apparaît comme un intermédiai",
-   "source": "RFI — Monde · 05/12 07:46"
+   "titre": "Heures décisives pour Gadi Eisenkot et la formation d'un gouvernement israélien",
+   "zone": "Israël",
+   "resume": "Après des semaines de négociations, l'ancien militaire Gadi Eisenkot doit indiquer s'il a réuni assez d'alliés politiques pour former le nouveau gouvernement israélien. S'il n'y parvient pas immédiatement, il devra deman",
+   "source": "© Ilia Yefimovich, AFP · 06/12 11:15"
   },
   {
    "emoji": "🕊️",
    "theme": "Politique & Diplomatie",
-   "titre": "Bilan de la transition politique en Syrie deux ans après la chute de Bachar el-Assad",
-   "zone": "Moyen-Orient / Syrie",
-   "resume": "Voilà presque deux ans que le régime de Bachar el-Assad s'est effondré en Syrie, laissant place à une nouvelle direction politique. Le pays doit désormais rebâtir ses villes, son économie et réconcilier une population di",
-   "source": "RFI — Monde · 05/12 06:00"
+   "titre": "Tensions au Liban face au maintien des manifestations du Hezbollah",
+   "zone": "Liban",
+   "resume": "Le Liban traverse une période de fortes tensions politiques en raison de défilés organisés par le Hezbollah dans plusieurs villes. Le président Joseph Aoun redoute des affrontements et demande le calme, mais l'organisati",
+   "source": "France 24 — Monde · 06/12 11:08"
   },
   {
    "emoji": "🕊️",
    "theme": "Politique & Diplomatie",
-   "titre": "Réforme constitutionnelle en Éthiopie ouvrant la voie à un maintien d'Abiy Ahmed",
-   "zone": "Afrique / Éthiopie",
-   "resume": "Le Parlement d'Éthiopie a voté une modification majeure de la Constitution. Ce texte permet potentiellement au Premier ministre en place de diriger le pays pendant encore treize années. Cette décision suscite de nombreus",
-   "source": "France 24 — Monde · 05/12 10:59"
+   "titre": "Rencontre politique entre Marine Le Pen et Giorgia Meloni à Rome",
+   "zone": "Europe",
+   "resume": "Marine Le Pen a rencontré la cheffe du gouvernement italien Giorgia Meloni en Italie pour discuter d'un rapprochement des droites européennes. Les deux femmes cherchent à coordonner leurs partis au niveau de l'Union euro",
+   "source": "France 24 — Monde · 06/12 11:13"
   },
   {
    "emoji": "🕊️",
    "theme": "Politique & Diplomatie",
-   "titre": "Élection présidentielle en Gambie sous le poids de l'héritage politique",
-   "zone": "Afrique / Gambie",
-   "resume": "Les habitants de la Gambie ont voté pour choisir leur président dans un scrutin crucial pour le pays. Dix ans après le départ du dictateur Yahya Jammeh, les citoyens s'interrogent toujours sur la justice et les réformes ",
-   "source": "France 24 — Monde · 05/12 10:37"
+   "titre": "Scrutin décisif pour l'extrême droite AfD dans la région de Saxe-Anhalt",
+   "zone": "Allemagne",
+   "resume": "En Allemagne, le parti d'extrême droite AfD tente d'élire pour la première fois l'un de ses membres à la tête d'un gouvernement régional, en Saxe-Anhalt. Le candidat Ulrich Siegmund a besoin du soutien des parlementaires",
+   "source": "Le Monde — International · 06/12 13:47"
   },
   {
-   "emoji": "🕊️",
-   "theme": "Politique & Diplomatie",
-   "titre": "Nomination de Mike Waltz au poste de porte-parole de la Maison Blanche",
+   "emoji": "🛡️",
+   "theme": "Conflits & Sécurité",
+   "titre": "Mort de Nafez Sabih, chef militaire du Hamas, dans une frappe à Gaza",
+   "zone": "Israël / Palestine",
+   "resume": "L'armée israélienne a mené une frappe nocturne à Gaza qui a éliminé un haut responsable militaire du Hamas, Nafez Sabih. Israël considère cela comme un coup dur porté au commandement de l'organisation armée. Cet événemen",
+   "source": "Le Monde — International · 06/12 07:32"
+  },
+  {
+   "emoji": "🛡️",
+   "theme": "Conflits & Sécurité",
+   "titre": "Recrudescence des condamnations à mort contre des militantes politiques en Iran",
+   "zone": "Iran",
+   "resume": "En Iran, la justice multiplie les condamnations à la peine capitale contre des femmes accusées d'activités politiques contre le régime. Alors que le pays approche du premier anniversaire des grandes manifestations de 202",
+   "source": "© AP, Vahid Salemi · 06/12 07:41"
+  },
+  {
+   "emoji": "🛡️",
+   "theme": "Conflits & Sécurité",
+   "titre": "Exécution par peloton militaire du condamné Nidal Hasan au Texas",
    "zone": "États-Unis",
-   "resume": "Donald Trump a désigné Mike Waltz comme nouveau porte-parole officiel de la Maison Blanche à partir du 1er janvier. Cet homme politique occupait auparavant le poste d'ambassadeur des États-Unis à l'ONU. C'est lui qui ser",
-   "source": "Le Monde — International · 05/12 04:48"
-  },
-  {
-   "emoji": "🕊️",
-   "theme": "Politique & Diplomatie",
-   "titre": "Réduction des visas touristiques français délivrés aux citoyens russes",
-   "zone": "Europe / France / Russie",
-   "resume": "La France a annoncé qu'elle allait diviser par deux le nombre de visas touristiques accordés aux citoyens russes d'ici deux ans. Le gouvernement s'associe également aux pays baltes pour mieux contrôler les frontières eur",
-   "source": "Le Monde — International · 05/12 13:43"
+   "resume": "L'homme responsable de la fusillade meurtrière sur une base de l'armée américaine en 2009 a été exécuté par un peloton de soldats au Texas. C'est un événement exceptionnel, car l'armée américaine n'avait plus utilisé la ",
+   "source": "France 24 — Monde · 06/12 11:27"
   },
   {
    "emoji": "🛡️",
    "theme": "Conflits & Sécurité",
-   "titre": "Crash d'un chasseur américain F-16 au large du détroit d'Ormuz",
-   "zone": "Détroit d'Ormuz / Iran",
-   "resume": "Un avion de combat américain F-16 s'est abîmé en mer près de l'Iran, mais son pilote a pu être secouru sain et sauf. Téhéran affirme que l'appareil a été abattu par accident par un autre avion américain, ce que les États",
-   "source": "Le Monde — International · 05/12 08:00"
-  },
-  {
-   "emoji": "🛡️",
-   "theme": "Conflits & Sécurité",
-   "titre": "Multiplication des attaques navales dans le détroit d'Ormuz",
-   "zone": "Détroit d'Ormuz / Moyen-Orient",
-   "resume": "Le trafic des pétroliers et navires de marchandise dans le détroit d'Ormuz subit des attaques de plus en plus fréquentes. Malgré la présence de navires de guerre américains, la zone reste difficile à sécuriser entièremen",
-   "source": "Le Monde — International · 05/12 04:00"
-  },
-  {
-   "emoji": "🛡️",
-   "theme": "Conflits & Sécurité",
-   "titre": "Attaque séparatiste et prise d'otages sur un complexe minier au Balouchistan",
-   "zone": "Pakistan / Baloutchistan",
-   "resume": "Des rebelles séparatistes ont attaqué une importante mine pakistanaise gérée par une entreprise canadienne, faisant plusieurs morts et prenant des employés en otage. Les forces de l'ordre ont dû intervenir pour mettre fi",
-   "source": "Le Monde — International · 05/12 13:00"
+   "titre": "Attaque du convoi de l'opposante vénézuélienne María Corina Machado",
+   "zone": "Venezuela",
+   "resume": "Le convoi de María Corina Machado, principale opposante au gouvernement vénézuélien, a été attaqué à coups de pierres lors d'un déplacement politique. Cet événement survient alors qu'elle réclame des élections démocratiq",
+   "source": "France 24 — Monde · 06/12 12:25"
   },
   {
    "emoji": "📈",
    "theme": "Économie & Énergie",
-   "titre": "Accord bancaire de 60 milliards de FCFA pour l'électricité au Congo",
-   "zone": "Afrique / Congo",
-   "resume": "Cinq banques congolaises ont débloqué un prêt massif pour moderniser le réseau électrique de la République du Congo. L'objectif est de mettre fin aux fréquentes coupures de courant à Brazzaville et Pointe-Noire. Cette am",
-   "source": "France 24 — Monde · 05/12 10:58"
+   "titre": "Débats d'experts sur les reformes institutionnelles de la zone euro",
+   "zone": "Zone Euro",
+   "resume": "Des économistes débattent des moyens d'améliorer le fonctionnement de l'euro pour mieux faire face aux crises. Certains estiment que les règles actuelles pèsent trop lourdement sur les services publics, tandis que d'autr",
+   "source": "Le Monde — International · 06/12 11:00"
+  },
+  {
+   "emoji": "🎭",
+   "theme": "Société",
+   "titre": "Féminisation du métier de livreur à scooter face à la crise socio-économique en Égypte",
+   "zone": "Égypte",
+   "resume": "Sous la pression des difficultés financières et de la hausse des prix en Égypte, de plus en plus de femmes deviennent livreuses à scooter dans les rues du Caire. Ce métier dangereux et traditionnellement masculin s'impos",
+   "source": "Le Monde — International · 06/12 11:30"
   }
  ]
 }
