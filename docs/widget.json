@@ -1,86 +1,86 @@
 {
- "genere_le": "2026-12-07T16:35:26+00:00",
+ "genere_le": "2026-12-08T16:11:43+00:00",
  "url": "https://oceanewuest-wq.github.io/geo-veille/",
  "sujets": [
   {
    "emoji": "🕊️",
    "theme": "Politique & Diplomatie",
-   "titre": "Heures décisives pour Gadi Eisenkot et la formation d'un gouvernement israélien",
+   "titre": "Israël : Gadi Eisenkot en négociations avec les ultra-orthodoxes sur la conscription pour former un gouvernement",
    "zone": "Israël",
-   "resume": "Après des semaines de négociations, l'ancien militaire Gadi Eisenkot doit indiquer s'il a réuni assez d'alliés politiques pour former le nouveau gouvernement israélien. S'il n'y parvient pas immédiatement, il devra deman",
-   "source": "© Ilia Yefimovich, AFP · 06/12 11:15"
+   "resume": "Pour réussir à former une coalition gouvernementale, le dirigeant israélien Gadi Eisenkot discute avec un parti ultra-orthodoxe clef. Le principal point de blocage concerne l'obligation ou non pour les jeunes ultra-ortho",
+   "source": "France 24 — Monde · 08/12 15:19"
   },
   {
    "emoji": "🕊️",
    "theme": "Politique & Diplomatie",
-   "titre": "Tensions au Liban face au maintien des manifestations du Hezbollah",
-   "zone": "Liban",
-   "resume": "Le Liban traverse une période de fortes tensions politiques en raison de défilés organisés par le Hezbollah dans plusieurs villes. Le président Joseph Aoun redoute des affrontements et demande le calme, mais l'organisati",
-   "source": "France 24 — Monde · 06/12 11:08"
-  },
-  {
-   "emoji": "🕊️",
-   "theme": "Politique & Diplomatie",
-   "titre": "Rencontre politique entre Marine Le Pen et Giorgia Meloni à Rome",
-   "zone": "Europe",
-   "resume": "Marine Le Pen a rencontré la cheffe du gouvernement italien Giorgia Meloni en Italie pour discuter d'un rapprochement des droites européennes. Les deux femmes cherchent à coordonner leurs partis au niveau de l'Union euro",
-   "source": "France 24 — Monde · 06/12 11:13"
-  },
-  {
-   "emoji": "🕊️",
-   "theme": "Politique & Diplomatie",
-   "titre": "Scrutin décisif pour l'extrême droite AfD dans la région de Saxe-Anhalt",
+   "titre": "Allemagne : l'AfD de Saxe-Anhalt accède pour la première fois à la tête d'un Land depuis 1945",
    "zone": "Allemagne",
-   "resume": "En Allemagne, le parti d'extrême droite AfD tente d'élire pour la première fois l'un de ses membres à la tête d'un gouvernement régional, en Saxe-Anhalt. Le candidat Ulrich Siegmund a besoin du soutien des parlementaires",
-   "source": "Le Monde — International · 06/12 13:47"
+   "resume": "C'est une page politique historique en Allemagne : pour la première fois depuis la Seconde Guerre mondiale, un dirigeant issu du parti d'extrême droite AfD a pris la tête d'un gouvernement régional, à l'issue d'un vote s",
+   "source": "France 24 — Monde · 08/12 15:12"
   },
   {
-   "emoji": "🛡️",
-   "theme": "Conflits & Sécurité",
-   "titre": "Mort de Nafez Sabih, chef militaire du Hamas, dans une frappe à Gaza",
-   "zone": "Israël / Palestine",
-   "resume": "L'armée israélienne a mené une frappe nocturne à Gaza qui a éliminé un haut responsable militaire du Hamas, Nafez Sabih. Israël considère cela comme un coup dur porté au commandement de l'organisation armée. Cet événemen",
-   "source": "Le Monde — International · 06/12 07:32"
+   "emoji": "🕊️",
+   "theme": "Politique & Diplomatie",
+   "titre": "France : le gouvernement engage sa responsabilité par un 49.3 sur le budget de la Sécurité sociale",
+   "zone": "France",
+   "resume": "N'ayant pas trouvé d'accord au Parlement, le gouvernement français a utilisé l'arme constitutionnelle du 49.3 pour faire passer le budget de la Sécurité sociale sans vote. C'est une étape politique délicate qui illustre ",
+   "source": "France 24 — Monde · 08/12 15:47"
   },
   {
-   "emoji": "🛡️",
-   "theme": "Conflits & Sécurité",
-   "titre": "Recrudescence des condamnations à mort contre des militantes politiques en Iran",
-   "zone": "Iran",
-   "resume": "En Iran, la justice multiplie les condamnations à la peine capitale contre des femmes accusées d'activités politiques contre le régime. Alors que le pays approche du premier anniversaire des grandes manifestations de 202",
-   "source": "© AP, Vahid Salemi · 06/12 07:41"
-  },
-  {
-   "emoji": "🛡️",
-   "theme": "Conflits & Sécurité",
-   "titre": "Exécution par peloton militaire du condamné Nidal Hasan au Texas",
+   "emoji": "🕊️",
+   "theme": "Politique & Diplomatie",
+   "titre": "États-Unis : Alexandria Ocasio-Cortez officialise sa candidature au Sénat pour 2028",
    "zone": "États-Unis",
-   "resume": "L'homme responsable de la fusillade meurtrière sur une base de l'armée américaine en 2009 a été exécuté par un peloton de soldats au Texas. C'est un événement exceptionnel, car l'armée américaine n'avait plus utilisé la ",
-   "source": "France 24 — Monde · 06/12 11:27"
+   "resume": "L'élue progressiste américaine Alexandria Ocasio-Cortez s'est portée candidate au Sénat pour le scrutin de 2028. Cette annonce intervient alors que l'actuel sénateur new-yorkais Chuck Schumer a fait savoir qu'il ne se re",
+   "source": "© Aaron Schwartz, Reuters · 08/12 14:40"
   },
   {
    "emoji": "🛡️",
    "theme": "Conflits & Sécurité",
-   "titre": "Attaque du convoi de l'opposante vénézuélienne María Corina Machado",
-   "zone": "Venezuela",
-   "resume": "Le convoi de María Corina Machado, principale opposante au gouvernement vénézuélien, a été attaqué à coups de pierres lors d'un déplacement politique. Cet événement survient alors qu'elle réclame des élections démocratiq",
-   "source": "France 24 — Monde · 06/12 12:25"
+   "titre": "Liban : le président Joseph Aoun maintient le renvoi de l'affaire des explosifs devant la justice d'exception malgré les protestations du Hezbollah",
+   "zone": "Liban",
+   "resume": "Au Liban, le président maintient fermement l'envoi d'une affaire sensible concernant une importante saisie d'explosifs devant un tribunal spécial, malgré la colère et les manifestations des partisans du Hezbollah. Cette ",
+   "source": "Le Monde — International · 08/12 15:46"
+  },
+  {
+   "emoji": "🛡️",
+   "theme": "Conflits & Sécurité",
+   "titre": "Syrie : deux ans après la chute de Bachar al-Assad, défis économiques et célébrations de la liberté",
+   "zone": "Syrie",
+   "resume": "Deux ans après la fin du régime dictatorial de Bachar al-Assad, les Syriens célèbrent leur liberté retrouvée tout en mesurant l'immensité des difficultés économiques et de la reconstruction. Le pays tente de se relever d",
+   "source": "France 24 — Monde · 08/12 15:15"
+  },
+  {
+   "emoji": "🛡️",
+   "theme": "Conflits & Sécurité",
+   "titre": "Pakistan et Afghanistan : escalade militaire après une frappe pakistanaise meurtrière",
+   "zone": "Pakistan / Afghanistan",
+   "resume": "Des frappes aériennes menées par le Pakistan en Afghanistan ont fait de nombreuses victimes, Islamabad affirmant avoir ciblé des bases terroristes en réponse à une attaque de mine. L'Afghanistan dénonce pour sa part la m",
+   "source": "© AFP · 08/12 14:22"
+  },
+  {
+   "emoji": "🛡️",
+   "theme": "Conflits & Sécurité",
+   "titre": "Guerre en Ukraine : une coalition européenne débloque 100 millions d'euros pour les abris civils face aux frappes russes",
+   "zone": "Ukraine",
+   "resume": "Pour aider l'Ukraine face aux bombardements russes qui visent l'eau, le chauffage et l'électricité, plusieurs pays européens ont réuni 100 millions d'euros. Cet argent servira en partie à installer en urgence des abris m",
+   "source": "Le Monde — International · 08/12 13:29"
   },
   {
    "emoji": "📈",
    "theme": "Économie & Énergie",
-   "titre": "Débats d'experts sur les reformes institutionnelles de la zone euro",
-   "zone": "Zone Euro",
-   "resume": "Des économistes débattent des moyens d'améliorer le fonctionnement de l'euro pour mieux faire face aux crises. Certains estiment que les règles actuelles pèsent trop lourdement sur les services publics, tandis que d'autr",
-   "source": "Le Monde — International · 06/12 11:00"
+   "titre": "Union européenne : Bruxelles impose des obligations renforcées aux géants du cloud Amazon et Microsoft",
+   "zone": "Union européenne",
+   "resume": "L'Union européenne renforce la surveillance et les règles imposées à Amazon et Microsoft concernant leurs services d'informatique à distance (le cloud). L'objectif est d'éviter que ces géants américains n'abusent de leur",
+   "source": "Le Monde — International · 08/12 10:02"
   },
   {
    "emoji": "🎭",
    "theme": "Société",
-   "titre": "Féminisation du métier de livreur à scooter face à la crise socio-économique en Égypte",
-   "zone": "Égypte",
-   "resume": "Sous la pression des difficultés financières et de la hausse des prix en Égypte, de plus en plus de femmes deviennent livreuses à scooter dans les rues du Caire. Ce métier dangereux et traditionnellement masculin s'impos",
-   "source": "Le Monde — International · 06/12 11:30"
+   "titre": "Manon Fleury : le parcours engagé de l'ancienne escrimeuse devenue cheffe étoilée",
+   "zone": "France",
+   "resume": "Ancienne championne d'escrime, Manon Fleury a changé de voie pour devenir une cheffe cuisinière récompensée par une étoile Michelin à Paris. À 35 ans, elle porte haut la voix des femmes dans la gastronomie avec son resta",
+   "source": "France 24 — Monde · 08/12 14:38"
   }
  ]
 }
