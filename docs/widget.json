@@ -1,86 +1,86 @@
 {
- "genere_le": "2026-12-09T18:54:10+00:00",
+ "genere_le": "2026-12-10T20:34:59+00:00",
  "url": "https://oceanewuest-wq.github.io/geo-veille/",
  "sujets": [
   {
    "emoji": "🕊️",
    "theme": "Politique & Diplomatie",
-   "titre": "Négociations pour la formation d'un gouvernement par Gadi Eisenkot",
-   "zone": "Moyen-Orient (Israël)",
-   "resume": "L'ancien chef de l'armée israélienne Gadi Eisenkot affirme avoir réuni assez d'alliés pour former un gouvernement et écarter Benjamin Netanyahu du pouvoir. Les députés doivent voter jeudi pour valider ou non cette allian",
-   "source": "France 24 — Moyen-Orient · 09/12 17:08"
+   "titre": "Investiture de Gadi Eisenkot et fin du règne de Benyamin Nétanyahou en Israël",
+   "zone": "Israël / Palestine",
+   "resume": "Israël change de chef de gouvernement après le départ de Benyamin Nétanyahou, remplacé par l'ancien général Gadi Eisenkot. La Knesset, le Parlement israélien, a validé cette nouvelle coalition restreinte dans un contexte",
+   "source": "Le Monde — International · 10/12 20:19"
   },
   {
    "emoji": "🕊️",
    "theme": "Politique & Diplomatie",
-   "titre": "Maintien du cordon sanitaire en Allemagne face au succès de l'AfD",
-   "zone": "Europe (Allemagne)",
-   "resume": "Le chef du gouvernement allemand refuse de s'allier avec l'extrême droite, malgré la victoire de l'AfD dans une région du pays. En Saxe-Anhalt, ce parti vient de prendre la tête du gouvernement local pour la première foi",
-   "source": "Le Monde — International · 09/12 17:35"
+   "titre": "Discours de fin d'année de Vladimir Poutine et posture face aux Européens",
+   "zone": "Russie / Europe",
+   "resume": "Le président russe Vladimir Poutine s'est exprimé devant la presse pour montrer qu'il n'entend pas céder face aux pays occidentaux. Il refuse de fixer une date de fin à la guerre en Ukraine et insiste sur la puissance mi",
+   "source": "France 24 — Monde · 10/12 18:55"
   },
   {
    "emoji": "🕊️",
    "theme": "Politique & Diplomatie",
-   "titre": "Discussions sur l'accueil de diplomates talibans à l'ambassade d'Afghanistan à Paris",
-   "zone": "France / Afghanistan",
-   "resume": "La France discute de la possibilité de laisser des représentants des Talibans s'installer à l'ambassade d'Afghanistan à Paris. En échange, Kaboul accepterait de reprendre ses citoyens expulsés par la France. L'initiative",
-   "source": "France 24 — Monde · 09/12 14:16"
+   "titre": "Offensive de l'AfD contre l'audiovisuel public en Saxe-Anhalt",
+   "zone": "Allemagne / Europe",
+   "resume": "En Allemagne, le parti d'extrême droite AfD, qui vient de prendre la tête d'une région, veut supprimer le financement public des radios et télévisions locales. Ce projet crée une vive polémique sur l'indépendance des méd",
+   "source": "© Markus Schreiber, AP Photo · 10/12 18:41"
+  },
+  {
+   "emoji": "🕊️",
+   "theme": "Politique & Diplomatie",
+   "titre": "Remise du prix Nobel de la paix à Navi Pillay et soutien à la CPI",
+   "zone": "International",
+   "resume": "La lauréate du prix Nobel de la paix, Navi Pillay, a prononcé un discours marquant pour défendre les tribunaux internationaux. Elle a rappelé que personne, pas même les dirigeants des plus grands pays, ne doit échapper a",
+   "source": "Le Monde — International · 10/12 17:47"
   },
   {
    "emoji": "🛡️",
    "theme": "Conflits & Sécurité",
-   "titre": "Attaque houthie contre le Kingdom Centre à Riyad",
-   "zone": "Moyen-Orient (Arabie saoudite / Yémen)",
-   "resume": "Des rebelles Houthis venus du Yémen ont frappé une tour emblématique de la capitale saoudienne, faisant plusieurs blessés. Cet acte montre que le conflit yéménite continue de déborder violemment chez son voisin saoudien.",
-   "source": "France 24 — Moyen-Orient · 09/12 13:26"
+   "titre": "Blocage gouvernemental et manifestations du Hezbollah au Liban",
+   "zone": "Liban / Moyen-Orient",
+   "resume": "Au Liban, le Hezbollah a bloqué les accès au siège du gouvernement à Beyrouth pour empêcher une réunion officielle. Le groupe armé et politique chiite proteste contre la perte de son pouvoir de veto au cabinet libanais. ",
+   "source": "Le Monde — International · 10/12 15:00"
   },
   {
    "emoji": "🛡️",
    "theme": "Conflits & Sécurité",
-   "titre": "Montée des tensions entre le Hezbollah et le gouvernement libanais",
-   "zone": "Moyen-Orient (Liban)",
-   "resume": "Au Liban, l'armée a dû intervenir pour rouvrir des routes bloquées par des militants du Hezbollah. Le groupe armé tente d'imposer son pouvoir face au gouvernement dans une période très instable. Cette situation fait crai",
-   "source": "France 24 — Moyen-Orient · 09/12 14:08"
+   "titre": "Guerre en Ukraine : rééquilibrage sur le front et attaques sur Kiev",
+   "zone": "Ukraine / Russie",
+   "resume": "La guerre en Ukraine se poursuit avec des frappes russes ciblées sur les infrastructures clés de Kiev, pendant que l'armée ukrainienne réorganise ses forces pour reprendre du terrain. Les militaires ukrainiens appliquent",
+   "source": "Le Monde — International · 10/12 20:00"
   },
   {
    "emoji": "🛡️",
    "theme": "Conflits & Sécurité",
-   "titre": "Livraison de chasseurs Mirage à l'Ukraine et pression russe sur Donetsk",
-   "zone": "Europe de l'Est (Ukraine)",
-   "resume": "La France a livré de nouveaux avions de combat et des missiles sol-air à l'Ukraine pour renforcer sa défense. Sur le terrain, l'armée russe concentre la majeure partie de ses attaques pour capturer la région de Donetsk. ",
-   "source": "Le Monde — International · 09/12 17:11"
+   "titre": "Orientations stratégiques d'Emmanuel Macron sur la défense nationale et l'IA",
+   "zone": "France / Europe",
+   "resume": "Le président Emmanuel Macron a prononcé un discours devant les militaires pour demander une modernisation rapide des forces armées françaises grâce à l'intelligence artificielle et la robotique. Il estime que les nouvell",
+   "source": "France 24 — Monde · 10/12 15:58"
   },
   {
    "emoji": "📈",
    "theme": "Économie & Énergie",
-   "titre": "Crise financière majeure dans la municipalité de Johannesburg",
-   "zone": "Afrique (Afrique du Sud)",
-   "resume": "La plus grande ville d'Afrique du Sud se retrouve au bord de la faillite avec seulement quelques jours de réserves d'argent. Le nouveau pouvoir local dénonce une gestion catastrophique des finances publiques. Les habitan",
-   "source": "Le Monde — International · 09/12 18:00"
+   "titre": "Impact des tensions militaires dans le détroit d'Ormuz sur la pêche iranienne",
+   "zone": "Détroit d'Ormuz / Iran",
+   "resume": "Les tensions militaires dans le détroit d'Ormuz perturbent fortement l'activité des pêcheurs iraniens. Le détroit d'Ormuz est un passage maritime stratégique par où transitent le pétrole mondial et une grande partie du c",
+   "source": "France 24 — Monde · 10/12 15:34"
   },
   {
    "emoji": "📈",
    "theme": "Économie & Énergie",
-   "titre": "Présentation de nouvelles mesures de défense commerciale par la Commission européenne",
-   "zone": "Europe (Union européenne)",
-   "resume": "L'Union européenne souhaite se doter d'outils plus fermes pour contrer les menaces et sanctions économiques venues d'autres grands pays. La Commission veut pouvoir réagir plus rapidement pour protéger ses entreprises. C'",
-   "source": "Le Monde — International · 09/12 13:30"
+   "titre": "Plan d'investissement massif de 68 milliards de dollars d'Aliko Dangote en Afrique",
+   "zone": "Afrique",
+   "resume": "Le milliardaire nigérian Aliko Dangote a annoncé un plan d'investissement géant de 68 milliards de dollars dans plusieurs pays africains d'ici 2030. Il s'agit d'un montant record pour des capitaux privés sur le continent",
+   "source": "France 24 — Monde · 10/12 18:44"
   },
   {
    "emoji": "🎭",
    "theme": "Société",
-   "titre": "Progression des décès dus au paludisme selon le rapport mondial de l'OMS",
-   "zone": "Afrique / Monde",
-   "resume": "L'OMS avertit que le nombre de morts du paludisme a de nouveau augmenté l'an dernier sur la planète. L'Afrique reste de loin le continent le plus durement touché par cette maladie transmise par les moustiques. Les spécia",
-   "source": "France 24 — Monde · 09/12 17:48"
-  },
-  {
-   "emoji": "🎭",
-   "theme": "Société",
-   "titre": "Première amende infligée à TikTok en Australie pour non-respect de l'interdiction aux mineurs",
-   "zone": "Australie",
-   "resume": "L'Australie a condamné TikTok à une amende pour n'avoir pas empêché les jeunes de moins de 16 ans d'utiliser l'application. C'est la toute première sanction infligée en vertu d'une nouvelle loi très stricte dans le pays.",
-   "source": "Le Monde — International · 09/12 14:50"
+   "titre": "Victimes et dégradation humanitaire dues aux intempéries à Gaza",
+   "zone": "Israël / Palestine",
+   "resume": "De fortes tempêtes se sont abattues sur Gaza, tuant plusieurs personnes et détruisant des abris de fortune. Après des mois de conflit, les habitants vivent dans une extrême vulnérabilité face aux intempéries hivernales. ",
+   "source": "Le Monde — International · 10/12 18:01"
   }
  ]
 }
