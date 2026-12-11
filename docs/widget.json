@@ -1,86 +1,86 @@
 {
- "genere_le": "2026-12-10T20:34:59+00:00",
+ "genere_le": "2026-12-11T21:44:37+00:00",
  "url": "https://oceanewuest-wq.github.io/geo-veille/",
  "sujets": [
   {
    "emoji": "🕊️",
    "theme": "Politique & Diplomatie",
-   "titre": "Investiture de Gadi Eisenkot et fin du règne de Benyamin Nétanyahou en Israël",
-   "zone": "Israël / Palestine",
-   "resume": "Israël change de chef de gouvernement après le départ de Benyamin Nétanyahou, remplacé par l'ancien général Gadi Eisenkot. La Knesset, le Parlement israélien, a validé cette nouvelle coalition restreinte dans un contexte",
-   "source": "Le Monde — International · 10/12 20:19"
+   "titre": "Investiture de Gadi Eisenkot et éviction de Benjamin Netanyahu en Israël",
+   "zone": "Moyen-Orient / Israël",
+   "resume": "Après près de vingt ans passés au pouvoir, Benjamin Netanyahu a été écarté au profit de l'ancien militaire Gadi Eisenkot, qui prend la tête du gouvernement israélien. Pour y parvenir, il a rassemblé une alliance très inh",
+   "source": "France 24 — Moyen-Orient · 11/12 17:31"
   },
   {
    "emoji": "🕊️",
    "theme": "Politique & Diplomatie",
-   "titre": "Discours de fin d'année de Vladimir Poutine et posture face aux Européens",
-   "zone": "Russie / Europe",
-   "resume": "Le président russe Vladimir Poutine s'est exprimé devant la presse pour montrer qu'il n'entend pas céder face aux pays occidentaux. Il refuse de fixer une date de fin à la guerre en Ukraine et insiste sur la puissance mi",
-   "source": "France 24 — Monde · 10/12 18:55"
-  },
-  {
-   "emoji": "🕊️",
-   "theme": "Politique & Diplomatie",
-   "titre": "Offensive de l'AfD contre l'audiovisuel public en Saxe-Anhalt",
-   "zone": "Allemagne / Europe",
-   "resume": "En Allemagne, le parti d'extrême droite AfD, qui vient de prendre la tête d'une région, veut supprimer le financement public des radios et télévisions locales. Ce projet crée une vive polémique sur l'indépendance des méd",
-   "source": "© Markus Schreiber, AP Photo · 10/12 18:41"
-  },
-  {
-   "emoji": "🕊️",
-   "theme": "Politique & Diplomatie",
-   "titre": "Remise du prix Nobel de la paix à Navi Pillay et soutien à la CPI",
-   "zone": "International",
-   "resume": "La lauréate du prix Nobel de la paix, Navi Pillay, a prononcé un discours marquant pour défendre les tribunaux internationaux. Elle a rappelé que personne, pas même les dirigeants des plus grands pays, ne doit échapper a",
-   "source": "Le Monde — International · 10/12 17:47"
+   "titre": "Succession contestée à l'ONU et appui français à la candidate émiratie",
+   "zone": "Moyen-Orient / International",
+   "resume": "Le chef de l'ONU, Antonio Guterres, quitte bientôt ses fonctions, et les grandes puissances ne s'entendent pas sur son successeur. La France d'Emmanuel Macron a choisi de soutenir discrètement la candidate des Émirats ar",
+   "source": "Le Monde — International · 11/12 17:20"
   },
   {
    "emoji": "🛡️",
    "theme": "Conflits & Sécurité",
-   "titre": "Blocage gouvernemental et manifestations du Hezbollah au Liban",
-   "zone": "Liban / Moyen-Orient",
-   "resume": "Au Liban, le Hezbollah a bloqué les accès au siège du gouvernement à Beyrouth pour empêcher une réunion officielle. Le groupe armé et politique chiite proteste contre la perte de son pouvoir de veto au cabinet libanais. ",
-   "source": "Le Monde — International · 10/12 15:00"
+   "titre": "Poursuite des frappes israéliennes dans la bande de Gaza",
+   "zone": "Moyen-Orient / Palestine",
+   "resume": "Même si le gouvernement israélien vient de changer de dirigeant, l'armée a continué de bombarder la bande de Gaza, faisant au moins dix morts vendredi. L'armée affirme avoir visé des membres du mouvement armé Hamas dans ",
+   "source": "Le Monde — International · 11/12 17:37"
   },
   {
    "emoji": "🛡️",
    "theme": "Conflits & Sécurité",
-   "titre": "Guerre en Ukraine : rééquilibrage sur le front et attaques sur Kiev",
+   "titre": "Annonce de trêves temporaires pour les fêtes en Ukraine par Donald Trump",
    "zone": "Ukraine / Russie",
-   "resume": "La guerre en Ukraine se poursuit avec des frappes russes ciblées sur les infrastructures clés de Kiev, pendant que l'armée ukrainienne réorganise ses forces pour reprendre du terrain. Les militaires ukrainiens appliquent",
-   "source": "Le Monde — International · 10/12 20:00"
+   "resume": "Donald Trump a affirmé avoir obtenu de la Russie deux courtes trêves de combat pendant les fêtes du Nouvel An et du Noël orthodoxe en Ukraine. Pour le moment, aucun accord formel ou vérifiable n'a été confirmé sur le ter",
+   "source": "Le Monde — International · 11/12 17:54"
   },
   {
    "emoji": "🛡️",
    "theme": "Conflits & Sécurité",
-   "titre": "Orientations stratégiques d'Emmanuel Macron sur la défense nationale et l'IA",
-   "zone": "France / Europe",
-   "resume": "Le président Emmanuel Macron a prononcé un discours devant les militaires pour demander une modernisation rapide des forces armées françaises grâce à l'intelligence artificielle et la robotique. Il estime que les nouvell",
-   "source": "France 24 — Monde · 10/12 15:58"
+   "titre": "Attentat à la voiture piégée contre des officiers de l'armée à Kiev",
+   "zone": "Ukraine",
+   "resume": "Une voiture piégée a explosé en plein centre de la capitale ukrainienne, tuant quatre militaires de haut rang, dont un général. Les services de sécurité ukrainiens accusent la Russie d'être derrière cet assassinat ciblé.",
+   "source": "Le Monde — International · 11/12 18:32"
+  },
+  {
+   "emoji": "🛡️",
+   "theme": "Conflits & Sécurité",
+   "titre": "Vague inédite de cyberattaques amplifiées par l'intelligence artificielle en Australie",
+   "zone": "Asie-Pacifique / Australie",
+   "resume": "L'Australie fait face à une attaque informatique de grande ampleur qui bloque plusieurs services publics et privés. Les pirates utilisent pour la première fois l'intelligence artificielle pour déceler automatiquement les",
+   "source": "© Dado Ruvic, Reuters · 11/12 20:37"
   },
   {
    "emoji": "📈",
    "theme": "Économie & Énergie",
-   "titre": "Impact des tensions militaires dans le détroit d'Ormuz sur la pêche iranienne",
-   "zone": "Détroit d'Ormuz / Iran",
-   "resume": "Les tensions militaires dans le détroit d'Ormuz perturbent fortement l'activité des pêcheurs iraniens. Le détroit d'Ormuz est un passage maritime stratégique par où transitent le pétrole mondial et une grande partie du c",
-   "source": "France 24 — Monde · 10/12 15:34"
+   "titre": "Crise énergétique aiguë et fermetures administratives en Iran",
+   "zone": "Moyen-Orient / Iran",
+   "resume": "L'Iran, pourtant l'un des pays les plus riches du monde en gaz, n'arrive plus à chauffer sa population et doit fermer des écoles et des administrations. Les sanctions internationales et le manque d'investissements ont vi",
+   "source": "Le Monde — International · 11/12 17:30"
   },
   {
    "emoji": "📈",
    "theme": "Économie & Énergie",
-   "titre": "Plan d'investissement massif de 68 milliards de dollars d'Aliko Dangote en Afrique",
-   "zone": "Afrique",
-   "resume": "Le milliardaire nigérian Aliko Dangote a annoncé un plan d'investissement géant de 68 milliards de dollars dans plusieurs pays africains d'ici 2030. Il s'agit d'un montant record pour des capitaux privés sur le continent",
-   "source": "France 24 — Monde · 10/12 18:44"
+   "titre": "Tractations budgétaires difficiles au sein de l'Union européenne",
+   "zone": "Europe / Union européenne",
+   "resume": "Les pays européens n'arrivent pas à s'entendre sur le budget commun de l'Union pour les prochaines années, qui s'élève à 2 000 milliards d'euros. Les pays du Nord, adeptes d'une grande rigueur financière (les « frugaux »",
+   "source": "Le Monde — International · 11/12 19:15"
   },
   {
    "emoji": "🎭",
    "theme": "Société",
-   "titre": "Victimes et dégradation humanitaire dues aux intempéries à Gaza",
-   "zone": "Israël / Palestine",
-   "resume": "De fortes tempêtes se sont abattues sur Gaza, tuant plusieurs personnes et détruisant des abris de fortune. Après des mois de conflit, les habitants vivent dans une extrême vulnérabilité face aux intempéries hivernales. ",
-   "source": "Le Monde — International · 10/12 18:01"
+   "titre": "Crise du logement et urgence sociale dans la péninsule ibérique",
+   "zone": "Europe du Sud",
+   "resume": "À Lisbonne ou à Madrid, se loger est devenu presque impossible pour les jeunes, qui doivent souvent dépenser 80 % de leur salaire pour un loyer. En dix ans, l'explosion du tourisme et le manque de logements neufs ont fai",
+   "source": "Le Monde — International · 11/12 18:00"
+  },
+  {
+   "emoji": "🎭",
+   "theme": "Société",
+   "titre": "Fusillade mortelle au centre islamique de Milwaukee aux États-Unis",
+   "zone": "Amérique du Nord / États-Unis",
+   "resume": "Une attaque armée a touché une mosquée de Milwaukee, dans le nord des États-Unis, faisant deux morts, dont le tireur lui-même, et un blessé. La police et le FBI mènent l'enquête pour comprendre les motifs de cette agress",
+   "source": "© Bryan Olin Dozier, AFP · 11/12 20:27"
   }
  ]
 }
