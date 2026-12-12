@@ -1,86 +1,86 @@
 {
- "genere_le": "2026-12-11T21:44:37+00:00",
+ "genere_le": "2026-12-12T20:24:35+00:00",
  "url": "https://oceanewuest-wq.github.io/geo-veille/",
  "sujets": [
   {
    "emoji": "🕊️",
    "theme": "Politique & Diplomatie",
-   "titre": "Investiture de Gadi Eisenkot et éviction de Benjamin Netanyahu en Israël",
-   "zone": "Moyen-Orient / Israël",
-   "resume": "Après près de vingt ans passés au pouvoir, Benjamin Netanyahu a été écarté au profit de l'ancien militaire Gadi Eisenkot, qui prend la tête du gouvernement israélien. Pour y parvenir, il a rassemblé une alliance très inh",
-   "source": "France 24 — Moyen-Orient · 11/12 17:31"
+   "titre": "Retour d'exil de Carles Puigdemont et tensions politiques en Espagne",
+   "zone": "Europe occidentale / Espagne",
+   "resume": "Figure emblématique de la tentative de sécession catalane de 2017, Carles Puigdemont est rentré en Espagne après neuf ans d'exil en Belgique. Il souhaite relancer la cause souverainiste, mais la Catalogne a changé et les",
+   "source": "Le Monde — International · 12/12 18:33"
   },
   {
    "emoji": "🕊️",
    "theme": "Politique & Diplomatie",
-   "titre": "Succession contestée à l'ONU et appui français à la candidate émiratie",
-   "zone": "Moyen-Orient / International",
-   "resume": "Le chef de l'ONU, Antonio Guterres, quitte bientôt ses fonctions, et les grandes puissances ne s'entendent pas sur son successeur. La France d'Emmanuel Macron a choisi de soutenir discrètement la candidate des Émirats ar",
-   "source": "Le Monde — International · 11/12 17:20"
+   "titre": "Démission du Premier ministre belge Bart De Wever face à l'impasse budgétaire",
+   "zone": "Europe occidentale / Belgique",
+   "resume": "Le chef du gouvernement belge, le nationaliste flamand Bart De Wever, a démissionné après l'échec des discussions budgétaires au sein de sa coalition. Les partis au pouvoir n'ont pas réussi à s'accorder sur les hausses d",
+   "source": "© Remo Casilli, Reuters · 12/12 14:59"
+  },
+  {
+   "emoji": "🕊️",
+   "theme": "Politique & Diplomatie",
+   "titre": "Manifestations massives en Allemagne après l'accession de l'AfD au pouvoir régional",
+   "zone": "Europe occidentale / Allemagne",
+   "resume": "Pour la première fois, un dirigeant issu du parti d'extrême droite AfD a pris la tête d'un gouvernement régional en Saxe-Anhalt, déclenchant de vastes manifestations. Son programme prône l'expulsion accrue d'étrangers et",
+   "source": "Le Monde — International · 12/12 18:02"
   },
   {
    "emoji": "🛡️",
    "theme": "Conflits & Sécurité",
-   "titre": "Poursuite des frappes israéliennes dans la bande de Gaza",
-   "zone": "Moyen-Orient / Palestine",
-   "resume": "Même si le gouvernement israélien vient de changer de dirigeant, l'armée a continué de bombarder la bande de Gaza, faisant au moins dix morts vendredi. L'armée affirme avoir visé des membres du mouvement armé Hamas dans ",
-   "source": "Le Monde — International · 11/12 17:37"
+   "titre": "Transition politique en Israël et poursuite des frappes sur Gaza",
+   "zone": "Israël / Palestine",
+   "resume": "Après le départ de Benyamin Nétanyahou, le nouveau chef du gouvernement israélien Gadi Eisenkot tente d'afficher une ligne ferme contre les violences de colons en Cisjordanie. Cependant, les bombardements meurtriers cont",
+   "source": "France 24 — Monde · 12/12 15:01"
   },
   {
    "emoji": "🛡️",
    "theme": "Conflits & Sécurité",
-   "titre": "Annonce de trêves temporaires pour les fêtes en Ukraine par Donald Trump",
-   "zone": "Ukraine / Russie",
-   "resume": "Donald Trump a affirmé avoir obtenu de la Russie deux courtes trêves de combat pendant les fêtes du Nouvel An et du Noël orthodoxe en Ukraine. Pour le moment, aucun accord formel ou vérifiable n'a été confirmé sur le ter",
-   "source": "Le Monde — International · 11/12 17:54"
+   "titre": "Bombardement meurtrier d'un centre pénitentiaire au Yémen",
+   "zone": "Yémen / Péninsule arabique",
+   "resume": "Une prison a été frappée au Yémen, causant la mort de dizaines de détenus selon les autorités houthistes qui contrôlent Sanaa. La capitale a également essuyé des explosions dues à des missiles. Ce nouveau drame illustre ",
+   "source": "Le Monde — International · 12/12 12:39"
   },
   {
    "emoji": "🛡️",
    "theme": "Conflits & Sécurité",
-   "titre": "Attentat à la voiture piégée contre des officiers de l'armée à Kiev",
-   "zone": "Ukraine",
-   "resume": "Une voiture piégée a explosé en plein centre de la capitale ukrainienne, tuant quatre militaires de haut rang, dont un général. Les services de sécurité ukrainiens accusent la Russie d'être derrière cet assassinat ciblé.",
-   "source": "Le Monde — International · 11/12 18:32"
+   "titre": "Catastrophe industrielle meurtrière dans une usine d'armement en Serbie",
+   "zone": "Balkans / Serbie",
+   "resume": "Une usine de munitions et d'explosifs située près de Belgrade a sauté dans la nuit, faisant 11 morts et plus de 1 600 blessés. Le gouvernement serbe prend l'affaire très au sérieux et n'exclut aucune piste, y compris cel",
+   "source": "Le Monde — International · 12/12 14:33"
   },
   {
    "emoji": "🛡️",
    "theme": "Conflits & Sécurité",
-   "titre": "Vague inédite de cyberattaques amplifiées par l'intelligence artificielle en Australie",
-   "zone": "Asie-Pacifique / Australie",
-   "resume": "L'Australie fait face à une attaque informatique de grande ampleur qui bloque plusieurs services publics et privés. Les pirates utilisent pour la première fois l'intelligence artificielle pour déceler automatiquement les",
-   "source": "© Dado Ruvic, Reuters · 11/12 20:37"
+   "titre": "Frappes russes massives sur les infrastructures ukrainiennes à Zaporijia",
+   "zone": "Ukraine / Europe de l'Est",
+   "resume": "Des bombardements russes particulièrement sanglants ont touché des transports en commun à Zaporijia, tuant au moins 27 civils. Cette attaque survient à un moment paradoxal où des rumeurs de négociations en vue d'une paus",
+   "source": "Le Monde — International · 12/12 19:18"
+  },
+  {
+   "emoji": "🛡️",
+   "theme": "Conflits & Sécurité",
+   "titre": "Enquête de Human Rights Watch sur de possibles crimes de guerre au Tigré",
+   "zone": "Afrique de l'Est / Éthiopie",
+   "resume": "L'ONG Human Rights Watch accuse l'armée éthiopienne d'avoir mené des frappes aériennes indiscriminées au Tigré, entraînant des pertes civiles majeures. Ces actes pourraient être qualifiés de crimes de guerre devant la ju",
+   "source": "France 24 — Monde · 12/12 17:27"
   },
   {
    "emoji": "📈",
    "theme": "Économie & Énergie",
-   "titre": "Crise énergétique aiguë et fermetures administratives en Iran",
-   "zone": "Moyen-Orient / Iran",
-   "resume": "L'Iran, pourtant l'un des pays les plus riches du monde en gaz, n'arrive plus à chauffer sa population et doit fermer des écoles et des administrations. Les sanctions internationales et le manque d'investissements ont vi",
-   "source": "Le Monde — International · 11/12 17:30"
+   "titre": "Émission de Panda bonds : le Brésil renforce ses liens financiers avec Pékin",
+   "zone": "Amérique latine / Brésil",
+   "resume": "Le Brésil a choisi d'emprunter directement sur le marché chinois en yuans plutôt qu'en dollars pour financer sa dette. Le président Lula cherche à limiter la dépendance de l'économie brésilienne vis-à-vis des États-Unis.",
+   "source": "Le Monde — International · 12/12 16:30"
   },
   {
    "emoji": "📈",
    "theme": "Économie & Énergie",
-   "titre": "Tractations budgétaires difficiles au sein de l'Union européenne",
-   "zone": "Europe / Union européenne",
-   "resume": "Les pays européens n'arrivent pas à s'entendre sur le budget commun de l'Union pour les prochaines années, qui s'élève à 2 000 milliards d'euros. Les pays du Nord, adeptes d'une grande rigueur financière (les « frugaux »",
-   "source": "Le Monde — International · 11/12 19:15"
-  },
-  {
-   "emoji": "🎭",
-   "theme": "Société",
-   "titre": "Crise du logement et urgence sociale dans la péninsule ibérique",
-   "zone": "Europe du Sud",
-   "resume": "À Lisbonne ou à Madrid, se loger est devenu presque impossible pour les jeunes, qui doivent souvent dépenser 80 % de leur salaire pour un loyer. En dix ans, l'explosion du tourisme et le manque de logements neufs ont fai",
-   "source": "Le Monde — International · 11/12 18:00"
-  },
-  {
-   "emoji": "🎭",
-   "theme": "Société",
-   "titre": "Fusillade mortelle au centre islamique de Milwaukee aux États-Unis",
-   "zone": "Amérique du Nord / États-Unis",
-   "resume": "Une attaque armée a touché une mosquée de Milwaukee, dans le nord des États-Unis, faisant deux morts, dont le tireur lui-même, et un blessé. La police et le FBI mènent l'enquête pour comprendre les motifs de cette agress",
-   "source": "© Bryan Olin Dozier, AFP · 11/12 20:27"
+   "titre": "Chute du président du Paraguay après la défaillance de Ueno Bank",
+   "zone": "Amérique du Sud / Paraguay",
+   "resume": "Un grave scandale financier autour d'une banque en ligne a coûté son poste au président du Paraguay, Santiago Peña, destitué par le Parlement. L'affaire mêle malversations et financements suspects. Même si le président a",
+   "source": "Le Monde — International · 12/12 17:47"
   }
  ]
 }
