@@ -1,86 +1,86 @@
 {
- "genere_le": "2026-12-12T20:24:35+00:00",
+ "genere_le": "2026-12-13T19:48:29+00:00",
  "url": "https://oceanewuest-wq.github.io/geo-veille/",
  "sujets": [
   {
    "emoji": "🕊️",
    "theme": "Politique & Diplomatie",
-   "titre": "Retour d'exil de Carles Puigdemont et tensions politiques en Espagne",
-   "zone": "Europe occidentale / Espagne",
-   "resume": "Figure emblématique de la tentative de sécession catalane de 2017, Carles Puigdemont est rentré en Espagne après neuf ans d'exil en Belgique. Il souhaite relancer la cause souverainiste, mais la Catalogne a changé et les",
-   "source": "Le Monde — International · 12/12 18:33"
-  },
-  {
-   "emoji": "🕊️",
-   "theme": "Politique & Diplomatie",
-   "titre": "Démission du Premier ministre belge Bart De Wever face à l'impasse budgétaire",
-   "zone": "Europe occidentale / Belgique",
-   "resume": "Le chef du gouvernement belge, le nationaliste flamand Bart De Wever, a démissionné après l'échec des discussions budgétaires au sein de sa coalition. Les partis au pouvoir n'ont pas réussi à s'accorder sur les hausses d",
-   "source": "© Remo Casilli, Reuters · 12/12 14:59"
-  },
-  {
-   "emoji": "🕊️",
-   "theme": "Politique & Diplomatie",
-   "titre": "Manifestations massives en Allemagne après l'accession de l'AfD au pouvoir régional",
-   "zone": "Europe occidentale / Allemagne",
-   "resume": "Pour la première fois, un dirigeant issu du parti d'extrême droite AfD a pris la tête d'un gouvernement régional en Saxe-Anhalt, déclenchant de vastes manifestations. Son programme prône l'expulsion accrue d'étrangers et",
-   "source": "Le Monde — International · 12/12 18:02"
-  },
-  {
-   "emoji": "🛡️",
-   "theme": "Conflits & Sécurité",
-   "titre": "Transition politique en Israël et poursuite des frappes sur Gaza",
+   "titre": "Inflexion diplomatique israélienne sous le gouvernement Eisenkot",
    "zone": "Israël / Palestine",
-   "resume": "Après le départ de Benyamin Nétanyahou, le nouveau chef du gouvernement israélien Gadi Eisenkot tente d'afficher une ligne ferme contre les violences de colons en Cisjordanie. Cependant, les bombardements meurtriers cont",
-   "source": "France 24 — Monde · 12/12 15:01"
+   "resume": "Après le départ de Benyamin Nétanyahou, la diplomatie israélienne change radicalement de ton. Le nouveau ministre des Affaires étrangères, Yaïr Lapid, reconnaît publiquement la catastrophe humanitaire à Gaza et dénonce l",
+   "source": "Le Monde — International · 13/12 19:36"
+  },
+  {
+   "emoji": "🕊️",
+   "theme": "Politique & Diplomatie",
+   "titre": "La prudence stratégique de la diplomatie chinoise au Moyen-Orient",
+   "zone": "Moyen-Orient / Chine",
+   "resume": "Bien que la Chine achète beaucoup de pétrole au Moyen-Orient et y multiplie les affaires, elle refuse de jouer les médiateurs engagés ou les gendarmes régionaux. Pékin préfère critiquer les États-Unis sans proposer de so",
+   "source": "Le Monde — International · 13/12 09:54"
+  },
+  {
+   "emoji": "🕊️",
+   "theme": "Politique & Diplomatie",
+   "titre": "Ouverture du sommet du G20 à Miami et pourparlers sur l'Ukraine",
+   "zone": "International / États-Unis / Ukraine",
+   "resume": "Les grandes puissances économiques mondiales se réunissent en Floride alors que Donald Trump pousse pour un accord de paix rapide en Ukraine par le biais de ses envoyés spéciaux. Kiev redoute un compromis défavorable et ",
+   "source": "Le Monde — International · 13/12 19:30"
   },
   {
    "emoji": "🛡️",
    "theme": "Conflits & Sécurité",
-   "titre": "Bombardement meurtrier d'un centre pénitentiaire au Yémen",
-   "zone": "Yémen / Péninsule arabique",
-   "resume": "Une prison a été frappée au Yémen, causant la mort de dizaines de détenus selon les autorités houthistes qui contrôlent Sanaa. La capitale a également essuyé des explosions dues à des missiles. Ce nouveau drame illustre ",
-   "source": "Le Monde — International · 12/12 12:39"
+   "titre": "Poursuite des opérations militaires israéliennes dans la bande de Gaza",
+   "zone": "Gaza / Moyen-Orient",
+   "resume": "Même si le gouvernement israélien change de discours, les combats et les bombardements continuent sur le terrain à Gaza. L'armée affirme cibler les cadres du Hamas, mais les bilans font état de nouvelles victimes civiles",
+   "source": "Le Monde — International · 13/12 17:06"
   },
   {
    "emoji": "🛡️",
    "theme": "Conflits & Sécurité",
-   "titre": "Catastrophe industrielle meurtrière dans une usine d'armement en Serbie",
-   "zone": "Balkans / Serbie",
-   "resume": "Une usine de munitions et d'explosifs située près de Belgrade a sauté dans la nuit, faisant 11 morts et plus de 1 600 blessés. Le gouvernement serbe prend l'affaire très au sérieux et n'exclut aucune piste, y compris cel",
-   "source": "Le Monde — International · 12/12 14:33"
+   "titre": "Offensives revendiquées par les Houthis en Arabie saoudite et au Yémen",
+   "zone": "Yémen / Golfe Persique / Arabie saoudite",
+   "resume": "Les rebelles Houthis du Yémen ont lancé de nouvelles attaques contre des cibles économiques majeures en Arabie saoudite, tout en frappant les forces gouvernementales yéménites à Aden. Ces actions confirment que le confli",
+   "source": "France 24 — Monde · 13/12 15:35"
   },
   {
    "emoji": "🛡️",
    "theme": "Conflits & Sécurité",
-   "titre": "Frappes russes massives sur les infrastructures ukrainiennes à Zaporijia",
-   "zone": "Ukraine / Europe de l'Est",
-   "resume": "Des bombardements russes particulièrement sanglants ont touché des transports en commun à Zaporijia, tuant au moins 27 civils. Cette attaque survient à un moment paradoxal où des rumeurs de négociations en vue d'une paus",
-   "source": "Le Monde — International · 12/12 19:18"
-  },
-  {
-   "emoji": "🛡️",
-   "theme": "Conflits & Sécurité",
-   "titre": "Enquête de Human Rights Watch sur de possibles crimes de guerre au Tigré",
-   "zone": "Afrique de l'Est / Éthiopie",
-   "resume": "L'ONG Human Rights Watch accuse l'armée éthiopienne d'avoir mené des frappes aériennes indiscriminées au Tigré, entraînant des pertes civiles majeures. Ces actes pourraient être qualifiés de crimes de guerre devant la ju",
-   "source": "France 24 — Monde · 12/12 17:27"
+   "titre": "Explosion meurtrière dans une usine d'explosifs militaires en Serbie",
+   "zone": "Europe / Balkans",
+   "resume": "Un accident dramatique s'est produit près de Belgrade, où une usine fabriquant des explosifs a été détruite par une énorme déflagration. Le bilan humain est très lourd et les autorités serbes cherchent encore à détermine",
+   "source": "Le Monde — International · 13/12 18:36"
   },
   {
    "emoji": "📈",
    "theme": "Économie & Énergie",
-   "titre": "Émission de Panda bonds : le Brésil renforce ses liens financiers avec Pékin",
-   "zone": "Amérique latine / Brésil",
-   "resume": "Le Brésil a choisi d'emprunter directement sur le marché chinois en yuans plutôt qu'en dollars pour financer sa dette. Le président Lula cherche à limiter la dépendance de l'économie brésilienne vis-à-vis des États-Unis.",
-   "source": "Le Monde — International · 12/12 16:30"
+   "titre": "Traité historique de libre-échange entre le Canada et l'Inde",
+   "zone": "Amériques / Asie du Sud",
+   "resume": "Ottawa et New Delhi enterrent la hache de guerre diplomatique en signant un grand partenariat commercial. Cet accord permet d'éliminer les taxes douanières sur de nombreux secteurs stratégiques, stimulant les investissem",
+   "source": "France 24 — Monde · 13/12 11:05"
   },
   {
-   "emoji": "📈",
-   "theme": "Économie & Énergie",
-   "titre": "Chute du président du Paraguay après la défaillance de Ueno Bank",
-   "zone": "Amérique du Sud / Paraguay",
-   "resume": "Un grave scandale financier autour d'une banque en ligne a coûté son poste au président du Paraguay, Santiago Peña, destitué par le Parlement. L'affaire mêle malversations et financements suspects. Même si le président a",
-   "source": "Le Monde — International · 12/12 17:47"
+   "emoji": "🎭",
+   "theme": "Société",
+   "titre": "Intensification de la répression judiciaire contre les minorités sexuelles au Sénégal",
+   "zone": "Afrique de l'Ouest",
+   "resume": "Au Sénégal, plus de trente personnes comparaissent devant un tribunal après avoir été arrêtées en vertu des lois pénalisant l'homosexualité. Ce procès collectif met en lumière le durcissement légal et policier envers les",
+   "source": "AP Photo/Misper Apawu - Misper Apawu · 13/12 18:46"
+  },
+  {
+   "emoji": "🎭",
+   "theme": "Société",
+   "titre": "Création de sept cardinaux par le pape Léon XIV dont l'archevêque de Paris",
+   "zone": "Europe / Vatican",
+   "resume": "Le pape a dévoilé le nom de sept nouveaux cardinaux, parmi lesquels l'archevêque de Paris ainsi que des représentants du continent africain. C'est une étape symbolique et politique majeure au Vatican, car les cardinaux f",
+   "source": "Le Monde — International · 13/12 11:52"
+  },
+  {
+   "emoji": "⚽",
+   "theme": "Sport",
+   "titre": "Onzième victoire consécutive du Paris Saint-Germain en Ligue 1",
+   "zone": "France / Europe",
+   "resume": "Lors du derby parisien en championnat de France, le PSG l'a emporté facilement face à son voisin le Paris FC grâce à deux buts marqués en première mi-temps. Cette onzième victoire d'affilée permet au club de caracoler se",
+   "source": "France 24 — Monde · 13/12 10:41"
   }
  ]
 }
