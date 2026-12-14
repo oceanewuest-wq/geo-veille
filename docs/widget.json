@@ -1,86 +1,86 @@
 {
- "genere_le": "2026-12-13T19:48:29+00:00",
+ "genere_le": "2026-12-14T22:03:36+00:00",
  "url": "https://oceanewuest-wq.github.io/geo-veille/",
  "sujets": [
   {
    "emoji": "🕊️",
    "theme": "Politique & Diplomatie",
-   "titre": "Inflexion diplomatique israélienne sous le gouvernement Eisenkot",
+   "titre": "Offensive diplomatique de l'Iran en Libye et au Sahel",
+   "zone": "Iran / Moyen-Orient & Afrique",
+   "resume": "Le chef de la diplomatie iranienne multiplie les visites officielles, notamment au Niger et en Libye, pour nouer de nouveaux partenariats. Face aux sanctions et à l'hostilité des Occidentaux, l'Iran cherche à se rendre i",
+   "source": "Le Monde — International · 14/12 19:50"
+  },
+  {
+   "emoji": "🕊️",
+   "theme": "Politique & Diplomatie",
+   "titre": "Nomination de la première ambassadrice du Maroc en Israël",
+   "zone": "Moyen-Orient / Afrique du Nord",
+   "resume": "Le Maroc vient de désigner pour la première fois une ambassadrice en poste en Israël, officialisant pleinement ses liens diplomatiques noués lors des accords d'Abraham. Cette décision concrétise le rapprochement stratégi",
+   "source": "© AFP · 14/12 20:07"
+  },
+  {
+   "emoji": "🕊️",
+   "theme": "Politique & Diplomatie",
+   "titre": "Inquiétudes kurdes face au désengagement américain au Moyen-Orient",
+   "zone": "Moyen-Orient / Irak",
+   "resume": "Le dirigeant du Kurdistan irakien s'inquiète publiquement du manque d'intérêt croissant des États-Unis pour la région lors de son passage à Paris. Sans le soutien américain, les Kurdes craignent d'être isolés face aux pr",
+   "source": "Le Monde — International · 14/12 16:00"
+  },
+  {
+   "emoji": "🕊️",
+   "theme": "Politique & Diplomatie",
+   "titre": "Pressions diplomatiques de l'Union européenne sur Israël concernant Gaza",
+   "zone": "Israël / Palestine / Union européenne",
+   "resume": "Les diplomates des pays de l'Union européenne se sont accordés pour faire pression sur Israël afin de laisser entrer l'aide vitale à Gaza et freiner les violences en Cisjordanie. Malgré cette déclaration commune, l'Europ",
+   "source": "Le Monde — International · 14/12 17:37"
+  },
+  {
+   "emoji": "🕊️",
+   "theme": "Politique & Diplomatie",
+   "titre": "Ouverture du sommet du G20 à Miami sous l'impulsion de Donald Trump",
+   "zone": "Amérique du Nord / International",
+   "resume": "Réunis en Floride, les dirigeants du G20 participent à un sommet dirigé par Donald Trump, qui a écarté la question du climat pour se concentrer sur l'énergie et le commerce. L'intervention à distance du président russe e",
+   "source": "Le Monde — International · 14/12 20:10"
+  },
+  {
+   "emoji": "🛡️",
+   "theme": "Conflits & Sécurité",
+   "titre": "Création d'une commission d'enquête indépendante en Israël sur le 7-Octobre",
    "zone": "Israël / Palestine",
-   "resume": "Après le départ de Benyamin Nétanyahou, la diplomatie israélienne change radicalement de ton. Le nouveau ministre des Affaires étrangères, Yaïr Lapid, reconnaît publiquement la catastrophe humanitaire à Gaza et dénonce l",
-   "source": "Le Monde — International · 13/12 19:36"
-  },
-  {
-   "emoji": "🕊️",
-   "theme": "Politique & Diplomatie",
-   "titre": "La prudence stratégique de la diplomatie chinoise au Moyen-Orient",
-   "zone": "Moyen-Orient / Chine",
-   "resume": "Bien que la Chine achète beaucoup de pétrole au Moyen-Orient et y multiplie les affaires, elle refuse de jouer les médiateurs engagés ou les gendarmes régionaux. Pékin préfère critiquer les États-Unis sans proposer de so",
-   "source": "Le Monde — International · 13/12 09:54"
-  },
-  {
-   "emoji": "🕊️",
-   "theme": "Politique & Diplomatie",
-   "titre": "Ouverture du sommet du G20 à Miami et pourparlers sur l'Ukraine",
-   "zone": "International / États-Unis / Ukraine",
-   "resume": "Les grandes puissances économiques mondiales se réunissent en Floride alors que Donald Trump pousse pour un accord de paix rapide en Ukraine par le biais de ses envoyés spéciaux. Kiev redoute un compromis défavorable et ",
-   "source": "Le Monde — International · 13/12 19:30"
+   "resume": "Après plus de trois ans d'attente, Israël lance enfin une enquête officielle et indépendante sur le 7 octobre 2023. Les enquêteurs vont examiner comment le système de défense a failli et comment le pouvoir a géré la ques",
+   "source": "France 24 — Moyen-Orient · 14/12 15:33"
   },
   {
    "emoji": "🛡️",
    "theme": "Conflits & Sécurité",
-   "titre": "Poursuite des opérations militaires israéliennes dans la bande de Gaza",
-   "zone": "Gaza / Moyen-Orient",
-   "resume": "Même si le gouvernement israélien change de discours, les combats et les bombardements continuent sur le terrain à Gaza. L'armée affirme cibler les cadres du Hamas, mais les bilans font état de nouvelles victimes civiles",
-   "source": "Le Monde — International · 13/12 17:06"
+   "titre": "Mise en examen en France d'un ancien général syrien pour crimes chimiques",
+   "zone": "Moyen-Orient / Syrie",
+   "resume": "La justice française a arrêté et incarcéré un ancien général syrien accusé d'avoir supervisé l'usage d'armes chimiques contre des civils en 2013 sous le régime de Bachar Al-Assad. Grâce au principe de compétence universe",
+   "source": "Le Monde — International · 14/12 15:00"
   },
   {
    "emoji": "🛡️",
    "theme": "Conflits & Sécurité",
-   "titre": "Offensives revendiquées par les Houthis en Arabie saoudite et au Yémen",
-   "zone": "Yémen / Golfe Persique / Arabie saoudite",
-   "resume": "Les rebelles Houthis du Yémen ont lancé de nouvelles attaques contre des cibles économiques majeures en Arabie saoudite, tout en frappant les forces gouvernementales yéménites à Aden. Ces actions confirment que le confli",
-   "source": "France 24 — Monde · 13/12 15:35"
-  },
-  {
-   "emoji": "🛡️",
-   "theme": "Conflits & Sécurité",
-   "titre": "Explosion meurtrière dans une usine d'explosifs militaires en Serbie",
-   "zone": "Europe / Balkans",
-   "resume": "Un accident dramatique s'est produit près de Belgrade, où une usine fabriquant des explosifs a été détruite par une énorme déflagration. Le bilan humain est très lourd et les autorités serbes cherchent encore à détermine",
-   "source": "Le Monde — International · 13/12 18:36"
+   "titre": "Accords de trêves temporaires entre Moscou et Kiev pour les fêtes",
+   "zone": "Europe de l'Est / Ukraine",
+   "resume": "La Russie et l'Ukraine ont accepté de faire taire les armes ponctuellement pour les fêtes de fin d'année et le Noël orthodoxe. Même si cette trêve est très fragile et ne règle pas le conflit de fond, elle représente un r",
+   "source": "Le Monde — International · 14/12 21:43"
   },
   {
    "emoji": "📈",
    "theme": "Économie & Énergie",
-   "titre": "Traité historique de libre-échange entre le Canada et l'Inde",
-   "zone": "Amériques / Asie du Sud",
-   "resume": "Ottawa et New Delhi enterrent la hache de guerre diplomatique en signant un grand partenariat commercial. Cet accord permet d'éliminer les taxes douanières sur de nombreux secteurs stratégiques, stimulant les investissem",
-   "source": "France 24 — Monde · 13/12 11:05"
+   "titre": "Présentation du graphisme des futurs billets en euros par la BCE",
+   "zone": "Europe",
+   "resume": "La Banque centrale européenne a montré à quoi ressembleront les prochains billets en euros, avec des dessins d'oiseaux, de rivières et d'institutions. Plutôt que de choisir des personnages historiques qui divisent les pa",
+   "source": "Le Monde — International · 14/12 19:05"
   },
   {
-   "emoji": "🎭",
-   "theme": "Société",
-   "titre": "Intensification de la répression judiciaire contre les minorités sexuelles au Sénégal",
+   "emoji": "📈",
+   "theme": "Économie & Énergie",
+   "titre": "Adoption par décret du budget sénégalais pour débloquer les fonds du FMI",
    "zone": "Afrique de l'Ouest",
-   "resume": "Au Sénégal, plus de trente personnes comparaissent devant un tribunal après avoir été arrêtées en vertu des lois pénalisant l'homosexualité. Ce procès collectif met en lumière le durcissement légal et policier envers les",
-   "source": "AP Photo/Misper Apawu - Misper Apawu · 13/12 18:46"
-  },
-  {
-   "emoji": "🎭",
-   "theme": "Société",
-   "titre": "Création de sept cardinaux par le pape Léon XIV dont l'archevêque de Paris",
-   "zone": "Europe / Vatican",
-   "resume": "Le pape a dévoilé le nom de sept nouveaux cardinaux, parmi lesquels l'archevêque de Paris ainsi que des représentants du continent africain. C'est une étape symbolique et politique majeure au Vatican, car les cardinaux f",
-   "source": "Le Monde — International · 13/12 11:52"
-  },
-  {
-   "emoji": "⚽",
-   "theme": "Sport",
-   "titre": "Onzième victoire consécutive du Paris Saint-Germain en Ligue 1",
-   "zone": "France / Europe",
-   "resume": "Lors du derby parisien en championnat de France, le PSG l'a emporté facilement face à son voisin le Paris FC grâce à deux buts marqués en première mi-temps. Cette onzième victoire d'affilée permet au club de caracoler se",
-   "source": "France 24 — Monde · 13/12 10:41"
+   "resume": "Bloqué par les députés de l'opposition, le président du Sénégal a décidé de faire passer le budget de l'État par décret. Ce passage en force était nécessaire pour remplir les critères du FMI et débloquer une aide financi",
+   "source": "© Ludovic Marin, Reuters · 14/12 21:13"
   }
  ]
 }
