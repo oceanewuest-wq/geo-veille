@@ -1,86 +1,86 @@
 {
- "genere_le": "2026-12-19T10:44:54+00:00",
+ "genere_le": "2026-12-20T10:42:39+00:00",
  "url": "https://oceanewuest-wq.github.io/geo-veille/",
  "sujets": [
   {
    "emoji": "🕊️",
    "theme": "Politique & Diplomatie",
-   "titre": "Prolongation et reconfiguration du mandat de la FINUL au Liban",
-   "zone": "Liban / Moyen-Orient",
-   "resume": "L'ONU a décidé d'étendre la présence des casques bleus au sud du Liban jusqu'en 2027 avant un retrait annoncé. Leur rôle sera réduit mais restera axé sur le soutien à l'armée locale et la surveillance du terrain. Cette d",
-   "source": "Le Monde — International · 19/12 07:27"
+   "titre": "Visite diplomatique de Jean-Noël Barrot en Israël",
+   "zone": "Israël / Palestine",
+   "resume": "Le ministre français des Affaires étrangères est en Israël pour tenter de relancer le dialogue avec le nouveau gouvernement. C'est une visite importante pour essayer de renouer des liens diplomatiques solides après des d",
+   "source": "France 24 — Monde · 20/12 10:19"
   },
   {
    "emoji": "🕊️",
    "theme": "Politique & Diplomatie",
-   "titre": "Vente d'armes américaines et amorce de dégel diplomatique avec Israël",
-   "zone": "Israël / Palestine / Moyen-Orient",
-   "resume": "Les États-Unis ont autorisé une très importante vente de matériel militaire à Israël. Dans le même temps, la France reprend des discussions directes avec le gouvernement israélien pour rétablir les canaux diplomatiques. ",
-   "source": "Le Monde — International · 19/12 04:42"
+   "titre": "L'accélération de la militarisation et de l'arsenalisation de l'espace",
+   "zone": "International",
+   "resume": "Les grandes puissances se livrent une guerre invisible dans l'espace en développant des satellites espions et des technologies capables de brouiller leurs rivaux. L'espace devient ainsi un nouveau terrain d'affrontement ",
+   "source": "Le Monde — International · 20/12 05:00"
   },
   {
    "emoji": "🕊️",
    "theme": "Politique & Diplomatie",
-   "titre": "Adoption définitive du budget 2027 en France via l'article 49.3",
-   "zone": "France / Europe",
-   "resume": "Le gouvernement a fait valider le budget de l'État et de la Sécurité sociale pour 2027 en utilisant l'article 49.3 de la Constitution. Comme aucune motion de censure n'a obtenu la majorité pour renverser le gouvernement,",
-   "source": "France 24 — Monde · 19/12 09:59"
-  },
-  {
-   "emoji": "🕊️",
-   "theme": "Politique & Diplomatie",
-   "titre": "Accord d'externalisation migratoire entre l'Europe et le Rwanda",
-   "zone": "Europe / Afrique",
-   "resume": "Cinq pays européens ont passé un accord avec le Rwanda pour qu'il accueille des migrants dont la demande d'asile a été rejetée en Europe. L'objectif affiché par les gouvernements concernés est de décourager les passages ",
-   "source": "Le Monde — International · 19/12 04:30"
+   "titre": "Condamnations à mort en Jordanie pour des actes terroristes",
+   "zone": "Jordanie",
+   "resume": "La Jordanie a exécuté par pendaison neuf personnes reconnues coupables de terrorisme, dont les auteurs d'une attaque contre une église chrétienne. C'est une vague d'exécutions exceptionnellement lourde pour le pays. Le g",
+   "source": "Le Monde — International · 20/12 05:32"
   },
   {
    "emoji": "🛡️",
    "theme": "Conflits & Sécurité",
-   "titre": "Attaques maritimes répétées dans le détroit d'Ormuz",
-   "zone": "Détroit d'Ormuz / Golfe Persique",
-   "resume": "Le détroit d'Ormuz est une route maritime essentielle par laquelle transite une grande partie du pétrole mondial. En raison des attaques répétées contre les navires depuis plusieurs mois, près de la moitié du trafic habi",
-   "source": "Le Monde — International · 18/12 19:25"
+   "titre": "Tensions politiques et manifestations en Israël autour du gouvernement Eisenkot",
+   "zone": "Israël",
+   "resume": "En Israël, l'ancien dirigeant Benyamin Nétanyahou mène une fronde musclée contre le nouveau gouvernement en place. Des manifestations de l'opposition à Tel-Aviv ont tourné à l'affrontement avec la police, faisant de nomb",
+   "source": "Le Monde — International · 20/12 09:34"
   },
   {
    "emoji": "🛡️",
    "theme": "Conflits & Sécurité",
-   "titre": "Poursuite des frappes en Ukraine et résilience civile",
-   "zone": "Ukraine / Europe de l'Est",
-   "resume": "L'Ukraine continue de subir d'importantes attaques de drones et de missiles ciblant ses infrastructures. Malgré le danger quotidien et l'impact sur leur environnement, de nombreux habitants trouvent dans des rassemblemen",
-   "source": "Le Monde — International · 19/12 05:41"
+   "titre": "Épreuve de force entre le Hezbollah et les autorités à Beyrouth",
+   "zone": "Liban",
+   "resume": "Au Liban, le Hezbollah organise de grands rassemblements dans la capitale pour s'opposer au gouvernement qui veut le désarmer. Cette confrontation de rue fait craindre une aggravation des tensions et montre à quel point ",
+   "source": "France 24 — Monde · 20/12 10:09"
+  },
+  {
+   "emoji": "🛡️",
+   "theme": "Conflits & Sécurité",
+   "titre": "Poursuite des frappes en Ukraine et accusations d'implication russe en Serbie",
+   "zone": "Ukraine / Serbie",
+   "resume": "L'Ukraine continue de subir de lourdes frappes russes, notamment à Zaporijia, qui font de nombreuses victimes civiles. En parallèle, les services secrets américains soupçonnent la Russie d'être derrière une mystérieuse e",
+   "source": "Le Monde — International · 19/12 19:50"
+  },
+  {
+   "emoji": "🛡️",
+   "theme": "Conflits & Sécurité",
+   "titre": "Déferlement de violences et frappes persistantes dans la bande de Gaza",
+   "zone": "Israël / Palestine",
+   "resume": "Les bombardements israéliens se poursuivent à Gaza malgré les changements politiques en Israël. Le Hamas reproche au nouveau dirigeant israélien de bloquer toute perspective de paix ou de retrait des troupes. Les civils ",
+   "source": "France 24 — Moyen-Orient · 19/12 20:53"
   },
   {
    "emoji": "📈",
    "theme": "Économie & Énergie",
-   "titre": "Entrée de l'État allemand au capital du groupe d'armement KNDS",
-   "zone": "Europe (Allemagne / France)",
-   "resume": "L'État allemand est devenu co-actionnaire à 50/50 avec la France du groupe d'armement KNDS, qui fabrique notamment des chars de combat. L'objectif pour Berlin est de garantir son approvisionnement militaire et de consoli",
-   "source": "Le Monde — International · 19/12 08:40"
+   "titre": "La course aux calendriers porte-bonheur des banques en Corée du Sud",
+   "zone": "Corée du Sud",
+   "resume": "En Corée du Sud, les clients se ruent dans les banques pour récupérer leurs calendriers gratuits de fin d'année. La tradition veut que posséder cet objet chez soi apporte de la chance pour l'argent et les finances. C'est",
+   "source": "Le Monde — International · 19/12 16:00"
   },
   {
    "emoji": "📈",
    "theme": "Économie & Énergie",
-   "titre": "Blocage des négociations industrielles européennes par l'Italie",
-   "zone": "Union Européenne",
-   "resume": "L'Italie refuse de valider un grand accord commercial européen si l'UE n'accorde pas de dérogations pour les voitures à moteur thermique utilisant des biocarburants. C'est un nouvel arbitrage économique majeur entre exig",
-   "source": "Le Monde — International · 19/12 07:34"
+   "titre": "Suspension des activités de la mine de Los Bronces au Chili suite à une pollution",
+   "zone": "Chili",
+   "resume": "La justice au Chili a bloqué l'activité de l'une des plus grandes mines de cuivre du pays après une fuite polluante. L'eau potable de la région a été menacée par un excès de manganèse, obligeant à stopper les usines de t",
+   "source": "Le Monde — International · 19/12 17:07"
   },
   {
    "emoji": "🎭",
    "theme": "Société",
-   "titre": "Condamnation judiciaire de Luigi Mangione aux États-Unis",
-   "zone": "États-Unis",
-   "resume": "Le jeune homme accusé d'avoir assassiné le patron d'une grande assurance santé américaine à New York a été condamné à 35 ans de prison. L'affaire avait suscité un vif émoi et d'importants débats sur le système de santé a",
-   "source": "France 24 — Monde · 19/12 10:20"
-  },
-  {
-   "emoji": "⚽",
-   "theme": "Sport",
-   "titre": "Qualification de l'équipe de France en finale de l'Euro-2026 de handball",
-   "zone": "Europe / France",
-   "resume": "Les joueuses de l'équipe de France de handball ont battu la Norvège au terme d'un match très serré pour accéder à la finale de l'Euro-2026. Elles joueront le titre européen face à l'Allemagne.",
-   "source": "© Wojtek Radwanski, AFP · 18/12 21:59"
+   "titre": "L'influence croissante des discours masculinistes auprès de la jeunesse",
+   "zone": "International",
+   "resume": "De plus en plus de jeunes hommes suivent des influenceurs qui prônent le retour à des rôles d'hommes traditionnels pour retrouver confiance en eux. Derrière ces discours sur Internet se cache en réalité un business très ",
+   "source": "© AFP - SEYLLOU · 20/12 07:00"
   }
  ]
 }
