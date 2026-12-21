@@ -1,86 +1,86 @@
 {
- "genere_le": "2026-12-20T10:42:39+00:00",
+ "genere_le": "2026-12-21T12:42:26+00:00",
  "url": "https://oceanewuest-wq.github.io/geo-veille/",
  "sujets": [
   {
    "emoji": "🕊️",
    "theme": "Politique & Diplomatie",
-   "titre": "Visite diplomatique de Jean-Noël Barrot en Israël",
-   "zone": "Israël / Palestine",
-   "resume": "Le ministre français des Affaires étrangères est en Israël pour tenter de relancer le dialogue avec le nouveau gouvernement. C'est une visite importante pour essayer de renouer des liens diplomatiques solides après des d",
-   "source": "France 24 — Monde · 20/12 10:19"
+   "titre": "Visite de Jean-Noël Barrot en Israël et entrée à Gaza",
+   "zone": "Israël / Palestine / Liban",
+   "resume": "Le chef de la diplomatie française, Jean-Noël Barrot, s'est rendu en Israël et est entré brièvement pour la première fois dans la bande de Gaza le 21 décembre. Son objectif était de constater la situation humanitaire cri",
+   "source": "France 24 — Moyen-Orient · 21/12 11:56"
   },
   {
    "emoji": "🕊️",
    "theme": "Politique & Diplomatie",
-   "titre": "L'accélération de la militarisation et de l'arsenalisation de l'espace",
-   "zone": "International",
-   "resume": "Les grandes puissances se livrent une guerre invisible dans l'espace en développant des satellites espions et des technologies capables de brouiller leurs rivaux. L'espace devient ainsi un nouveau terrain d'affrontement ",
-   "source": "Le Monde — International · 20/12 05:00"
+   "titre": "Relance de l'enquête sur l'explosion au port de Beyrouth",
+   "zone": "Israël / Palestine / Liban",
+   "resume": "Quatre hauts responsables militaires libanais, dont un ancien chef de l'armée, ont été arrêtés dans le cadre de l'enquête bloquée depuis des années sur la terrible explosion du port de Beyrouth en 2020. C'est un tournant",
+   "source": "© Hassan Ammar, AP (archives) · 21/12 10:04"
   },
   {
    "emoji": "🕊️",
    "theme": "Politique & Diplomatie",
-   "titre": "Condamnations à mort en Jordanie pour des actes terroristes",
-   "zone": "Jordanie",
-   "resume": "La Jordanie a exécuté par pendaison neuf personnes reconnues coupables de terrorisme, dont les auteurs d'une attaque contre une église chrétienne. C'est une vague d'exécutions exceptionnellement lourde pour le pays. Le g",
-   "source": "Le Monde — International · 20/12 05:32"
+   "titre": "La justice turque rouvre le dossier de l'assassinat de Hrant Dink",
+   "zone": "Europe",
+   "resume": "Près de vingt ans après le meurtre du célèbre journaliste arméno-turc Hrant Dink, la justice en Turquie a accepté de relancer l'enquête. Cette réouverture fait suite à la découverte de nouveaux documents fournis par la f",
+   "source": "Le Monde — International · 21/12 09:48"
   },
   {
    "emoji": "🛡️",
    "theme": "Conflits & Sécurité",
-   "titre": "Tensions politiques et manifestations en Israël autour du gouvernement Eisenkot",
-   "zone": "Israël",
-   "resume": "En Israël, l'ancien dirigeant Benyamin Nétanyahou mène une fronde musclée contre le nouveau gouvernement en place. Des manifestations de l'opposition à Tel-Aviv ont tourné à l'affrontement avec la police, faisant de nomb",
-   "source": "Le Monde — International · 20/12 09:34"
+   "titre": "Démonstration de force du Hezbollah à Beyrouth et tensions au Liban",
+   "zone": "Israël / Palestine / Liban",
+   "resume": "Au Liban, le Hezbollah a mobilisé une immense foule à Beyrouth pour refuser de rendre ses armes, illustrant sa défiance envers le gouvernement. Ces tensions font écho à la visite prévue du président français Emmanuel Mac",
+   "source": "France 24 — Moyen-Orient · 21/12 10:19"
   },
   {
    "emoji": "🛡️",
    "theme": "Conflits & Sécurité",
-   "titre": "Épreuve de force entre le Hezbollah et les autorités à Beyrouth",
-   "zone": "Liban",
-   "resume": "Au Liban, le Hezbollah organise de grands rassemblements dans la capitale pour s'opposer au gouvernement qui veut le désarmer. Cette confrontation de rue fait craindre une aggravation des tensions et montre à quel point ",
-   "source": "France 24 — Monde · 20/12 10:09"
-  },
-  {
-   "emoji": "🛡️",
-   "theme": "Conflits & Sécurité",
-   "titre": "Poursuite des frappes en Ukraine et accusations d'implication russe en Serbie",
-   "zone": "Ukraine / Serbie",
-   "resume": "L'Ukraine continue de subir de lourdes frappes russes, notamment à Zaporijia, qui font de nombreuses victimes civiles. En parallèle, les services secrets américains soupçonnent la Russie d'être derrière une mystérieuse e",
-   "source": "Le Monde — International · 19/12 19:50"
-  },
-  {
-   "emoji": "🛡️",
-   "theme": "Conflits & Sécurité",
-   "titre": "Déferlement de violences et frappes persistantes dans la bande de Gaza",
-   "zone": "Israël / Palestine",
-   "resume": "Les bombardements israéliens se poursuivent à Gaza malgré les changements politiques en Israël. Le Hamas reproche au nouveau dirigeant israélien de bloquer toute perspective de paix ou de retrait des troupes. Les civils ",
-   "source": "France 24 — Moyen-Orient · 19/12 20:53"
+   "titre": "Frappe houthiste contre le port de Jazan en Arabie saoudite",
+   "zone": "Moyen-Orient",
+   "resume": "Une attaque de drones ou de missiles menée par les rebelles houthistes du Yémen a touché le port saoudien de Jazan, faisant un mort. Cet événement met en lumière la menace persistante qui pèse sur les infrastructures éco",
+   "source": "Le Monde — International · 21/12 11:33"
   },
   {
    "emoji": "📈",
    "theme": "Économie & Énergie",
-   "titre": "La course aux calendriers porte-bonheur des banques en Corée du Sud",
-   "zone": "Corée du Sud",
-   "resume": "En Corée du Sud, les clients se ruent dans les banques pour récupérer leurs calendriers gratuits de fin d'année. La tradition veut que posséder cet objet chez soi apporte de la chance pour l'argent et les finances. C'est",
-   "source": "Le Monde — International · 19/12 16:00"
+   "titre": "Le commerce maritime mondial mis à mal par les conflits en 2026",
+   "zone": "Détroit d'Ormuz / Golfe Persique",
+   "resume": "Le transport maritime international a subi des perturbations historiques en 2026 en raison des guerres, avec plus de 504 navires attaqués. Les compagnies maritimes doivent modifier leurs routes pour éviter les zones à ri",
+   "source": "France 24 — Monde · 21/12 08:19"
   },
   {
    "emoji": "📈",
    "theme": "Économie & Énergie",
-   "titre": "Suspension des activités de la mine de Los Bronces au Chili suite à une pollution",
-   "zone": "Chili",
-   "resume": "La justice au Chili a bloqué l'activité de l'une des plus grandes mines de cuivre du pays après une fuite polluante. L'eau potable de la région a été menacée par un excès de manganèse, obligeant à stopper les usines de t",
-   "source": "Le Monde — International · 19/12 17:07"
+   "titre": "L'Indonésie recourt à l'ensemencement des nuages pour contrer les inondations",
+   "zone": "Asie",
+   "resume": "L'Indonésie utilise une méthode scientifique pour provoquer des pluies artificielles au-dessus de la mer avant qu'elles ne touchent la terre ferme. Cette opération vise à éviter de dramatiques inondations dans les zones ",
+   "source": "Le Monde — International · 21/12 11:03"
+  },
+  {
+   "emoji": "📈",
+   "theme": "Économie & Énergie",
+   "titre": "Paris et Berlin prévoient l'entrée en Bourse de KNDS en 2027",
+   "zone": "Europe",
+   "resume": "Le géant européen de l'armement terrestre KNDS, codétenu à parts égales par Paris et Berlin après la montée au capital de l'Allemagne, envisage d'entrer en Bourse en 2027. Ce projet survient à un moment où la frénésie bo",
+   "source": "Le Monde — International · 21/12 05:41"
   },
   {
    "emoji": "🎭",
    "theme": "Société",
-   "titre": "L'influence croissante des discours masculinistes auprès de la jeunesse",
-   "zone": "International",
-   "resume": "De plus en plus de jeunes hommes suivent des influenceurs qui prônent le retour à des rôles d'hommes traditionnels pour retrouver confiance en eux. Derrière ces discours sur Internet se cache en réalité un business très ",
-   "source": "© AFP - SEYLLOU · 20/12 07:00"
+   "titre": "Une adolescente iranienne pénètre dans un stade sans voile",
+   "zone": "Iran",
+   "resume": "En Iran, une adolescente de 13 ans a réussi à traverser un terrain de football sans porter son voile obligatoire, sous les yeux du public. Sa démarche audacieuse est devenue virale, incarnant le courage de la jeunesse ir",
+   "source": ""
+  },
+  {
+   "emoji": "🎭",
+   "theme": "Société",
+   "titre": "Inondations mortelles liées à El Niño en Équateur",
+   "zone": "Amérique latine",
+   "resume": "En Équateur, de dramatiques inondations et coulées de boue ont ravagé le village de San Vicente, faisant 19 morts supplémentaires après le débordement de rivières. Ces intempéries monstres, attribuées au phénomène El Niñ",
+   "source": "Le Monde — International · 21/12 08:22"
   }
  ]
 }
