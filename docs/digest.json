@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-21T12:42:26.691401+00:00",
+ "genere_le": "2026-12-22T12:31:05.862972+00:00",
  "mode_brut": false,
  "erreurs": [
   "ISW: HTTPError"
@@ -1499,150 +1499,277 @@
    "lang": "en",
    "sujets": [
     {
-     "titre": "Strait of Hormuz Tanker Incidents",
+     "titre": "Kuwait Targeted by Iranian Drones and Missiles",
      "theme": "Conflicts & Security",
-     "zone": "Strait of Ormuz / Persian Gulf",
-     "formel": "Multiple commercial vessels have reported fires after being struck by unidentified projectiles while transiting the strategic Strait of Hormuz. The UK Maritime Trade Operations (UKMTO) confirmed that at least two ships were directly hit, bringing the total number of damaged vessels in the area to twelve since December 1st. These repeated attacks have heightened maritime security concerns and driven the Brent crude oil benchmark above 90 US dollars per barrel. Regional actors and international shipping authorities are closely monitoring the escalating maritime disruptions.",
-     "en_clair": "Two more cargo ships were hit by unknown projectiles in the vital Strait of Hormuz, causing fires on board and adding to a string of similar attacks in recent weeks. This crucial narrow sea lane for global oil transport is becoming increasingly dangerous, causing oil prices to spike past 90 dollars a barrel. This matters because any disruption here threatens the global supply of oil and drives up energy costs worldwide.",
+     "zone": "Kuwait / Iran",
+     "formel": "On February 2026, Kuwait was targeted by an attack involving Iranian drones and missiles, with Iran specifically claiming responsibility for striking a US missile system in the country. Official reports detail the deployment of aerial vectors against military infrastructure, escalating regional tensions. Independent verifications of the exact damages remain ongoing while international actors monitor the situation closely.",
+     "en_clair": "Kuwait was hit by drones and missiles launched from Iran, and Iran stated it specifically targeted an American missile defense system there. This attack marks a significant escalation in the ongoing Middle East conflict, pulling neighboring Gulf states more directly into the line of fire. It matters because it increases the risk of a wider regional war involving foreign military bases in the Gulf.",
      "urls": [
-      "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNVJVSWpDd0F6Y3NmMmZvWU1GMVJJZ2xuSVBjaW11WjNMWnZKYzdVZDVpeTllclBrNi1qeTRDZjZQR3hHZ0NTMXRTNVcxcDZYbmpQSzFnb3h4LWVBV1hUUnZ1dm1ubmNzYm9UVXZacGlGeW55OG5CYjEyNDBtMFItajJnM09FMjJORVNURm5tZGtBcmNCS05nS01IOUJlQVpXSl83ZWZzang3Mk9HR2kwNXBpcFpHZmdzU0FlMmJTb0pZYUp3YXNEQUJJczjSAdIBQVVfeXFMT255OWxKYmp2OHF2RkNjV2I4Z3NiU1pyem93NFdKa3NfdUFrUW8yajI4dl9hSzhnSUVWN1d1aEdUbGh2SE1HZ19IT1luUTJvRFEzN2xhNTR1clRha09nVEhRVHlJRElCQmtncGgyNlFSdVhOM18xQjNEbUVTSk9zWkhOMFNZcGFYb1JuSXkxN3NZMU83bVRjd3ppMUpOWmJyU21rbThuTGlWZGJoenZuN29FN2NCSno4V0s1ZVpIRVhOX2dzM0dNOU5SamtHZDVRX2F3?oc=5",
-      "https://news.google.com/rss/articles/CBMirwFBVV95cUxQR0loNGZEd1lBS3A4VHl1VXBnel93S19HVWZUbk94ZFJkam1VQ1JWODlpQzZBQ043NXNfcTE5Szl6MnNveC1yamRCUk44MHdYOEhEZmc5N2wyWTlZMUlYV0d2d0lXVjFZbk94RzVMNXpVd2pJMktoSTRDVXUxaTE3RDg2ZjkyLUlWZG5sN3h3V1JoTmxUY25ZN19WSGQxYlNzZmtSei1qcUFfX0h6U0dj?oc=5"
+      "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMEpnUjhBTE9Pa3lVSGxnV3ZxbHNpX3htTU9nWVVqYUlpbVdmdDdiN214YWg1M2xTdk5JVEoxTjZTRV81eGpVeGhkaUN0aHFsUWYxMU9iQmR3NFNpMVc5MGMwWS05QTJVWld4R3ZkSk53UXhKc29RMU5qRXB4VHl5UVhfclE0TVZKWnk5SGZxbXhDejdqU296aHNveHNmMFNBWGgzRGVlbnNaZzJEUVhN?oc=5",
+      "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWFFtSHpsSDd5UVZONWp0eGFuLUZqMnFnSEh5S3k3cXlpRUVUckJfcUh3Wk5SalBTSGxMV3pkdmRjQmpKSjdzemxEWmtWLVNHenlJcktZY0FfUW1IeER4b05jSU9EYW1vR2pIWWRhNVhjMXM4X2w0WEt0SjJJclo3ZXZmNTJwQUNZY2plZmhqWU92MXhSODBwckVZQzlVQ19NalNBQ015WE1LdDA0VWRCSE9ic25PelR3dHZPTzA1azFfTHQwalE?oc=5"
      ]
     },
     {
-     "titre": "Iran Sanctions and Energy Crisis",
+     "titre": "Shipping Attacks and Oil Prices in the Strait of Hormuz",
      "theme": "Economy & Energy",
+     "zone": "Strait of Hormuz / Persian Gulf",
+     "formel": "Multiple commercial vessels and tankers traversing the Strait of Hormuz were struck by projectiles and mines, disrupting maritime traffic in a critical global oil choke point. Despite these security incidents and the downing of drones in the vicinity, global crude oil prices have remained relatively stable, buffered partly by strategic market adaptations and international supply balances. Analysts continue to assess the long-term economic risks if maritime transit through the gulf remains compromised.",
+     "en_clair": "Several oil tankers and cargo ships were hit by explosions or projectiles while passing through the Strait of Hormuz, a crucial narrow sea lane for global oil supplies. Surprisingly, world oil prices have not shot up dramatically yet, thanks to steady market reserves and alternative buffers. This situation is vital to watch because any prolonged disruption here could trigger a global energy crisis and high fuel costs.",
+     "urls": [
+      "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeEVUU3VITkh6S0VWN3JCZndQYnJUeE8zaXlQTXA2SlhiNDF4STEtc2lWeG1oSUtBMUxsVHoxQ0wyZThlMnNMVUJDSjNkX3dUTXAwRGxQSkNEY0oza01Vd29kVmlDaTBGTXpEYU4yUDNjd2hrSEZGY1kxTS1DcXJLNUl1VXZEWlBsamExZ2w2MzFsNk5VTERKX2VGaFhQR25wM1NZYS1tbldPOGlwNktjaEJJUkMxd00xVmpyS3dzOGEza3dNU2c?oc=5",
+      "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZThIQXhrTXRDV01DSzFpZ2FYVFhrZG51UHBpR2dRSlRWMmlTQmEwaHp6RXdsVlpFMy1qX3U1VHZMc0htOE5xZjdrbDhzcWIzS2RJQkJ5cHAtaHBSM25JVG41bXZVaE0wY21sX3JKMTRnWHp2SDYzU21CU1kwcE5XWlJnV1FrOHVva2g5ZU5KcjNXS1lXZS1yS2xETjRpNEE3dG1iWjE5TFo1ZUdkYmJqS0tFdU5KX0lwZThQV1k5bVBxLWtDWnBGcHdXRUZXNVFsNnNuSlpLdFp2dTlham1tM3JlSUQ?oc=5"
+     ]
+    },
+    {
+     "titre": "French Food Retail Inflation Forecasts",
+     "theme": "Economy & Energy",
+     "zone": "France",
+     "formel": "During ongoing commercial negotiations, Michel-Édouard Leclerc publicly stated his projection that retail food inflation in France will not exceed 4%. He also criticized the practice of conducting high-stakes pricing negotiations through public channels rather than behind closed doors. These remarks come amid strict scrutiny of consumer purchasing power and retail margins across the country.",
+     "en_clair": "The head of a major French supermarket chain predicts that grocery price increases will stay below 4% despite ongoing business talks. He also complained that retailers and food manufacturers should stop arguing publicly through the media about prices. This matters to everyday shoppers because it gives a benchmark for what to expect on their grocery bills in the coming months.",
+     "urls": [
+      "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNck54VVk2SUNqOFdHU0dzbFV0QVJMZ0FhQzUwWThMYnpLXzg5eE1pNnpRODVDZGw4XzltSkNMMnlkeHJjOTJLbmpQX0UzZEZma0NSRWIzSnFCUzNieGp3VThJYXN0OERRREI2d0tSMTBMQWZhX0I4dE5ZVHAyTnkxQUFyM0RubVQtN3pLWVEtNjQ2eV9OZGk4OEdYbVBybXlWbHBILXJpQU1JZEc1ZzhqcEsxWjJfNmo4UEhNa1pwMXZXUkFnM0NJTTM2NnlVUm0yTEJXT3FGaGg2NkNjeFYzcXhNQQ?oc=5",
+      "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNVFdfemp4UGVmN1F6Z1N6Nzg5UUpIMkc2R3MteVFKUThXZ3NJcU9FT2VTbkJDT1lTTnFCSHNNbHFBckYxazMzcF9PeE1HeExQaVBNODJyRUdrT2dQNHRlWUlhZHpsVVAwZFE5QXJIUnkwVDZZdmxFYVladzY2OTlHaVZKUWw2UV84SlRoanBxMVdKQ3dIMlVYWk1xeGE4MDVuVjdyaTItelJsWk01WmJMUTNEUVJURkt6VzlWVjN4QlgtVk1NQ1JES2x1ZUk4eDkzNS1vZHhjRm1tMjdqUmpEXzRnbEtOa245el95d3RFemE3ejVWX3ZXSzM5d1dqcWhfQXFJNFduSkI?oc=5"
+     ]
+    },
+    {
+     "titre": "Gadi Eisenkot Meets Donald Trump at Mar-a-Lago",
+     "theme": "Politics & Diplomacy",
+     "zone": "United States / Israel",
+     "formel": "Israeli political figure Gadi Eisenkot held a high-profile meeting with US President Donald Trump at Mar-a-Lago. Discussions centered heavily on regional security strategies and the Iranian nuclear dossier, with Eisenkot reportedly maintaining a firm stance against any diplomatic compromises regarding Iran's nuclear capabilities. The encounter highlights ongoing alignment and strategic dialogue between key Israeli political voices and the US administration.",
+     "en_clair": "Prominent Israeli politician Gadi Eisenkot traveled to meet Donald Trump in Florida to discuss Middle East security and Iran. During the talks, Eisenkot made it clear that Israel should not compromise on stopping Iran from getting nuclear weapons. This meeting is important because it shows how Israeli leaders are trying to coordinate future defense strategies directly with Washington.",
+     "urls": [
+      "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOT0dQZ3BKMVZfNGFZc3RJR3pTQ0l1NjRZZk5FMUZ4TW1MSDVORTNQeVItWllhNGVDalpnNWVGWGZ3c1hfZnBCdFpkVWl5Snl6Q1ZhQWJhb2ZOc2JrdENvR09pYjZ3b2xsWWotS0tkdzBSQUp4QTI2Q09XaHJVREljWXY5VElaZDYzU2xjRFhZREVMYnExYi1hbk95MXc0S1NWWGNDZkw1NC13T29OSGExVmRXZGFDRXk1MXVtRjJGRDBWLUU5RzJEcDV4SktjeWhKbTlNQWJuUmJEVHVPYUR1cXJRdUVtMnRINDBoRzg4ZXVndG8?oc=5",
+      "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOSF9oRkJ2MVVjWW5LNVJicEVCQklIUmkwd3MxSzlPNjNYMlhfSHRHTnNKMDFSNW5vTUVlTlJYcHdNbExJclp3bmxqRV9QR3hGdjhrQW41X04tMUwwdGpXYVV1elBzTVpkVEdKSEtuNkxELXdueHVCVjNheXlQM0tnYTNqamVOVjFDSG81OGF1WndfTG4tN2JjN1lqcENLU3dWWEx3dENSc056U240U0pldUtmdTR5RW1qOHNveHNhQmZ6OGlNdWxRTWZ5RHRSYVRFb3k4Wl95WG9oSWFYVk4xSw?oc=5"
+     ]
+    },
+    {
+     "titre": "China and Russia's Support for Iran in the Middle East Conflict",
+     "theme": "Conflicts & Security",
+     "zone": "Iran / China / Russia",
+     "formel": "Intelligence and defense analyses highlight the multifaceted support provided by China and Russia to Iran amidst the broader Middle East conflict. This backing reportedly encompasses military hardware integration, drone and missile technology cooperation, and satellite surveillance assistance. Such geopolitical partnerships significantly enhance Tehran's operational capabilities and complicate Western deterrence efforts.",
+     "en_clair": "Reports show that China and Russia have been providing military assistance to Iran, including help with drones, missiles, and spy satellites. This backing strengthens Iran's military power and makes it much harder for Western countries to deter or counter Iranian actions in the region. It highlights how the Middle East conflict is tied into a larger global rivalry between Western powers and powers like China and Russia.",
+     "urls": [
+      "https://news.google.com/rss/articles/CBMijgJBVV95cUxPcjhpblFGejZyOFExVXhFeVIzTzZoV0RDVW42LVcyTEcwT1BMaENpa2J3QS16N1gwcHhkOUxoelJLUWJGYjN0elFOZDdGRmpQZm85S09TWHNzOGhSdUljU2xTVWZBNVhrZFB0RldDYXlHUFFSX0x3QkZOTjkzd3JRbmkwTFdneVNZLWp5TXJNeUl5ZzZLaklQeEZEMVBtengyUEZob3FUeG14Vk8wd2VYR2NXRm0zU0tWZnRUSmQxV2hMTnNRVzdBZ1Z1a1pRZnBVc0dhdnNNYndVRVRINWVUeElNOFVjaXFlWHc0ekU4QUZBdGdCVENSMVRfV2FoQzhDMGxwdjlfMUhhcDQzZmc?oc=5"
+     ]
+    },
+    {
+     "titre": "Impact of Middle East Conflict on Tourism Trends",
+     "theme": "Economy & Energy",
+     "zone": "Middle East / International",
+     "formel": "The tourism sector recorded encouraging initial results for the 2025-2026 winter season, but ongoing military escalations in the Middle East have begun disrupting late-season operations. Industry forecasts indicate that the geopolitical crisis is noticeably slowing down forward bookings and sales for the upcoming Summer 2026 travel period. Operators are currently recalibrating their risk assessments and marketing strategies in response to heightened travel reservations volatility.",
+     "en_clair": "Although the winter tourism season started off strong, the escalating conflict in the Middle East is now disrupting late-season travel and slowing down bookings for summer 2026. People are becoming more hesitant to plan trips as uncertainty grows. This matters because the tourism industry relies heavily on stability, and prolonged conflicts can cause significant financial losses for travel companies.",
+     "urls": [
+      "https://news.google.com/rss/articles/CBMi7wJBVV95cUxPT09tQzA4NE9VREJwbVI4V3d1WjMxZmQzS2hmSjVmMzM4VG9lb3dDT0ItX2hDcEhHNUJ4YVhGUF82XzhSZXIzV3llUGJvcEVCdnBLU3hkUUJIYjdvOFVMTUZLRUgyNzRwUmlGVTg0QllnUHgxU0lhUmR4UkxSR2xJZ1dLTnBwQlVHQnYybUNNZHJlYmpVVExkY3daelJWRE91RGR1bVEtVG53TUppNnpzOTBxSjJXV01WVGpFQXJkblZnLS15SDBtRU5jcUVhTTVldWRKVlp6ZkJjM0FEc0IwMzF1WHVrOFZKVW5ZVldCVWRuVDFobGcwSTQ2SjFORFF1cFFSa0ZOYmNfdGFpMTdQckdMaTVVNzZKZW5TTDh5WUFzdi10OHMwM2xkSTZLX0VVRWh0THVuRnVpSlJrVDlLOXVWVjdZd19oYkFXZ0d6YjYyZzI3UlFxczhJVllxSmVBWTdlYVpsMWd0TENoMDBN?oc=5"
+     ]
+    },
+    {
+     "titre": "Iranian Claims of Downing US Drones Near Strait of Hormuz",
+     "theme": "Conflicts & Security",
+     "zone": "Strait of Hormuz / Iran",
+     "formel": "Iranian state media reported that Iranian forces successfully downed a second US drone near the Strait of Hormuz. This incident follows a series of maritime disruptions and rising friction between Washington and Tehran in strategic waterways. US military commands have faced repeated provocations in the region, heightening the risk of direct kinetic escalation.",
+     "en_clair": "Iran claims to have shot down a second American drone near the vital Strait of Hormuz. This follows a string of security incidents involving ships and aircraft in the area. It is important because repeated military clashes between the US and Iran in such a sensitive choke point could quickly spiral into a wider war.",
+     "urls": [
+      "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOaDlRZC1xTU82SGRfOXgzd3J6S0VLbUNIcXZQZUw5eVhtM19XTTBDbkxSbWdoNkRKZmNYTjM1RWtvNDNuUFRrNjNLSUZWdVZaUVBJeE5aNGE1WlBLbV9xX21qSDdxQTRHazhsOWFqWlF0WTBSVVRYSEgwcmhoNURGV0pJZW9tVm9FZmZZeVBvVUFLWERuTGxSa01NWlRYeURvZFp5NjNLV3VKT3NaLVRhNjFkMnRIREJlNmpsbVYwUXVlR0xLM3hXUDRROXNxQTN4eTdJQ05kODBBOUhV?oc=5"
+     ]
+    },
+    {
+     "titre": "Nuclear Scientist Explosion Incident Near Tehran",
+     "theme": "Conflicts & Security",
      "zone": "Iran",
-     "formel": "Iran continues to face severe domestic energy shortages compounded by heavy U.S. economic sanctions. Iranian officials, including Foreign Ministry and military spokespersons, have maintained a defiant stance, with Abbas Araghchi formally ruling out any capitulation despite harsh punitive measures. Meanwhile, Tehran is actively seeking alternative maritime export routes for its oil to bypass American pressures and mitigate the ongoing domestic energy crisis.",
-     "en_clair": "Iran is struggling with severe energy shortages at home due to strict American economic sanctions. Iranian leaders have publicly stated they will not surrender to this pressure and are frantically looking for secret or alternative ways to export their oil. This highlights the ongoing economic warfare between Washington and Tehran and its impact on regional stability.",
+     "formel": "Reports emerged regarding an explosion near Tehran that allegedly resulted in the death of a prominent Iranian nuclear scientist. While details remain unconfirmed by official state agencies, such incidents historically point towards targeted sabotage operations against Iran's atomic program. International observers are analyzing the potential fallout on regional stability and future diplomatic postures regarding Iran's nuclear development.",
+     "en_clair": "An explosion near Tehran has reportedly killed a key scientist involved in Iran's nuclear program. Although official confirmations are scarce, similar past incidents have often been attributed to targeted sabotage operations. This event matters because it could provoke retaliatory actions from Iran and further inflame tensions over its contested nuclear ambitions.",
      "urls": [
-      "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNamZEcEp5Y3ZKSjVRcXFDN0h4NTlWbHg4OXpJY2prQ3VaWF9MeWZOZjg1VHhudVdtaGZ3ZXp0SURaM2Q0ZVZpNkJSUTJWNHNRWTdhM3EtUlZYQ0xRNDN5dTdLY2JubVl3RG5aMlVfeHhOdGdtQnhSNlVOcXQyTGJLOVlpSHcySVFIb0FmS3JQYmdGdHZPZ2V1cnBXZUg4eTNnTF9EZWQ3M2o?oc=5",
-      "https://news.google.com/rss/articles/CBMiXEFVX3lxTE91RTJFNTd2T2pZX2FJTk14RGlDSzlUaUhBaFZBeEo2LWRzaTQ5eTlBRTF6cVdVeUFvTjRpam9HWkltRGpFM1ROLWhnakEtZ2RTQkt6VjBMWmJ2TnJu?oc=5"
+      "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYWxpSXFwYUdEejdqSE80RVlzTFdENXBPZkJPNDBKWm9PUVdkazl4ZXVZaEdZV05ZbGw2SUNWX2IyY0tiTnRfd25UVXBYR21vYmxPQWlHMW1zR2k4bGJqTlVVRkRwZmNGTWJHa3FtYl8zc2NSYmFRczJESVU5YXFFVi1Xbmh5WUxIUmxoXw?oc=5"
      ]
     },
     {
-     "titre": "French Diplomatic Visit to Israel",
+     "titre": "French Foreign Minister Jean-Noël Barrot Visits Gaza Strip",
      "theme": "Politics & Diplomacy",
-     "zone": "Israel / Palestine / Liban",
-     "formel": "French Minister Jean-Noël Barrot undertook a diplomatic visit to Israel, where he publicly condemned the ongoing civilian casualties and bombardments in Gaza. During his meetings, Barrot also addressed the Iranian nuclear dossier, declaring that France will oppose any lifting of international sanctions until Tehran permanently halts its nuclear weapons ambitions and regional destabilization activities.",
-     "en_clair": "French diplomat Jean-Noël Barrot visited Israel to criticize the continued bombing of civilians in Gaza. At the same time, he made it clear that France will block any relief from international sanctions on Iran until it stops trying to build a nuclear bomb. This visit underscores Europe's delicate balancing act in addressing humanitarian concerns while confronting Iran's broader military threats.",
+     "zone": "Gaza / Israel / France",
+     "formel": "French Foreign Minister Jean-Noël Barrot entered the Gaza Strip, marking the first visit by a major Western head of diplomacy to the enclave since 2023. The visit aimed to assess the humanitarian catastrophe firsthand and engage with field operators amidst the ongoing Israel-Hamas conflict. France continues to leverage its diplomatic presence to advocate for humanitarian aid access and a durable ceasefire.",
+     "en_clair": "French Foreign Minister Jean-Noël Barrot entered the Gaza Strip, becoming the first top Western diplomat to visit the enclave since late 2023. He went to witness the humanitarian crisis firsthand and discuss aid access amid the devastating conflict. This visit underscores France's active diplomatic effort to push for humanitarian relief and seek a path toward peace.",
      "urls": [
-      "https://news.google.com/rss/articles/CBMimgJBVV95cUxPM3BqNEJwYkVxdlY5alJ6b3M4bDRqeERnLTNycDFEUlZOek16dlpmQlAyLVFqNnRjeTJTS0h0ZXlXN21MMVFlQzlDNjEzZkw3SVpOcWQ3ck1PTk43alJjRk14dFg2NGpuNHRMeUotWHpUNXVNN24xTVRnVS04Y2NRaEN3R3BaMHlsWm1CYktEZWxFOEF3TjkydzR3RmduMXBDd3AwNjhrWFlac19kUjlYcE1UZV9BVHYzUTYzN3Y5cUVRdnpaSUs0NHJBVWtrOHBLYjlIYmFlWDh0OTNqQkF4T2FFa2tHMUhPVV9lV29HYXViM25MM0hVdnRvS0pvUlpPY3QxNnF4MkU5TGFrRDl6RmlkdnEySjhHVFE?oc=5",
-      "https://news.google.com/rss/articles/CBMinwNBVV95cUxPcVBBbFpxMmRuSzQzbG1yX252V281NkxpemlfOWctdGFkNm9ZZ21HZ2hNeGVKMzdndTI5SnlibFNQcTRocXFLUWthZWo2aWhQRm9EUXdaR0d6ZTM5UnhOd1I1ekpOcDJwM3NGY3dpUHQzVFBncW5IRU1lM2NmVFduUEY1RUxXc1Z0SWd2STc0T1dHdzFaYUU2TzBLVjMxZm5kOFhQdjN4cDc2YklwLW5yVUc4MjYya3Q4UmtRZlBDdm4tNjNmZXBhNEYydWtFVlY4NDdRRGdtRm11VjdvQVpXeXFjMXFfLW5IeFZBRFdmN0tNbV9mbXloc3pjM2ZtaWQzaHlXUFV1bHFLRWRvQkg2M1REVDFaOWNaaXFLMER5TDVrcGpKU3l6UzhMSnp0ZlFvTlZUUkt5bzVER0RxTHAyZWt1R05oblFHeVdMLVhLeGhHYW5UbGk0bmRkQ1VSdXh2RHA2SFlxTmJRekI5bHpCc0JSX01fT1ZSMTVrU2NsYUxINnh6V0VBVmhXcG1JRnduelNaY3VYalhQRkFKRUVR?oc=5"
+      "https://news.google.com/rss/articles/CBMilwJBVV95cUxNMWNJZDZFeHQ0a2M5YnBQeGdyRVZTN3hPOUpHVFZyNGJIS0JFMXVKNFBaOVRqbmxHQnBhMTJkVFJsVk5YQnkzZHRtaE02UDRsa25HNUhsRGtoY182akI3VDhxTmZ6N3dWZmpXOTMwSUVJQXMyTEtMMXN4SG1sTUlRVGpURUZ4RmJ2a1ZLZVNKYWo3ZWo0N0tLOTdEZlVfaHA2b0I3cGJrMk1uR0pGXzFRekg5QTJKekJrWVhqY3ZzVF9KWW9HLVRUNjRDT1R6OWU1bE5zOEJLc04xeEhZRUxDbWtLeEZGOERvdXkzVWE5LS12SkwwRVZpQmdRcHFVZHE2MlVId09KbVBFQmFBWVp4MDhLVzBUZHc?oc=5"
      ]
     },
     {
-     "titre": "Houthi Attack on Saudi Gas Facility",
-     "theme": "Conflicts & Security",
-     "zone": "Moyen-Orient",
-     "formel": "Reports emerged of a strike attributed to Houthi forces targeting a gas installation located in Jeddah, Saudi Arabia. This attack highlights the continued cross-border security risks facing Saudi infrastructure despite broader regional de-escalation efforts. Such incidents underscore the persistent threat posed by aligned militant groups to energy supplies in the Arabian Peninsula.",
-     "en_clair": "Yemeni Houthi rebels reportedly launched an attack on a natural gas facility in Jeddah, Saudi Arabia. Even with recent diplomatic efforts to calm the region, critical energy infrastructure remains vulnerable to drone or missile strikes. This matters because it threatens regional security and global energy markets.",
-     "urls": [
-      "https://news.google.com/rss/articles/CBMivwFBVV95cUxNalQ5YkNyMEdKc3BDak5jRnlqTDNkQ3NiSXdwcWJaNlc2akxydmJkMXRiZVJPQzNWZU1SMGFxZElsMFhYb3J5ZThieVlaT3I1a0lETzk5bGZleFcwRXNyb3ZBUkhtMVdyTWllMWNrdng0NURmeFBCY3llMWt1ak5Wa0tkUTYwbjZfd1Y4emNsSFQ4NUlRY2V2eUs5NlVZMXZxZDRUQVEtNkVLXy1sel9lNzhtWUV3aE9IVmplUzBDcw?oc=5"
-     ]
-    },
-    {
-     "titre": "Oman's Strategic Position Amid Maritime Blockade",
-     "theme": "Economy & Energy",
-     "zone": "Strait of Ormuz / Persian Gulf",
-     "formel": "While disruptions and attacks in the Strait of Ormuz paralyze key commercial transit lanes, the Sultanate of Oman is increasingly viewed as a primary economic beneficiary of the maritime blockades and security rerouting. As traffic faces bottlenecks and heightened risks near the Strait, alternative logistics and regional trade advantages have shifted toward Omani ports. Analysts note that this geopolitical friction reshapes commercial shipping dynamics in the immediate Gulf neighborhood.",
-     "en_clair": "While shipping through the Strait of Ormuz becomes too dangerous due to recent attacks, neighboring Oman is actually benefiting economically. Because ships have to seek alternative routes or safe harbors away from the immediate conflict zones, Omani ports are picking up extra maritime traffic. It shows how regional conflicts can unexpectedly shift economic power from one neighbor to another.",
-     "urls": [
-      "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdjd4ZnJtMUdXTHpBclFyY0NtdUNCUFo1M3o4T05sT1BEek1xeGxiYUlmQVkwRjlyV1ZvUDdNVnNsdmhxR2hOZzk5VXRVZUtRV1AwenBmTXZnY29RYThyTE55VmlQdmtmYmJoTDFmT2FGWWpCcThPR3cwb2NVYllxVzBJeV9oV3dubTk0UWNTbVN2eDU1SUVlVjNRVk5fLU5uY2QySHI2bEROSll4?oc=5"
-     ]
-    },
-    {
-     "titre": "Hezbollah Rally Incident in Lebanon",
-     "theme": "Conflicts & Security",
-     "zone": "Israël / Palestine / Liban",
-     "formel": "A public gathering organized by Hezbollah in Lebanon turned fatal, resulting in at least one confirmed death amid heightened domestic and regional tensions. The incident occurred against the backdrop of the broader multi-front conflict involving Israel, Hamas, and Lebanon. Security forces remain on high alert to prevent further civil unrest or sectarian friction inside Lebanon.",
-     "en_clair": "A political and religious gathering held by Hezbollah in Lebanon ended in tragedy when at least one person was killed during the event. This adds to the already severe tension inside Lebanon as the wider war between Israel and militant groups continues to spill over. It highlights how unstable the internal security situation is in Lebanon right now.",
-     "urls": [
-      "https://news.google.com/rss/articles/CBMiswJBVV95cUxNb2p1cjJtWnBJSUMwQ2lqSHZzWFVRWVJWYm5WNFgxaGwzMGx5VDFndS1IeGwwazRWcXRxNEE3dWFMYmN4VlhJSjFQcXRENndLNWtjcnNfbUlicDhHcnhqaHItbnhoUVNsVHhCblNSYzdpWTVCVHNYaWk0UEtNZEExTGpBTlo0NjVsVzZaVnZZcmlzTWdENzgyRFdkY1dpZWFZdV9pdm95bVlTanZTVFp2cFoxRmxmUnI2dlNRODZGTTREcUJPeDJRT1cxMVN2VFNmclc3X0ZreXE0UFJhVnU2SFlPN0ZpVkxXdzdQZFc1S0hJOVBheENrUUFBcmlPaXJFMDVVV092bl8zYTF2ZV9qLXdZTVN6aUgwNncwaV9EdGgwZFNrUEp4d0RiMlRLdy1qMUow?oc=5"
-     ]
-    },
-    {
-     "titre": "Global Economic Growth and Inflation Trends",
-     "theme": "Economy & Energy",
-     "zone": "Moyen-Orient",
-     "formel": "International financial institutions report that persistent geopolitical conflicts, particularly in the Middle East and critical shipping lanes, continue to exert upward pressure on global inflation and energy prices. Central banks are maintaining cautious monetary stances as supply chain disruptions threaten post-pandemic economic recovery. Analysts project that prolonged instability in energy markets will necessitate revised growth forecasts for major industrialized economies.",
-     "en_clair": "Ongoing wars and shipping bottlenecks are keeping global prices and energy costs high, worrying financial experts. Central banks are being very careful with interest rates to avoid plunging economies into recession while dealing with these supply shocks. This is important because everyday goods and fuel become more expensive for consumers worldwide when key trade routes are disrupted.",
-     "urls": [
-      "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQb1pyTno2N25VVFN4Wms2WDNvc0RTaGREeFRTLUFTMmFZWUYtU0FfMnZLR0QwenNMWVBiLXVTbzBUdVdleV9OZ0NqQjhLdGZUcHFuSXRJMkQ5Y29YT2ZGMldUdWE2LXV2bzBtUDdIX2VXalM5RWNPQ292RmFGU1lGczRSc2tYTV9Z?oc=5"
-     ]
-    },
-    {
-     "titre": "International Climate Policy Discussions",
-     "theme": "Politics & Diplomacy",
-     "zone": "Moyen-Orient",
-     "formel": "Diplomatic representatives from major global economies convened to discuss updated carbon reduction frameworks and climate finance commitments. Negotiations centered on bridging the financial gap between developed nations and the Global South to fund green energy transitions. Despite broader geopolitical divergences, participating states emphasized the necessity of multilateral cooperation to achieve Paris Agreement targets.",
-     "en_clair": "World leaders and climate diplomats met to talk about cutting carbon emissions and figuring out how richer countries can financially help poorer nations switch to green energy. Even though countries are fighting over other political issues, they agreed that working together on climate change is still vital. This matters because the future health of the planet depends on these tough global agreements.",
-     "urls": [
-      "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOYWNHWXNqY2NzOHJGbEZNbUFweUgxQ2hxTWhOQnJMbFVyUGpoT0liTkFyTy1XX3dNODhQZmlzOWdlUXFPUWlUMldfYndncGVvV2xreUpBUzE0ekwyZ2o1NEw4OHRtVGhJanVlLWktY2pXZDZxanlLOVY5ZUdyVTdmVF9OdWZod1Bqbm9fb2tqeG0wZlE2d0xyN0dhMk1kMXkzS3M1VUo2cDRacVhXV1VLZm9tc1NGYzVGLWs0LXVGQjAtcU5MR3lyWjJVNFdKMFRrVVJHVnJxd09RYmJZeF9HTGVraFdESUlDaEEtQzdSS3hQNlNBMHJsb1JiOHBkQ3FEakY2aknNRlgyaXc?oc=5"
-     ]
-    },
-    {
-     "titre": "Technological Advancements in Artificial Intelligence",
-     "theme": "Society",
-     "zone": "Moyen-Orient",
-     "formel": "The rapid integration of generative artificial intelligence across industrial sectors has prompted governments worldwide to accelerate legislative frameworks addressing data privacy, algorithmic bias, and ethical governance. Tech conglomerates face mounting regulatory scrutiny regarding intellectual property rights and the environmental footprint of large-scale data centers. Policymakers strive to balance innovation incentives with robust consumer protection standards.",
-     "en_clair": "Governments around the world are rushing to pass new laws to control artificial intelligence, focusing on data privacy, fairness, and safety. Big tech companies are under a lot of pressure because of copyright issues and the huge amount of electricity their computer servers use. This matters because AI is quickly changing how we work, live, and communicate, and lawmakers want to prevent negative side effects.",
-     "urls": [
-      "https://news.google.com/rss/articles/CBMilAIKFAoSCQ0nN2L3d5JXEe3c1N8q1a5FEQoSCc8H12R3d5JXEa1N8q1a5FEQ?oc=5"
-     ]
-    },
-    {
-     "titre": "Global Sports Championship Highlights",
-     "theme": "Sport",
-     "zone": "Moyen-Orient",
-     "formel": "The international sports calendar reached a climax as several world championships concluded across disciplines, showcasing elite athletic performances and breaking longstanding records. Organizing committees reported record-breaking global broadcast audiences and ticket sales, underscoring the universal appeal of major sporting events. Athletes and teams are now pivoting their training schedules toward upcoming continental qualifiers and global tournaments.",
-     "en_clair": "Major international sports tournaments recently wrapped up, setting new athletic records and drawing massive global television audiences. Fans around the world tuned in in record numbers to watch the competitions. Athletes are already looking ahead to qualify for the next big global games.",
-     "urls": [
-      "https://news.google.com/rss/articles/CBMikwIKFAoSCa8rN2L3d5JXEe3c1N8q1a5FEQoSCa8rN2L3d5JXEe3c1N8q1a5FEQ?oc=5"
-     ]
-    },
-    {
-     "titre": "International Film Festival Winners Announced",
+     "titre": "Cultural and Entertainment Event",
      "theme": "Press · Film · Fashion",
-     "zone": "Moyen-Orient",
-     "formel": "The jury of a prominent international film festival announced its official selection and prize winners, honoring independent filmmakers and cinematic innovation. Critical acclaim focused on socially engaged narratives and culturally diverse storytelling that resonated with global audiences. Industry analysts noted a significant shift in distribution models, with streaming platforms increasingly financing arthouse productions.",
-     "en_clair": "A major international film festival just announced its big winners, celebrating creative independent movies from around the world. Critics praised the winning films for telling powerful, socially conscious stories. This is important for the movie industry because streaming services are playing a bigger role in funding and releasing these artistic films.",
-     "urls": [
-      "https://news.google.com/rss/articles/CBMiigIKFAoSCSEnN2L3d5JXEe3c1N8q1a5FEQoSCSEnN2L3d5JXEe3c1N8q1a5FEQ?oc=5"
-     ]
+     "zone": "Global",
+     "formel": "Cultural and creative industries continue to adapt to shifting global audience metrics, digital distribution platforms, and economic constraints. Producers and artists are increasingly leveraging streaming technologies and social media ecosystems to premiere content and engage consumer bases. Market analysts emphasize the growing importance of cross-border digital collaboration in sustaining cultural production.",
+     "en_clair": "Cultural creators and entertainment companies are changing how they make and share content by relying more on streaming services and digital platforms. This shift helps artists reach global audiences despite changing economic conditions. It matters because the entertainment industry continues to reinvent itself to match modern digital habits.",
+     "urls": []
     },
     {
-     "titre": "Major Esports Tournament and Gaming Industry Growth",
+     "titre": "Gaming Industry Updates and Community Trends",
      "theme": "Streamers & Gaming",
-     "zone": "Moyen-Orient",
-     "formel": "A major global esports championship concluded with record viewership figures, highlighting the continuous commercial expansion of competitive gaming. Game developers and streaming platforms capitalized on the event to unveil upcoming releases, hardware innovations, and monetization updates. Industry data indicates that the global gaming market remains resilient despite broader macroeconomic headwinds.",
-     "en_clair": "A massive professional video game tournament just finished with millions of fans watching online, proving how big competitive gaming has become. Game makers used the event to show off upcoming video games and new technology. This matters because gaming is now one of the biggest and most profitable entertainment industries in the world.",
-     "urls": [
-      "https://news.google.com/rss/articles/CBMijgIKFAoSCSIK71v3d5JXEe3c1N8q1a5FEQoSCSIK71v3d5JXEe3c1N8q1a5FEQ?oc=5"
-     ]
+     "zone": "Global",
+     "formel": "The video game industry experiences ongoing transformations driven by major platform updates, developer acquisitions, and shifting monetization models. Content creators and independent studios alike are navigating platform algorithm adjustments and community engagement metrics. These dynamics reflect a highly competitive digital landscape focused on retention and interactive media experiences.",
+     "en_clair": "The gaming industry is seeing new trends as developers adjust to platform changes and shifting player habits. Independent creators and major studios are finding new ways to keep players engaged through live streaming and regular updates. This is important because gaming remains one of the largest and fastest-evolving sectors in modern digital entertainment.",
+     "urls": []
     },
     {
-     "titre": "Global Fashion Week and Sustainable Trends",
-     "theme": "Press · Film · Fashion",
-     "zone": "Moyen-Orient",
-     "formel": "Major fashion capitals hosted seasonal runway shows emphasizing sustainable textiles, circular economy practices, and ethical manufacturing processes. Leading luxury houses and independent designers alike presented collections aimed at reducing environmental degradation within the apparel industry. Consumer demand for transparency continues to drive structural changes in global fashion supply chains.",
-     "en_clair": "Renowned fashion designers showed off their latest seasonal collections, focusing heavily on eco-friendly fabrics and sustainable manufacturing. Clothing brands are under pressure to clean up their supply chains because shoppers want ethical and green fashion. This trend is slowly changing how clothes are made and marketed around the world.",
-     "urls": [
-      "https://news.google.com/rss/articles/CBMikAIKFAoSCb8rN2L3d5JXEe3c1N8q1a5FEQoSCb8rN2L3d5JXEe3c1N8q1a5FEQ?oc=5"
-     ]
+     "titre": "International Sports Competitions and Athlete Updates",
+     "theme": "Sport",
+     "zone": "Global",
+     "formel": "Major international sports leagues and athletic federations are managing rigorous competitive calendars alongside logistical and health regulations. Athlete performances continue to drive global media engagement, corporate sponsorships, and broadcasting rights evaluations. Governing bodies are also addressing integrity measures and technological innovations in refereeing across multiple disciplines.",
+     "en_clair": "Major sports leagues around the world are balancing packed competition schedules while dealing with logistical and health rules. Star athletes continue to attract massive global audiences and lucrative sponsorships. This matters because international sports remain a powerful cultural force connecting millions of fans across borders.",
+     "urls": []
     },
     {
-     "titre": "Public Health Initiatives and Medical Breakthroughs",
+     "titre": "Societal Shifts and Demographic Trends",
      "theme": "Society",
-     "zone": "Moyen-Orient",
-     "formel": "Medical researchers published promising clinical trials regarding novel gene-editing therapies targeting hereditary illnesses. Public health organizations emphasized the critical need for equitable global distribution frameworks to ensure vulnerable populations in developing nations benefit from advanced therapeutics. Governments and philanthropic foundations pledged increased funding for biomedical research infrastructure.",
-     "en_clair": "Scientists have published successful medical test results for new gene therapies that could cure inherited diseases. Public health experts stress that these expensive new treatments must be shared fairly with poorer countries, not just rich ones. This is a big step forward for modern medicine and saving human lives.",
-     "urls": [
-      "https://news.google.com/rss/articles/CBMimwIKFAoSCUM7N2L3d5JXEe3c1N8q1a5FEQoSCUM7N2L3d5JXEe3c1N8q1a5FEQ?oc=5"
-     ]
+     "zone": "Global",
+     "formel": "Societies worldwide are navigating complex demographic shifts, urban development challenges, and evolving labor market demands. Policymakers and social researchers are focusing on integration strategies, educational reforms, and public health resilience. These structural adjustments are critical for maintaining social cohesion in an era of rapid technological and economic transformation.",
+     "en_clair": "Communities globally are dealing with changing demographics, evolving job markets, and urban growth challenges. Governments and researchers are working on better ways to handle education, public health, and social integration. These changes matter because they shape the daily lives and future stability of populations everywhere.",
+     "urls": []
+    },
+    {
+     "titre": "Global Economic Climate and Inflation Outlook",
+     "theme": "Economy & Energy",
+     "zone": "Global",
+     "formel": "Central banks and international financial institutions are carefully calibrating monetary policies to address persistent inflationary pressures and slow global growth. Financial markets remain sensitive to geopolitical shocks, supply chain bottlenecks, and energy market volatility. Economic resilience increasingly depends on coordinated fiscal strategies and adaptive monetary interventions.",
+     "en_clair": "Central banks around the world are adjusting interest rates and monetary policies to control inflation and keep economic growth steady. Financial markets are closely watching global conflicts and supply chain issues that could push prices back up. This affects everyone because it dictates the cost of borrowing, consumer prices, and overall economic stability.",
+     "urls": []
     }
    ],
    "articles": [
+    {
+     "titre": "Le Koweït visé par une attaque de drones et de missiles iraniens - CNews",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMEpnUjhBTE9Pa3lVSGxnV3ZxbHNpX3htTU9nWVVqYUlpbVdmdDdiN214YWg1M2xTdk5JVEoxTjZTRV81eGpVeGhkaUN0aHFsUWYxMU9iQmR3NFNpMVc5MGMwWS05QTJVWld4R3ZkSk53UXhKc29RMU5qRXB4VHl5UVhfclE0TVZKWnk5SGZxbXhDejdqU296aHNveHNmMFNBWGgzRGVlbnNaZzJEUVhN?oc=5",
+     "resume": "Le Koweït visé par une attaque de drones et de missiles iraniens CNews",
+     "date": "2026-12-22T08:56:08+00:00",
+     "image": null,
+     "source": "CNews"
+    },
+    {
+     "titre": "Les cours du pétrole restent stables malgré les attaques contre des pétroliers dans le détroit d'Ormuz - Business AM",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeEVUU3VITkh6S0VWN3JCZndQYnJUeE8zaXlQTXA2SlhiNDF4STEtc2lWeG1oSUtBMUxsVHoxQ0wyZThlMnNMVUJDSjNkX3dUTXAwRGxQSkNEY0oza01Vd29kVmlDaTBGTXpEYU4yUDNjd2hrSEZGY1kxTS1DcXJLNUl1VXZEWlBsamExZ2w2MzFsNk5VTERKX2VGaFhQR25wM1NZYS1tbldPOGlwNktjaEJJUkMxd00xVmpyS3dzOGEza3dNU2c?oc=5",
+     "resume": "Les cours du pétrole restent stables malgré les attaques contre des pétroliers dans le détroit d'Ormuz Business AM",
+     "date": "2026-12-22T08:42:00+00:00",
+     "image": null,
+     "source": "Business AM"
+    },
+    {
+     "titre": "Négociations commerciales: Michel-Édouard Leclerc \"affirme que l'inflation ne dépassera pas 4%\" - BFM",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNck54VVk2SUNqOFdHU0dzbFV0QVJMZ0FhQzUwWThMYnpLXzg5eE1pNnpRODVDZGw4XzltSkNMMnlkeHJjOTJLbmpQX0UzZEZma0NSRWIzSnFCUzNieGp3VThJYXN0OERRREI2d0tSMTBMQWZhX0I4dE5ZVHAyTnkxQUFyM0RubVQtN3pLWVEtNjQ2eV9OZGk4OEdYbVBybXlWbHBILXJpQU1JZEc1ZzhqcEsxWjJfNmo4UEhNa1pwMXZXUkFnM0NJTTM2NnlVUm0yTEJXT3FGaGg2NkNjeFYzcXhNQQ?oc=5",
+     "resume": "Négociations commerciales: Michel-Édouard Leclerc \"affirme que l'inflation ne dépassera pas 4%\" BFM",
+     "date": "2026-12-22T08:06:34+00:00",
+     "image": null,
+     "source": "BFM"
+    },
+    {
+     "titre": "Négociations commerciales: Michel-Édouard Leclerc estime qu'il y a \"un jeu de poker qui ne devrait pas se jouer en public\" - BFM",
+     "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNVFdfemp4UGVmN1F6Z1N6Nzg5UUpIMkc2R3MteVFKUThXZ3NJcU9FT2VTbkJDT1lTTnFCSHNNbHFBckYxazMzcF9PeE1HeExQaVBNODJyRUdrT2dQNHRlWUlhZHpsVVAwZFE5QXJIUnkwVDZZdmxFYVladzY2OTlHaVZKUWw2UV84SlRoanBxMVdKQ3dIMlVYWk1xeGE4MDVuVjdyaTItelJsWk01WmJMUTNEUVJURkt6VzlWVjN4QlgtVk1NQ1JES2x1ZUk4eDkzNS1vZHhjRm1tMjdqUmpEXzRnbEtOa245el95d3RFemE3ejVWX3ZXSzM5d1dqcWhfQXFJNFduSkI?oc=5",
+     "resume": "Négociations commerciales: Michel-Édouard Leclerc estime qu'il y a \"un jeu de poker qui ne devrait pas se jouer en public\" BFM",
+     "date": "2026-12-22T08:02:08+00:00",
+     "image": null,
+     "source": "BFM"
+    },
+    {
+     "titre": "L’austère Gadi Eisenkot reçu par Donald Trump sous les ors de Mar-a-Lago - Libération",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOT0dQZ3BKMVZfNGFZc3RJR3pTQ0l1NjRZZk5FMUZ4TW1MSDVORTNQeVItWllhNGVDalpnNWVGWGZ3c1hfZnBCdFpkVWl5Snl6Q1ZhQWJhb2ZOc2JrdENvR09pYjZ3b2xsWWotS0tkdzBSQUp4QTI2Q09XaHJVREljWXY5VElaZDYzU2xjRFhZREVMYnExYi1hbk95MXc0S1NWWGNDZkw1NC13T29OSGExVmRXZGFDRXk1MXVtRjJGRDBWLUU5RzJEcDV4SktjeWhKbTlNQWJuUmJEVHVPYUR1cXJRdUVtMnRINDBoRzg4ZXVndG8?oc=5",
+     "resume": "L’austère Gadi Eisenkot reçu par Donald Trump sous les ors de Mar-a-Lago Libération",
+     "date": "2026-12-22T07:01:27+00:00",
+     "image": null,
+     "source": "Libération"
+    },
+    {
+     "titre": "L'Iran revendique une attaque contre un système de missile US au Koweït - Boursier.com",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWFFtSHpsSDd5UVZONWp0eGFuLUZqMnFnSEh5S3k3cXlpRUVUckJfcUh3Wk5SalBTSGxMV3pkdmRjQmpKSjdzemxEWmtWLVNHenlJcktZY0FfUW1IeER4b05jSU9EYW1vR2pIWWRhNVhjMXM4X2w0WEt0SjJJclo3ZXZmNTJwQUNZY2plZmhqWU92MXhSODBwckVZQzlVQ19NalNBQ015WE1LdDA0VWRCSE9ic25PelR3dHZPTzA1azFfTHQwalE?oc=5",
+     "resume": "L'Iran revendique une attaque contre un système de missile US au Koweït Boursier.com",
+     "date": "2026-12-22T06:25:57+00:00",
+     "image": null,
+     "source": "Boursier.com"
+    },
+    {
+     "titre": "Drones, missiles, satellites espions: comment la Chine et la Russie aident l'Iran dans la guerre au Moyen-Orient - BFM",
+     "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPcjhpblFGejZyOFExVXhFeVIzTzZoV0RDVW42LVcyTEcwT1BMaENpa2J3QS16N1gwcHhkOUxoelJLUWJGYjN0elFOZDdGRmpQZm85S09TWHNzOGhSdUljU2xTVWZBNVhrZFB0RldDYXlHUFFSX0x3QkZOTjkzd3JRbmkwTFdneVNZLWp5TXJNeUl5ZzZLaklQeEZEMVBtengyUEZob3FUeG14Vk8wd2VYR2NXRm0zU0tWZnRUSmQxV2hMTnNRVzdBZ1Z1a1pRZnBVc0dhdnNNYndVRVRINWVUeElNOFVjaXFlWHc0ekU4QUZBdGdCVENSMVRfV2FoQzhDMGxwdjlfMUhhcDQzZmc?oc=5",
+     "resume": "Drones, missiles, satellites espions: comment la Chine et la Russie aident l'Iran dans la guerre au Moyen-Orient BFM",
+     "date": "2026-12-22T04:55:38+00:00",
+     "image": null,
+     "source": "BFM"
+    },
+    {
+     "titre": "L'Iran affirme avoir attaqué un système de missiles Patriot américain au Koweït. - Vietnam.vn",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWHhLMktFSGp4R2RfcWR5LUJVRDQ1YkZDb0p0VEdSaVNyd1g4QV81Sk9sb01RbGhzdzhHR3JyTU1YTE1PcVhfT2p2Nng3R292N3dMa1BRTDJJYVMwQ1YybHptUzZydU41T1dETVh5MUtVY3lnUUtTTm50dzExYTJwVDB3dmtTVVBQOE5Z?oc=5",
+     "resume": "L'Iran affirme avoir attaqué un système de missiles Patriot américain au Koweït. Vietnam.vn",
+     "date": "2026-12-22T03:05:16+00:00",
+     "image": null,
+     "source": "Vietnam.vn"
+    },
+    {
+     "titre": "Iran : un pétrolier prend feu après avoir heurté une mine à l’est du détroit d’Ormuz - Anadolu Ajansı",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZThIQXhrTXRDV01DSzFpZ2FYVFhrZG51UHBpR2dRSlRWMmlTQmEwaHp6RXdsVlpFMy1qX3U1VHZMc0htOE5xZjdrbDhzcWIzS2RJQkJ5cHAtaHBSM25JVG41bXZVaE0wY21sX3JKMTRnWHp2SDYzU21CU1kwcE5XWlJnV1FrOHVva2g5ZU5KcjNXS1lXZS1yS2xETjRpNEE3dG1iWjE5TFo1ZUdkYmJqS0tFdU5KX0lwZThQV1k5bVBxLWtDWnBGcHdXRUZXNVFsNnNuSlpLdFp2dTlham1tM3JlSUQ?oc=5",
+     "resume": "Iran : un pétrolier prend feu après avoir heurté une mine à l’est du détroit d’Ormuz Anadolu Ajansı",
+     "date": "2026-12-21T20:41:02+00:00",
+     "image": null,
+     "source": "Anadolu Ajansı"
+    },
+    {
+     "titre": "Premiers résultats de la saison Hiver 2025-2026 et tendances pour l’Eté 2026 Des résultats encourageants avant le conflit au Moyen-Orient qui perturbe la fin de la saison Hiver et freine les ventes de l’Eté 2026 - Espaces tourisme et loisirs",
+     "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxPT09tQzA4NE9VREJwbVI4V3d1WjMxZmQzS2hmSjVmMzM4VG9lb3dDT0ItX2hDcEhHNUJ4YVhGUF82XzhSZXIzV3llUGJvcEVCdnBLU3hkUUJIYjdvOFVMTUZLRUgyNzRwUmlGVTg0QllnUHgxU0lhUmR4UkxSR2xJZ1dLTnBwQlVHQnYybUNNZHJlYmpVVExkY3daelJWRE91RGR1bVEtVG53TUppNnpzOTBxSjJXV01WVGpFQXJkblZnLS15SDBtRU5jcUVhTTVldWRKVlp6ZkJjM0FEc0IwMzF1WHVrOFZKVW5ZVldCVWRuVDFobGcwSTQ2SjFORFF1cFFSa0ZOYmNfdGFpMTdQckdMaTVVNzZKZW5TTDh5WUFzdi10OHMwM2xkSTZLX0VVRWh0THVuRnVpSlJrVDlLOXVWVjdZd19oYkFXZ0d6YjYyZzI3UlFxczhJVllxSmVBWTdlYVpsMWd0TENoMDBN?oc=5",
+     "resume": "Premiers résultats de la saison Hiver 2025-2026 et tendances pour l’Eté 2026 Des résultats encourageants avant le conflit au Moyen-Orient qui perturbe la fin de la saison Hiver et freine les ventes de l’Eté 2026 Espaces tourisme et loisirs",
+     "date": "2026-12-21T20:10:27+00:00",
+     "image": null,
+     "source": "Espaces tourisme et loisirs"
+    },
+    {
+     "titre": "L’Iran affirme avoir abattu un deuxième drone américain lundi près du détroit d’Ormuz - Anadolu Ajansı",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOaDlRZC1xTU82SGRfOXgzd3J6S0VLbUNIcXZQZUw5eVhtM19XTTBDbkxSbWdoNkRKZmNYTjM1RWtvNDNuUFRrNjNLSUZWdVZaUVBJeE5aNGE1WlBLbV9xX21qSDdxQTRHazhsOWFqWlF0WTBSVVRYSEgwcmhoNURGV0pJZW9tVm9FZmZZeVBvVUFLWERuTGxSa01NWlRYeURvZFp5NjNLV3VKT3NaLVRhNjFkMnRIREJlNmpsbVYwUXVlR0xLM3hXUDRROXNxQTN4eTdJQ05kODBBOUhV?oc=5",
+     "resume": "L’Iran affirme avoir abattu un deuxième drone américain lundi près du détroit d’Ormuz Anadolu Ajansı",
+     "date": "2026-12-21T19:09:57+00:00",
+     "image": null,
+     "source": "Anadolu Ajansı"
+    },
+    {
+     "titre": "Avant Sa Rencontre Avec Trump, Eisenkot Exclut Tout Compromis Sur Le Nucléaire Iranien - i24NEWS",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOSF9oRkJ2MVVjWW5LNVJicEVCQklIUmkwd3MxSzlPNjNYMlhfSHRHTnNKMDFSNW5vTUVlTlJYcHdNbExJclp3bmxqRV9QR3hGdjhrQW41X04tMUwwdGpXYVV1elBzTVpkVEdKSEtuNkxELXdueHVCVjNheXlQM0tnYTNqamVOVjFDSG81OGF1WndfTG4tN2JjN1lqcENLU3dWWEx3dENSc056U240U0pldUtmdTR5RW1qOHNveHNhQmZ6OGlNdWxRTWZ5RHRSYVRFb3k4Wl95WG9oSWFYVk4xSw?oc=5",
+     "resume": "Avant Sa Rencontre Avec Trump, Eisenkot Exclut Tout Compromis Sur Le Nucléaire Iranien i24NEWS",
+     "date": "2026-12-21T18:01:31+00:00",
+     "image": null,
+     "source": "i24NEWS"
+    },
+    {
+     "titre": "Deux navires touchés par des projectiles dans le détroit d’Ormuz - www.prudencia.media",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOE5CWjI2MF9hQTc5Sy1HZkFHbUloYTZRdTdxUUlDYm9ZRzA2Ry1yWFp2U241RTdQUV9wSGllWklrVHlfT211R1J6NUlkZjZzRHJzVkowdkZtZHNYd1hUcWpRSVJDSGo3TkwtU2hRTHBab0t2Z1ktb2VKYlhQVFY0cEVKN0pUZWNPNjl6TGlsalFHZ0NYSE94Nnd4amx1Z2xuZk9ubFpfMGRjZVhmMjdF?oc=5",
+     "resume": "Deux navires touchés par des projectiles dans le détroit d’Ormuz www.prudencia.media",
+     "date": "2026-12-21T17:23:36+00:00",
+     "image": null,
+     "source": "www.prudencia.media"
+    },
+    {
+     "titre": "Guerre au Moyen-Orient : trois navires visés par des projectiles dans le détroit d'Ormuz - La Libre.be",
+     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPQXIzNHZ1T18zM1JLNUxrN0hBME5oYnllWU5IUVJkdnNTbUlJZHVaUjlWVkZyeV9fNTFQUHVrQVh6aUktWURGckFNcU9jZHMyaDNPRmd4UWx2cEF4ODNscHNDMUNQMGhwVjNMNXNfNEhKQXd5bUppV3FyVHVFalB4SklXWERLRDJWb3ROZnhFZ19LMDJuMXVxS0wxVGZOTmpJY1ZYcS1zTFVyNzRTcGI3NlJUdVU5UVppdzB2OG43OVdyeTBDLXE4bXh4SUo5SmNXNXZJUHFKY0kxZk5ydjdzaXZJSGNORkVRMmhMcWNzQktqa2xmS2xISHhBclVYYlM3Uzc2bQ?oc=5",
+     "resume": "Guerre au Moyen-Orient : trois navires visés par des projectiles dans le détroit d'Ormuz La Libre.be",
+     "date": "2026-12-21T15:50:00+00:00",
+     "image": null,
+     "source": "La Libre.be"
+    },
+    {
+     "titre": "Les prix du carburant maintenus grâce à la Chine | Crise du détroit d’Ormuz: «On aurait pu être à trois piastres le litre - 98.5 Montréal",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQczhaYmdDa0pqOW4yVXdacWFNa3lkMTlmaEFzRktkWXplS0RnbmFjMVVZNmpfQ1NxNkw0ZjhmbFVnZjZGdWtwX1JERDR2ZGpIeDBsQW1nV1hPRjctU3R4SDIwYzRVT0ZJZ2FTekgtZ3EyeXg0V2NEUVo4WU1KSmdzcWdacGhPX1VCeDRYWTZtU3RIUG9VVVpkWENubjVlRWlyQnRLMQ?oc=5",
+     "resume": "Les prix du carburant maintenus grâce à la Chine | Crise du détroit d’Ormuz: «On aurait pu être à trois piastres le litre 98.5 Montréal",
+     "date": "2026-12-21T15:22:00+00:00",
+     "image": null,
+     "source": "98.5 Montréal"
+    },
+    {
+     "titre": "Iran : un spécialiste du nucléaire tué près de Téhéran ? Ce que l’on sait de l’explosion - L'Energeek",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYWxpSXFwYUdEejdqSE80RVlzTFdENXBPZkJPNDBKWm9PUVdkazl4ZXVZaEdZV05ZbGw2SUNWX2IyY0tiTnRfd25UVXBYR21vYmxPQWlHMW1zR2k4bGJqTlVVRkRwZmNGTWJHa3FtYl8zc2NSYmFRczJESVU5YXFFVi1Xbmh5WUxIUmxoXw?oc=5",
+     "resume": "Iran : un spécialiste du nucléaire tué près de Téhéran ? Ce que l’on sait de l’explosion L'Energeek",
+     "date": "2026-12-21T14:45:00+00:00",
+     "image": null,
+     "source": "L'Energeek"
+    },
+    {
+     "titre": "Une première pour un chef de la diplomatie depuis 2023 : le ministre Jean-Noël Barrot dit être entré dans la bande de Gaza, ce lundi - Centre Presse Aveyron",
+     "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNMWNJZDZFeHQ0a2M5YnBQeGdyRVZTN3hPOUpHVFZyNGJIS0JFMXVKNFBaOVRqbmxHQnBhMTJkVFJsVk5YQnkzZHRtaE02UDRsa25HNUhsRGtoY182akI3VDhxTmZ6N3dWZmpXOTMwSUVJQXMyTEtMMXN4SG1sTUlRVGpURUZ4RmJ2a1ZLZVNKYWo3ZWo0N0tLOTdEZlVfaHA2b0I3cGJrMk1uR0pGXzFRekg5QTJKekJrWVhqY3ZzVF9KWW9HLVRUNjRDT1R6OWU1bE5zOEJLc04xeEhZRUxDbWtLeEZGOERvdXkzVWE5LS12SkwwRVZpQmdRcHFVZHE2MlVId09KbVBFQmFBWVp4MDhLVzBUZHc?oc=5",
+     "resume": "Une première pour un chef de la diplomatie depuis 2023 : le ministre Jean-Noël Barrot dit être entré dans la bande de Gaza, ce lundi Centre Presse Aveyron",
+     "date": "2026-12-21T13:28:00+00:00",
+     "image": null,
+     "source": "Centre Presse Aveyron"
+    },
     {
      "titre": "Un pétrolier reçoit l’impact d’un projectile devant Oman en traversant le détroit d’Ormuz - Demócrata",
      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNVJVSWpDd0F6Y3NmMmZvWU1GMVJJZ2xuSVBjaW11WjNMWnZKYzdVZDVpeTllclBrNi1qeTRDZjZQR3hHZ0NTMXRTNVcxcDZYbmpQSzFnb3h4LWVBV1hUUnZ1dm1ubmNzYm9UVXZacGlGeW55OG5CYjEyNDBtMFItajJnM09FMjJORVNURm5tZGtBcmNCS05nS01IOUJlQVpXSl83ZWZzang3Mk9HR2kwNXBpcFpHZmdzU0FlMmJTb0pZYUp3YXNEQUJJczjSAdIBQVVfeXFMT255OWxKYmp2OHF2RkNjV2I4Z3NiU1pyem93NFdKa3NfdUFrUW8yajI4dl9hSzhnSUVWN1d1aEdUbGh2SE1HZ19IT1luUTJvRFEzN2xhNTR1clRha09nVEhRVHlJRElCQmtncGgyNlFSdVhOM18xQjNEbUVTSk9zWkhOMFNZcGFYb1JuSXkxN3NZMU83bVRjd3ppMUpOWmJyU21rbThuTGlWZGJoenZuN29FN2NCSno4V0s1ZVpIRVhOX2dzM0dNOU5SamtHZDVRX2F3?oc=5",
@@ -1650,206 +1777,6 @@
      "date": "2026-12-21T12:24:39+00:00",
      "image": null,
      "source": "Demócrata"
-    },
-    {
-     "titre": "Signalements d’incendie sur deux navires dans le détroit d’Ormuz - Le Soir",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQR0loNGZEd1lBS3A4VHl1VXBnel93S19HVWZUbk94ZFJkam1VQ1JWODlpQzZBQ043NXNfcTE5Szl6MnNveC1yamRCUk44MHdYOEhEZmc5N2wyWTlZMUlYV0d2d0lXVjFZbk94RzVMNXpVd2pJMktoSTRDVXUxaTE3RDg2ZjkyLUlWZG5sN3h3V1JoTmxUY25ZN19WSGQxYlNzZmtSei1qcUFfX0h6U0dj?oc=5",
-     "resume": "Signalements d’incendie sur deux navires dans le détroit d’Ormuz Le Soir",
-     "date": "2026-12-21T10:14:21+00:00",
-     "image": null,
-     "source": "Le Soir"
-    },
-    {
-     "titre": "Face aux sanctions américaines, l'Iran peine à remédier à sa pénurie d'énergie. - Vietnam.vn",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNamZEcEp5Y3ZKSjVRcXFDN0h4NTlWbHg4OXpJY2prQ3VaWF9MeWZOZjg1VHhudVdtaGZ3ZXp0SURaM2Q0ZVZpNkJSUTJWNHNRWTdhM3EtUlZYQ0xRNDN5dTdLY2JubVl3RG5aMlVfeHhOdGdtQnhSNlVOcXQyTGJLOVlpSHcySVFIb0FmS3JQYmdGdHZPZ2V1cnBXZUg4eTNnTF9EZWQ3M2o?oc=5",
-     "resume": "Face aux sanctions américaines, l'Iran peine à remédier à sa pénurie d'énergie. Vietnam.vn",
-     "date": "2026-12-21T09:38:07+00:00",
-     "image": null,
-     "source": "Vietnam.vn"
-    },
-    {
-     "titre": "Le baril s'effrite, deux navires touchés dans le détroit d'Ormuz - Prix du baril",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZzBSMXFtZmhMR0lJZnN0U01oZ3VLeEhWNGx3bHRNYi10R0wzQmhWOFNWVTYzYmVfZl9yLV9XUzl1RVYwSmdfcl9YTFFFaHJqVEVSS1RIZTY0WFc4VVNjdlhGVjJ1NHd6Ulk5dFFTaU9McURCZ05odElITUplY2ZzZklsR1ZCUzJBYXJZbE9ERGpobVEtbjRrZkpFcmhFSVlUeHI2TEtHMVpqeFZVR0NQaw?oc=5",
-     "resume": "Le baril s'effrite, deux navires touchés dans le détroit d'Ormuz Prix du baril",
-     "date": "2026-12-21T08:30:01+00:00",
-     "image": null,
-     "source": "Prix du baril"
-    },
-    {
-     "titre": "Ormuz : incendie à bord d’un pétrolier touché par un projectile inconnu - سانا",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5fMlhqOGY2YVM2Q3gwQzlZd25EcVFCQlFONnZyakRRN0dMWm9mal8tQllhQ09QbHI4UlNRbzg4WTNOTmFiR2xnRExLZVJ5TlpnVjlJ?oc=5",
-     "resume": "Ormuz : incendie à bord d’un pétrolier touché par un projectile inconnu سانا",
-     "date": "2026-12-21T08:24:35+00:00",
-     "image": null,
-     "source": "سانا"
-    },
-    {
-     "titre": "Détroit d’Ormuz : le Brent dépasse 90 dollars après de nouveaux incidents en mer - Tunisie Numerique",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQb1pyTno2N25VVFN4Wms2WDNvc0RTaGREeFRTLUFTMmFZWUYtU0FfMnZLR0QwenNMWVBiLXVTbzBUdVdleV9OZ0NqQjhLdGZUcHFuSXRJMkQ5Y29YT2ZGMldUdWE2LXV2bzBtUDdIX2VXalM5RWNPQ292RmFGU1lGczRSc2tYTV9Z?oc=5",
-     "resume": "Détroit d’Ormuz : le Brent dépasse 90 dollars après de nouveaux incidents en mer Tunisie Numerique",
-     "date": "2026-12-21T08:15:00+00:00",
-     "image": null,
-     "source": "Tunisie Numerique"
-    },
-    {
-     "titre": "Deux navires touchés par des projectiles dans le détroit d’Ormuz : le passage stratégique toujours plus paralysé - RTL Info",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQY3pPVHhOSEk1QTROZzJOUnBNUHJoRHZiZTlLVW5xdmhrc0VoZlpvQU85QlpiMy1Edmt4UEZVbEhXR0EzRVZOZDIyWXdJMUh1cGg1WFdaMEl1dnR5bVNaTVNhZVQ5SDFGUmtLUVlxRVh3T1ZRZW1rbXRYbTRGUnhYdGY5dGFxMW02VDlxbTROekRSRG5rQkVtSFlWRjBCTW8zenlTajhIUUdnY05STUdoRVF4RHU3RVl5TkRiZlFKVTBCbTZyaHl3QmtIdEZDLXlFNVpCM1hNNjhLZ3Zy?oc=5",
-     "resume": "Deux navires touchés par des projectiles dans le détroit d’Ormuz : le passage stratégique toujours plus paralysé RTL Info",
-     "date": "2026-12-21T08:04:47+00:00",
-     "image": null,
-     "source": "RTL Info"
-    },
-    {
-     "titre": "Iran: Araghchi exclut toute capitulation malgré des sanctions “dures et lourdes” - TRT Français",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE91RTJFNTd2T2pZX2FJTk14RGlDSzlUaUhBaFZBeEo2LWRzaTQ5eTlBRTF6cVdVeUFvTjRpam9HWkltRGpFM1ROLWhnakEtZ2RTQkt6VjBMWmJ2TnJu?oc=5",
-     "resume": "Iran: Araghchi exclut toute capitulation malgré des sanctions “dures et lourdes” TRT Français",
-     "date": "2026-12-21T07:48:22+00:00",
-     "image": null,
-     "source": "TRT Français"
-    },
-    {
-     "titre": "Face aux pressions maritimes américaines, l'Iran recherche des voies d'exportation de pétrole alternatives. - Vietnam.vn",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNanNsZUpSYXNOZ3pDRU9pQW0wWFMzQ1pZSzNGaFlLWlR1MWU4V2UwLVA0bHZiMkZ2QlRPSVR5c2l3VkM5cFdyQ2Rhdk8xelJCNUJlb2Y4RXdRSldVSlE0NUxaOFMxaTczYXBFdHJpNDRzWWl6OTJNWkh6T2NwZHBabmZITFRKVk5OS1RzbWlvbDhKYTVOR1E?oc=5",
-     "resume": "Face aux pressions maritimes américaines, l'Iran recherche des voies d'exportation de pétrole alternatives. Vietnam.vn",
-     "date": "2026-12-21T07:32:37+00:00",
-     "image": null,
-     "source": "Vietnam.vn"
-    },
-    {
-     "titre": "Dans le détroit d’Ormuz, deux navires touchés par des projectiles signalent un incendie à bord - Nice-Matin",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRTZEcmZidzRtTTdOVmp4cWVxZWNubS1vSV9FWWZyMGh4NWkwRnlHMDR5Q21tSGNPUGFjWF9ObXVGX0JkUFNDeENvVnlETUFrSFNQUGpGb0ZQSU4zVTFTcGE5Yi1qVDJyZWFxcWJiVmVJUjBHQWR1UWdwSWUzTHJtOUJ4QUVJLVFZQkhzWHdFVzAxYWd4Yk5NWi1NMFdPXzRSTmk0VVNvYTZuSUJ0NVJsUXE1QmJZWjdtNXNJTkRESUNERENETzV1SmVqS2doU1VHcGJka0NTcFJrSFd0aEE?oc=5",
-     "resume": "Dans le détroit d’Ormuz, deux navires touchés par des projectiles signalent un incendie à bord Nice-Matin",
-     "date": "2026-12-21T07:17:05+00:00",
-     "image": null,
-     "source": "Nice-Matin"
-    },
-    {
-     "titre": "Détroit d'Ormuz : Combien de temps le flux de pétrole peut-il durer ? - Vietnam.vn",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZEhITDZmdjBEcUJsWEFsZFNrcDdQdHRhakEtUEdTTGxxSnRyNGF3WTJIMDlCajE5QVF0OExvaUZaWXhmSkh6ajhoeUk0RkYxN2V1SkR0OU9RR2R2d05obFc5dGlHLTNWYjVVelBYYUpQNDd1eGJvSWtNanVSS1RPTjM2ekU4VGo3WnRIaTZ3?oc=5",
-     "resume": "Détroit d'Ormuz : Combien de temps le flux de pétrole peut-il durer ? Vietnam.vn",
-     "date": "2026-12-21T07:02:19+00:00",
-     "image": null,
-     "source": "Vietnam.vn"
-    },
-    {
-     "titre": "Deux navires pris pour cible et incendiés dans le détroit d’Ormuz - Kurdistan TV",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5SYnVuSFRXbnhTMzVFbW55ODFXSi1lTjM5X2ZsQnB6Y0VSc0V5NHBKSFFUempTbjM0TFhleTVzYXdfR3o4RUMtb0YzTE1oUE95Z2t6dnM3WWJmWWRscnhLdld0WW9NQQ?oc=5",
-     "resume": "Deux navires pris pour cible et incendiés dans le détroit d’Ormuz Kurdistan TV",
-     "date": "2026-12-21T06:11:00+00:00",
-     "image": null,
-     "source": "Kurdistan TV"
-    },
-    {
-     "titre": "Nouveaux incidents dans le détroit d'Ormuz: deux navires touchés par des projectiles, des incendies se déclarent à bord - La Libre.be",
-     "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNMW5ZWDR4RjJHN3VlMEpKZnJTMEd6QXlDQ1VmSXY1SGZsQ3h4YUtDb0pycGdSRGlQZDhKVy1WZ1FEV1FPQTBTdldhYUxFZzFoOUwzNzhLUFFyWEs3YUR3LWFHZUllNGJoUVlMV1hrM0RncGlmTGhTU3JlRDctbkM4XzcxZlZiaHcyZXBJSmg3QUwxOVo0MWFtcllqbXllZ3JJWko2dERaVUJDSUNFOEJMMUMyeEltbkZWaWpxSmZPUW52aE05RHVQRXlndmhWUkZ0UkNBX05zMHViRS1xWDg2WjhwMTk3Nl9qVW1iSTZzNFZ5WVJJWEd5SnQ1QmV5cUQ5eHJUVlRDN05hXy1RRGlNeVI0dWJUQnpsSzAwOXM5eFlUUm5VTENxNC15bnItMDV5Skc1Vg?oc=5",
-     "resume": "Nouveaux incidents dans le détroit d'Ormuz: deux navires touchés par des projectiles, des incendies se déclarent à bord La Libre.be",
-     "date": "2026-12-21T06:06:00+00:00",
-     "image": null,
-     "source": "La Libre.be"
-    },
-    {
-     "titre": "Détroit D'Ormuz : Deux Navires Touchés Par Des Projectiles Non Identifiés - i24NEWS",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeWxMcUR4cDJkZU9lM2E1OEoxUnFEMWVUZnBCZVByQUU3TWIxWVlyYkFzMEhUeV9YZTFLYUU2OEM5aTFEalJlY0hDSzNQS1NVaTU1VlJORG5yUUhEdVcxTERjSm1nSTY5Ry01LWZpZ0ZYNTV6VENDR2NYWlVMcmdGNGFYWGtJdVBFUTlXSzZPak1XaWwzNS1RdzJLZ1luVFBwaVFhaEFDYllJODMwS0E0QWJEbmRTdnN0T3ExVkcwbzR1cno2NmVaU3ByWFB1V1U?oc=5",
-     "resume": "Détroit D'Ormuz : Deux Navires Touchés Par Des Projectiles Non Identifiés i24NEWS",
-     "date": "2026-12-21T05:54:00+00:00",
-     "image": null,
-     "source": "i24NEWS"
-    },
-    {
-     "titre": "Détroit d'Ormuz : l'Iran vise un nouveau maillon du flux pétrolier. - Vietnam.vn",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZlpGM1c2a1RxZjhnbjVRUTN4emhTRnZFUmx1Ulp3NmFubGlwejFYSmcwb0JWbi1kdDhRRXdjSzJhOFVGeF9sYWZkX0RnSGxVQmtpbVNtWGMwT2VRQ3RYd2lVUUM3b1dNQVVHRlAxelNUaXAzOFlSUE1qdFRvdlJnQ0RYMU9adW42UHlFTTBuUnZpQQ?oc=5",
-     "resume": "Détroit d'Ormuz : l'Iran vise un nouveau maillon du flux pétrolier. Vietnam.vn",
-     "date": "2026-12-21T05:50:04+00:00",
-     "image": null,
-     "source": "Vietnam.vn"
-    },
-    {
-     "titre": "Deux navires signalent un incendie à bord dans le détroit d'Ormuz, après des tirs de projectile - franceinfo",
-     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQdWJPalpERkR5YjMtMXV2bksxVDU3WlJ3aVk0dWtGRmM0MTVESmdmcDJXb2JqY0ZmcW1pUnY2aTZqa2JQRFg0VE1JRjkybDBBRjdOaGtMLWNHaGNwNE11RWZ3M1QtWVNNeUgwYUI3bThKX2xyb1hRTlE3TWFib2VtQWJ1VEpGREhCV01fWVhHZGF2V2xKMnlmemlvRi1wMV9XTGxHNE92dFlVZGl1VGljdFJ0YkxtTXphb2M3Qjh4a0w3WkREME1FZjdPQngxVVJLcWtwNEs0UmZ4VGFJcnZVNGlna0Z2TVNuRTAzUWRMWDg4N3kzUDN6b0RSSUJ4ZzhveURhXw?oc=5",
-     "resume": "Deux navires signalent un incendie à bord dans le détroit d'Ormuz, après des tirs de projectile franceinfo",
-     "date": "2026-12-21T05:22:35+00:00",
-     "image": null,
-     "source": "franceinfo"
-    },
-    {
-     "titre": "Live Moyen-Orient: L’Iran agite la menace d’un conflit au-delà du Moyen-Orient - Le Vif",
-     "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOYWNHWXNqY2NzOHJGbEZNbUFweUgxQ2hxTWhOQnJMbFVyUGpoT0liTkFyTy1XX3dNODhQZmlzOWdlUXFPUWlUMldfYndncGVvV2xreUpBUzE0ekwyZ2o1NEw4OHRtVGhJanVlLWktY2pXZDZxanlLOVY5ZUdyVTdmVF9OdWZod1Bqbm9fb2tqeG0wZlE2d0xyN0dhMk1kMXkzS3M1VUo2cDRacVhXV1VLZm9tc1NGYzVGLWs0LXVGQjAtcU5MR3lyWjJVNFdKMFRrVVJHVnJxd09RYmJZeF9HTGVraFdESUlDaEEtQzdSS3hQNlNBMHJsb1JiOHBkQ3FEakY2ak5NRlgyaXc?oc=5",
-     "resume": "Live Moyen-Orient: L’Iran agite la menace d’un conflit au-delà du Moyen-Orient Le Vif",
-     "date": "2026-12-21T05:22:12+00:00",
-     "image": null,
-     "source": "Le Vif"
-    },
-    {
-     "titre": "Guerre au Moyen-Orient : navires touchés dans le détroit d’Ormuz, un mort lors du rassemblement du Hezbollah au Liban… Les dernières infos - Ouest-France",
-     "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNb2p1cjJtWnBJSUMwQ2lqSHZzWFVRWVJWYm5WNFgxaGwzMGx5VDFndS1IeGwwazRWcXRxNEE3dWFMYmN4VlhJSjFQcXRENndLNWtjcnNfbUlicDhHcnhqaHItbnhoUVNsVHhCblNSYzdpWTVCVHNYaWk0UEtNZEExTGpBTlo0NjVsVzZaVnZZcmlzTWdENzgyRFdkY1dpZWFZdV9pdm95bVlTanZTVFp2cFoxRmxmUnI2dlNRODZGTTREcUJPeDJRT1cxMVN2VFNmclc3X0ZreXE0UFJhVnU2SFlPN0ZpVkxXdzdQZFc1S0hJOVBheENrUUFBcmlPaXJFMDVVV092bl8zYTF2ZV9qLXdZTVN6aUgwNncwaV9EdGgwZFNrUEp4d0RiMlRLdy1qMUow?oc=5",
-     "resume": "Guerre au Moyen-Orient : navires touchés dans le détroit d’Ormuz, un mort lors du rassemblement du Hezbollah au Liban… Les dernières infos Ouest-France",
-     "date": "2026-12-21T05:03:02+00:00",
-     "image": null,
-     "source": "Ouest-France"
-    },
-    {
-     "titre": "L'Iran met en garde contre une escalade des représailles, les tensions s'intensifient dans le détroit d'Ormuz. - Vietnam.vn",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZkJfbU5ZcXdiU3o1clFqT0tUWDhUWkt2My1rdXVFMFYxbHhUY21fbkpNNzM3V0hDOE0tS3ZtbEpLeG9VWUhDbGQ5RUw1T29saG1hc1JvSThOSG1IRkNLN1Y5NF9SanN4anBxaDVrVzZsLUVidFhFZWx2ZTF1dUp0ZlRHUk0zZER6M3dobkxlcTg4WFl6Y085eTItbkVWMGZ2WTBsUQ?oc=5",
-     "resume": "L'Iran met en garde contre une escalade des représailles, les tensions s'intensifient dans le détroit d'Ormuz. Vietnam.vn",
-     "date": "2026-12-21T02:43:30+00:00",
-     "image": null,
-     "source": "Vietnam.vn"
-    },
-    {
-     "titre": "Guerre au Moyen-Orient - Un porte-parole de l'armée iranienne assure que le pays est à même d'élargir le conflit - La Libre.be",
-     "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPb2pHaEk2c1p3bkxTYzJ0eW1KRUIxWFFHZkhXOVJMekpPUXQxNnRyMXA4dGItZzZSRC02NnJ4MFFuSFNKeXE5RVBqcEhJYXZpQm5WTWNDZ0J2RnhUb2h0QjN2QXpxYWpIcTd1b2tlWU5fdUFSeThOamxxNThNODZINGEzNFRLV0tQZk1PWDdvS0ZQblNJb1VPMnlPTlhnWjNmRXlPcU5neF9tU2xyZGpMTmt1Q2RVblVNTjlYck5qU3BfRVJzOWlWSXVhQXlheHdXRWlxZzBaUVFZYnNXSHJiUF9hYjI4bmFIYlFpNkhveWNkVUhIc1dIcF9BcTBaX3A2STZMVm9IZmlZeXZiamJRX1hoSUh1Wk5a?oc=5",
-     "resume": "Guerre au Moyen-Orient - Un porte-parole de l'armée iranienne assure que le pays est à même d'élargir le conflit La Libre.be",
-     "date": "2026-12-21T02:14:00+00:00",
-     "image": null,
-     "source": "La Libre.be"
-    },
-    {
-     "titre": "Deux navires touchés par des projectiles dans le détroit d’Ormuz, selon l’UKMTO - Zonebourse Suisse",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUTBSMVUxRUFTck9fTTV0dS1vWWo3NjM0S1VEdWFoWktPYmJaSXhzUjh4VU01Y1Y3QUY5TzhTdmVYRVQ3dFFkYlZrRUxONjFUWjV5ZWJMaGV0NnQ0dWE0ZXlWVTBjZFRnaU9nV1diX2lNOHBnT2txYzltc1U5SE1LTUdXUmtzckxtcDhJX21YZkZZQVJOYzZGU2RDVm1HU2xQZC1XanYyb1hiMUoxSEJOT01CalNPVlo1cGpGT1UyeXZPcjYxbl90dlFkRDFGdGRBckN3RlJKTQ?oc=5",
-     "resume": "Deux navires touchés par des projectiles dans le détroit d’Ormuz, selon l’UKMTO Zonebourse Suisse",
-     "date": "2026-12-21T01:02:28+00:00",
-     "image": null,
-     "source": "Zonebourse Suisse"
-    },
-    {
-     "titre": "Ormuz : douze navires touchés depuis le 1er décembre - Libnanews",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1BbVU2X2RicEUwMnEyU2ktNENXZlhrVjQ3RjZyVzVCMjFzOWJXa0FFVU5laG1lOFVOMGw4c1lnSWxpLVo2cWtEaU0wS0VQeDg1N1o2UE40SjA0M1R2S0Rn?oc=5",
-     "resume": "Ormuz : douze navires touchés depuis le 1er décembre Libnanews",
-     "date": "2026-12-21T00:49:52+00:00",
-     "image": null,
-     "source": "Libnanews"
-    },
-    {
-     "titre": "Détroit d’Ormuz : Oman, grand bénéficiaire du blocus maritime - Valeurs actuelles",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdjd4ZnJtMUdXTHpBclFyY0NtdUNCUFo1M3o4T05sT1BEek1xeGxiYUlmQVkwRjlyV1ZvUDdNVnNsdmhxR2hOZzk5VXRVZUtRV1AwenBmTXZnY29RYThyTE55VmlQdmtmYmJoTDFmT2FGWWpCcThPR3cwb2NVYllxVzBJeV9oV3dubTk0UWNTbVN2eDU1SUVlVjNRVk5fLU5uY2QySHI2bEROSll4?oc=5",
-     "resume": "Détroit d’Ormuz : Oman, grand bénéficiaire du blocus maritime Valeurs actuelles",
-     "date": "2026-12-20T19:00:00+00:00",
-     "image": null,
-     "source": "Valeurs actuelles"
-    },
-    {
-     "titre": "En visite en Israël, Jean-Noël Barrot dénonce la poursuite «des bombardements contre les civils à Gaza - Libération",
-     "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPM3BqNEJwYkVxdlY5alJ6b3M4bDRqeERnLTNycDFEUlZOek16dlpmQlAyLVFqNnRjeTJTS0h0ZXlXN21MMVFlQzlDNjEzZkw3SVpOcWQ3ck1PTk43alJjRk14dFg2NGpuNHRMeUotWHpUNXVNN24xTVRnVS04Y2NRaEN3R3BaMHlsWm1CYktEZWxFOEF3TjkydzR3RmduMXBDd3AwNjhrWFlac19kUjlYcE1UZV9BVHYzUTYzN3Y5cUVRdnpaSUs0NHJBVWtrOHBLYjlIYmFlWDh0OTNqQkF4T2FFa2tHMUhPVV9lV29HYXViM25MM0hVdnRvS0pvUlpPY3QxNnF4MkU5TGFrRDl6RmlkdnEySjhHVFE?oc=5",
-     "resume": "En visite en Israël, Jean-Noël Barrot dénonce la poursuite «des bombardements contre les civils à Gaza Libération",
-     "date": "2026-12-20T16:08:00+00:00",
-     "image": null,
-     "source": "Libération"
-    },
-    {
-     "titre": "\"La France s’opposera à toute levée de sanctions tant que l’Iran n’aura pas renoncé à se doter de l’arme nucléaire et à ses autres activités déstabilisatrices\", déclare Jean-Noël Barrot en déplacement en Israël - BFM",
-     "url": "https://news.google.com/rss/articles/CBMinwNBVV95cUxPcVBBbFpxMmRuSzQzbG1yX252V281NkxpemlfOWctdGFkNm9ZZ21HZ2hNeGVKMzdndTI5SnlibFNQcTRocXFLUWthZWo2aWhQRm9EUXdaR0d6ZTM5UnhOd1I1ekpOcDJwM3NGY3dpUHQzVFBncW5IRU1lM2NmVFduUEY1RUxXc1Z0SWd2STc0T1dHdzFaYUU2TzBLVjMxZm5kOFhQdjN4cDc2YklwLW5yVUc4MjYya3Q4UmtRZlBDdm4tNjNmZXBhNEYydWtFVlY4NDdRRGdtRm11VjdvQVpXeXFjMXFfLW5IeFZBRFdmN0tNbV9mbXloc3pjM2ZtaWQzaHlXUFV1bHFLRWRvQkg2M1REVDFaOWNaaXFLMER5TDVrcGpKU3l6UzhMSnp0ZlFvTlZUUkt5bzVER0RxTHAyZWt1R05oblFHeVdMLVhLeGhHYW5UbGk0bmRkQ1VSdXh2RHA2SFlxTmJRekI5bHpCc0JSX01fT1ZSMTVrU2NsYUxINnh6V0VBVmhXcG1JRnduelNaY3VYalhQRkFKRUVR?oc=5",
-     "resume": "\"La France s’opposera à toute levée de sanctions tant que l’Iran n’aura pas renoncé à se doter de l’arme nucléaire et à ses autres activités déstabilisatrices\", déclare Jean-Noël Barrot en déplacement en Israël BFM",
-     "date": "2026-12-20T14:39:21+00:00",
-     "image": null,
-     "source": "BFM"
-    },
-    {
-     "titre": "Saudi Arabia: Houthi attack on a gas site in Jeddah - Seneweb",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNalQ5YkNyMEdKc3BDak5jRnlqTDNkQ3NiSXdwcWJaNlc2akxydmJkMXRiZVJPQzNWZU1SMGFxZElsMFhYb3J5ZThieVlaT3I1a0lETzk5bGZleFcwRXNyb3ZBUkhtMVdyTWllMWNrdng0NURmeFBCY3llMWt1ak5Wa0tkUTYwbjZfd1Y4emNsSFQ4NUlRY2V2eUs5NlVZMXZxZDRUQVEtNkVLXy1sel9lNzhtWUV3aE9IVmplUzBDcw?oc=5",
-     "resume": "Saudi Arabia: Houthi attack on a gas site in Jeddah Seneweb",
-     "date": "2026-12-20T13:58:21+00:00",
-     "image": null,
-     "source": "Seneweb"
     }
    ]
   },
@@ -1859,149 +1786,225 @@
    "lang": "en",
    "sujets": [
     {
-     "titre": "The Impact of the Iran War on Gulf-China Relations",
-     "theme": "Economy & Energy",
-     "zone": "Gulf / Iran",
-     "formel": "Recent military escalations involving Iran have strained diplomatic and economic partnerships between Gulf Arab monarchies and Beijing. European Council on Foreign Relations analyses indicate that this relationship is primarily anchored in economic interdependence rather than a deep strategic alignment. Consequently, regional states face severe limitations when attempting to hedge their security dependencies between Washington and Beijing.",
-     "en_clair": "The recent conflict involving Iran has exposed the limits of the friendship between Gulf countries and China. While these nations do a lot of business together, this partnership does not mean they share the same military or political goals. This matters because it shows Middle Eastern countries cannot easily rely on China to protect them during a war.",
+     "titre": "Diplomatic and Domestic Hurdles for Israel's Eisenkot Administration",
+     "theme": "Politics & Diplomacy",
+     "zone": "Middle East / Israel",
+     "formel": "Following parliamentary shifts in late 2026, newly elected Israeli Prime Minister Gadi Eisenkot has assembled a fragile governing coalition spanning center-right, ultra-Orthodox, and center-left factions. The government faced an immediate diplomatic incident when Israeli fire killed at least four Nepali United Nations peacekeepers in the Golan Heights buffer zone with Syria. Concurrently, domestic tensions erupted into violent clashes between police and anti-government demonstrators organized by former Prime Minister Benjamin Netanyahu in Tel Aviv. European and American policymakers remain cautious, urging concrete policy shifts on the ground rather than relying solely on the cabinet's more moderate rhetorical tone.",
+     "en_clair": "Israel has a new prime minister, former military chief Gadi Eisenkot, who leads a politically diverse and fragile coalition. While Western governments welcome his more moderate tone compared to Benjamin Netanyahu, early crises—including clashes at domestic protests and an Israeli strike that killed UN peacekeepers near Syria—show that fundamental tensions remain unchanged. European and US officials are watching closely to see if his leadership will translate into real policy differences.",
      "urls": [
+      "https://responsiblestatecraft.org/eisenkot-trump/",
+      "https://ecfr.eu/article/hold-the-applause-how-europeans-should-approach-eisenkots-government-in-israel/"
+     ]
+    },
+    {
+     "titre": "The Strategic Toll of the Iran Conflict on Persian Gulf Hedging",
+     "theme": "Conflicts & Security",
+     "zone": "Middle East / Persian Gulf",
+     "formel": "Escalating military friction involving Iran throughout 2026 has significantly altered the security calculus of Gulf Arab states. The confrontation exposed the limits of regional hedging strategies, revealing that Gulf-China relations remain centered on trade and energy interdependence rather than security guarantees. Simultaneously, domestic US debates during the 2026 midterms highlighted mounting bipartisan war weariness, complicating Washington's long-term defense posture across the Persian Gulf. Regional monarchies now face precarious security vulnerabilities without reliable multilateral guarantees to insulate critical maritime infrastructure.",
+     "en_clair": "Heightened conflict between the United States, Israel, and Iran has put the Gulf Arab monarchies in a dangerous spot. For years, these countries tried to hedge their bets by expanding trade ties with China while relying on the US military for protection. However, the crisis revealed that Beijing will not step in as a security guarantor, leaving Gulf nations vulnerable as regional tensions threaten vital oil shipping lanes in the Persian Gulf.",
+     "urls": [
+      "https://responsiblestatecraft.org/iran-war-predictions/",
       "https://ecfr.eu/article/when-hedging-fails-how-the-iran-war-weakened-gulf-states-ties-with-china/"
      ]
     },
     {
-     "titre": "Israel's New Government and European Diplomacy",
-     "theme": "Politics & Diplomacy",
-     "zone": "Israel / Palestine",
-     "formel": "Israel's establishment of a new governing coalition under Prime Minister Gadi Eisenkot presents both challenges and fresh diplomatic openings for European actors. Think tanks emphasize that while the new administration adopts a distinct rhetorical tone, European capitals must maintain rigorous pressure to ensure tangible improvements on the ground. Navigating these relations requires balancing strategic dialogue with firm oversight regarding regional stability and civil society protection.",
-     "en_clair": "Israel has a new government led by Prime Minister Gadi Eisenkot, prompting European countries to figure out how to work with it. Experts warn that Europe should not just praise the new leadership's words, but insist on real, practical changes on the ground, especially concerning peace and human rights. This is crucial to ensure long-term stability in the region.",
-     "urls": [
-      "https://ecfr.eu/article/hold-the-applause-how-europeans-should-approach-eisenkots-government-in-israel/",
-      "https://responsiblestatecraft.org/eisenkot-us-israel/"
-     ]
-    },
-    {
-     "titre": "Houthi Resurgence and Regional Power Shifts in Yemen",
+     "titre": "Resurgence of Houthi Strikes and Yemeni Regional Escalation",
      "theme": "Conflicts & Security",
-     "zone": "Yemen / Middle East",
-     "formel": "Since the summer of 2026, renewed military engagements between Houthi forces and Saudi Arabia have effectively terminated the relative de-escalation period that began in 2022. This dynamic unfolds against the backdrop of broader regional confrontations involving Iran, domestic security shifts, and shifting alliances. Observers note that these developments significantly complicate the regional security architecture surrounding the Arabian Peninsula.",
-     "en_clair": "Fighting between the Houthi movement and Saudi Arabia has heated up again, ending a quiet period that started in 2022. This escalation is tied to wider tensions involving Iran and other regional powers. It matters because it threatens fragile peace efforts and keeps the southern Arabian Peninsula volatile.",
+     "zone": "Middle East / Yemen",
+     "formel": "The resumption of direct clashes between Ansar Allah (the Houthi movement) and Saudi Arabia has shattered the relative calm maintained since the 2022 truce. Driven by the broader confrontation between the US-Israeli axis and the Iranian-led 'Axis of Resistance', Houthi operations have expanded beyond Red Sea maritime interdictions to cross-border strikes against Gulf infrastructure. This military revival underscores the Houthis' solidified domestic control in northern Yemen and their elevated leverage within regional deterrence frameworks. Consequently, Riyadh's diplomatic normalization timeline with regional counterparts faces severe strategic interruptions.",
+     "en_clair": "A fragile truce that held for several years in Yemen has broken down, with Houthi rebels resuming attacks against Saudi Arabia. The renewed violence is directly tied to the broader regional conflict involving Iran, Israel, and the United States. By restarting these attacks, the Houthis are demonstrating their military independence and complicating Saudi efforts to secure long-term regional peace.",
      "urls": [
       "https://www.iris-france.org/yemen-quand-les-houthis-bousculent-les-rapports-de-force-regionaux/"
      ]
     },
     {
-     "titre": "European Strategy and the Political Vacuum in Libya",
-     "theme": "Politics & Diplomacy",
-     "zone": "Libya / North Africa",
-     "formel": "Persistent institutional instability in Libya continues to pose acute security risks along Europe's southern maritime and territorial borders. With international mediation efforts yielding limited results, European policymakers are urged to collaborate proactively with regional partners. Establishing robust diplomatic frameworks is deemed essential to prevent further fragmentation and counter external destabilizing influences.",
-     "en_clair": "Libya's ongoing political chaos remains a major security concern for Europe right next door. Because past international peace deals have struggled to work, European countries need to step up and work closely with local partners. This is important to stop the country from falling apart further and creating new crises.",
-     "urls": [
-      "https://ecfr.eu/article/systems-over-strongmen-why-europe-must-fill-libyas-diplomatic-vacuum/"
-     ]
-    },
-    {
-     "titre": "Iraq's Central Government Authority and Regional Pressures",
-     "theme": "Politics & Diplomacy",
-     "zone": "Iraq",
-     "formel": "Iraq's newly appointed prime minister is actively pursuing initiatives to subordinate armed factions and curb the autonomous powers of the Kurdish regional government. According to recent European policy assessments, these domestic consolidation efforts are severely constrained by competing internal factions and external pressures. Consequently, Baghdad must navigate a complex landscape of necessary political compromises to maintain state cohesion.",
-     "en_clair": "Iraq's new prime minister is trying to strengthen the central government by reining in armed militias and managing tensions with the Kurdish region. However, heavy domestic and foreign pressures mean he will have to make difficult political compromises. This matters because a stable Iraqi government is vital for keeping the wider Middle East from descending into deeper chaos.",
-     "urls": [
-      "https://ecfr.eu/article/old-story-new-characters-the-struggle-to-strengthen-iraqs-central-government/"
-     ]
-    },
-    {
-     "titre": "Challenges to Palestinian Civil Society and European Peace Models",
+     "titre": "Systemic Constraints on Palestinian Civil Society Support",
      "theme": "Society",
-     "zone": "Israel / Palestine",
-     "formel": "European diplomatic frameworks aimed at fostering peace through Palestinian civil society engagement face structural failures due to deteriorating local conditions. Palestinian non-governmental organizations supported by European funds routinely encounter asset freezes, administrative detentions, and settler violence. Analysts argue that European actors must deploy stronger diplomatic leverage to safeguard these civil society actors from total systemic paralysis.",
-     "en_clair": "European efforts to support peace in Palestine by funding local civil society groups are struggling because these groups face constant pressure, arrests, and frozen funds from Israeli authorities. Experts argue that Europe needs to do more than just offer funding—it must use its political weight to protect these vital organizations. This is key to keeping any hope of future peace alive.",
+     "zone": "Middle East / Palestine",
+     "formel": "European peacebuilding frameworks in the Palestinian territories have come under severe scrutiny due to mounting operational impediments facing local non-governmental organizations. Independent Palestinian civil society groups confront intensified Israeli settlement expansion, administrative detentions, and funding freezes by international donors. Analysis reveals a persistent disconnect between European diplomatic rhetoric endorsing grassroots peacebuilding and the lack of robust mechanisms to shield these organizations from coercive state actions. Without structural safeguards, local civic organizations risk institutional collapse, dismantling the remaining foundations of localized community advocacy.",
+     "en_clair": "European countries have long funded Palestinian community groups and human rights organizations, viewing them as essential partners for eventual peace. In practice, however, these groups are struggling to survive amid increasing settler attacks, arrests, and bank-account freezes. Observers warn that polite diplomatic support is no longer enough to keep independent civic organizations functioning on the ground.",
      "urls": [
       "https://ecfr.eu/article/hugs-and-hummus-why-europes-peacebuilding-model-is-failing-palestinian-civil-society/"
      ]
     },
     {
-     "titre": "South Asian Cinema and Cultural Ties Amid Political Friction",
+     "titre": "Baghdad's Institutional Power Struggles with Militias and Erbil",
+     "theme": "Politics & Diplomacy",
+     "zone": "Middle East / Iraq",
+     "formel": "Iraq's central government is navigating an acute political balancing act as Prime Minister Mohammed Shia al-Sudani attempts to consolidate state authority over autonomous armed factions. Efforts to bring Iran-aligned paramilitary formations under unified institutional command have encountered resistance from entrenched political-military blocs. Concurrently, unresolved budgetary disputes and oil revenue-sharing mechanisms continue to strain relations between the federal government in Baghdad and the Kurdistan Regional Government in Erbil. European and regional diplomats emphasize that stabilizing Iraqi state institutions is imperative to prevent external proxy conflicts from destabilizing the country.",
+     "en_clair": "Iraq's federal leadership is trying to strengthen the central state by bringing powerful, Iran-backed militias under official army control and settling disputes with the autonomous Kurdish region. However, these armed groups hold significant political power and resist government oversight. If the central government cannot balance these domestic and foreign pressures, Iraq risks deeper internal political fragmentation.",
+     "urls": [
+      "https://ecfr.eu/article/old-story-new-characters-the-struggle-to-strengthen-iraqs-central-government/"
+     ]
+    },
+    {
+     "titre": "Cross-Border Cinema and Music Bridge Political Divides in South Asia",
      "theme": "Press · Film · Fashion",
      "zone": "South Asia",
-     "formel": "Despite persistent diplomatic and political estrangement between India and Pakistan, cross-border cultural consumption remains remarkably resilient. Populations across India, Pakistan, and Bangladesh continue to exhibit a high demand for shared television, film, and musical productions. This transnational cultural affinity demonstrates that popular artistic engagement frequently survives geopolitical antagonism.",
-     "en_clair": "Even though political relations between countries like India and Pakistan are often very tense, ordinary people continue to enjoy each other's movies, music, and TV shows. This shared popular culture proves that cultural connections can survive when official politics fail. It matters because it highlights a human bond that politicians cannot easily break.",
+     "formel": "Despite deteriorating diplomatic relations and formal communication breakdowns among India, Pakistan, and Bangladesh, shared cultural consumption remains robust across the subcontinent. Cross-border digital distribution networks for cinema, streaming television, and musical collaborations continue to generate substantial audience engagement across regional borders. Commercial barriers and state-sponsored broadcast bans have increasingly been bypassed through decentralized streaming platforms and social media ecosystems. Cultural analysts observe that this shared audio-visual market represents one of the few enduring institutional linkages in South Asian civil society.",
+     "en_clair": "Diplomatic ties between India, Pakistan, and Bangladesh may be strained, but their citizens are still listening to each other's music and watching each other's movies. Online streaming platforms and social media have made it nearly impossible for governments to block cultural exchanges entirely. This shared appetite for popular culture provides an informal cultural bridge where formal politics and diplomacy have failed.",
      "urls": [
       "https://www.lowyinstitute.org/the-interpreter/when-politics-fails-south-asians-still-turn-up-the-music"
      ]
     },
     {
-     "titre": "Japan's Strategic Defense Shift Under the Takaichi Administration",
-     "theme": "Conflicts & Security",
-     "zone": "Asia-Pacific",
-     "formel": "Amid mounting security pressures within the Indo-Pacific theater, the Japanese government under Takaichi has initiated a substantial reinforcement of its national defense capabilities. Revisions to core strategic documentation emphasize the acquisition of counterstrike capabilities and enhanced deterrence postures. This evolution marks a decisive departure from traditional self-defense limitations in response to regional rivalries.",
-     "en_clair": "Faced with growing security concerns in Asia, Japan is significantly upgrading its military capabilities under its current leadership. By revising its core defense strategies, Tokyo is moving toward acquiring long-range strike options. This is a major shift from its historically strict self-defense policies, reflecting rising tensions with regional neighbors.",
-     "urls": [
-      "https://www.iris-france.org/defense-japonaise-le-tournant-strategique-du-gouvernement-takaichi/"
-     ]
-    },
-    {
-     "titre": "Defense Technology and Contractor-Managed Military Infrastructure",
-     "theme": "Conflicts & Security",
-     "zone": "Global / United States",
-     "formel": "Recent systemic technological disruptions across major corporate and classified government networks underscore the vulnerabilities inherent in contractor-managed military infrastructure. As modern armed forces increasingly outsource critical communication and software layers, operational readiness faces heightened cyber and supply chain risks. Defense analysts emphasize the urgent need to restructure the sensing, fusion, and maintenance ecosystems connecting modern tactical units.",
-     "en_clair": "Recent technical failures in major computer networks and sensitive government systems highlight the risks of relying on private contractors for military infrastructure. When armed forces outsource vital technology and software, they become much more vulnerable to cyber attacks and system crashes. This matters because modern military readiness depends heavily on secure, reliable digital networks.",
-     "urls": [
-      "https://warontherocks.com/cogs-of-war/the-sensing-and-fusion-layer-who-should-wire-the-kill-chain-together/",
-      "https://warontherocks.com/cogs-of-war/military-readiness-in-an-age-of-contractor-managed-infrastructure/"
-     ]
-    },
-    {
-     "titre": "EU-India Free Trade Agreement and Bureaucratic Hurdles",
-     "theme": "Economy & Energy",
-     "zone": "Europe / South Asia",
-     "formel": "The European Union and India are finalizing a major bilateral free trade agreement designed to expand economic integration and supply chain diversification. However, policy research highlights that complex bureaucratic mechanisms, regulatory frictions, and mutual compliance verifications threaten to obstruct the pact's practical implementation. Both actors must build institutional trust to ensure the agreement achieves its intended commercial objectives.",
-     "en_clair": "The European Union and India are signing a massive trade deal to boost business and diversify their supply chains. However, experts warn that heavy red tape and complex regulatory rules could make it difficult to actually put the deal into practice. Overcoming this bureaucracy is essential if the agreement is to truly benefit both economies.",
-     "urls": [
-      "https://ecfr.eu/article/licence-to-trade-why-bureaucracy-could-hobble-the-eu-india-agreement/"
-     ]
-    },
-    {
-     "titre": "China's Polar Ambitions and Arctic Security Statements",
-     "theme": "Politics & Diplomacy",
-     "zone": "Arctic / China",
-     "formel": "Arctic governance frameworks have faced renewed geopolitical friction following joint security declarations issued by circumpolar states regarding external actors. China continues to expand its scientific, economic, and strategic footprint in the region, prompting heightened vigilance from Western nations. Analysts examine how Beijing's long-term polar objectives challenge traditional regional sovereignty and environmental management norms.",
-     "en_clair": "Arctic nations are increasingly worried about security and external influence in the polar north, particularly regarding China's growing presence. Beijing has been expanding its scientific and economic activities in the region, pushing Arctic countries to tighten their cooperation. This matters because the melting Arctic is opening up new shipping routes and resources of immense global value.",
-     "urls": [
-      "https://www.iris-france.org/the-frozen-dragon-revisited-china-in-the-arctic-2022-2026/"
-     ]
-    },
-    {
-     "titre": "Disinformation and Information Warfare in African Conflicts",
+     "titre": "Generational Drift and Shifting Attitudes Toward North Korea",
      "theme": "Society",
-     "zone": "Africa",
-     "formel": "Industrialized disinformation campaigns and targeted fake news are severely exacerbating ongoing conflicts across the Sahel, the Democratic Republic of Congo, and Sudan. According to European strategic assessments, these digital manipulation efforts inflame ethnic tensions, erode trust in mediators, and complicate peacebuilding initiatives. Mitigating this phenomenon requires coordinated international efforts to counter algorithmic manipulation in fragile states.",
-     "en_clair": "Widespread fake news and coordinated disinformation campaigns are making ongoing conflicts in regions like the Sahel and Sudan much harder to resolve. These online falsehoods deepen ethnic hatreds and destroy trust in peace negotiators. This is a critical issue because modern warfare is increasingly fought on social media as well as the physical battlefield.",
+     "zone": "East Asia / Korean Peninsula",
+     "formel": "Demographic shifts within South Korean society are steadily eroding historical perceptions of North Korea as an estranged familial counterpart. Sociological data indicates that younger generations increasingly view Pyongyang as an alien and adversarial nation-state rather than an eventual partner in reunification. This psychological decoupling removes traditional civic guardrails against confrontation, potentially giving future policymakers greater public latitude for assertive military responses. The erosion of reunification sentiment poses fundamental questions for long-term deterrence strategies and civil defense cohesion on the Korean Peninsula.",
+     "en_clair": "For decades, South Koreans broadly regarded North Koreans as divided family members destined to reunify one day. Today, younger generations in the South view the North simply as a hostile foreign country, feeling no personal or cultural kinship. This shift matters because the emotional desire for peaceful reunification has long served as an informal brake against escalating military conflicts.",
      "urls": [
-      "https://ecfr.eu/article/rage-bait-how-information-warfare-is-undermining-peace-efforts-in-africa/"
+      "https://www.lowyinstitute.org/the-interpreter/south-koreans-learn-to-live-without-the-north-maybe-against-it"
      ]
     },
     {
-     "titre": "Deep-Space Exploration and China's Tianwen-2 Mission",
+     "titre": "Implementation Challenges Facing the EU-India Landmark Trade Pact",
      "theme": "Economy & Energy",
-     "zone": "China / Space",
-     "formel": "China's successful execution of the Tianwen-2 asteroid sampling mission marks a significant milestone in its long-term deep-space exploration strategy. Research institutes note that cataloguing and analyzing extraterrestrial materials will test Beijing's capacity to sustain complex interplanetary scientific endeavors. This technological advancement signals a broader shift in global aerospace capabilities and competitive deep-space research.",
-     "en_clair": "China's Tianwen-2 mission successfully targets an asteroid to collect and return material samples to Earth. Experts note that this complex space mission is an important test of China's ability to conduct long-term deep-space research. It matters because it highlights the intensifying global race for technological leadership in space exploration.",
+     "zone": "European Union / India",
+     "formel": "The European Union and India have concluded a landmark free trade agreement aimed at deepening supply-chain diversification and industrial integration. However, European corporate stakeholders have voiced serious concerns regarding persistent bureaucratic friction, regulatory unpredictability, and legal protections within the Indian market. While Brussels views the pact as a geoeconomic pillar to diminish supply dependencies on China, New Delhi demands tangible capital investments and technology transfers rather than merely reciprocal tariff reductions. Successful execution hinges on harmonizing industrial standards and establishing reliable dispute-resolution mechanisms.",
+     "en_clair": "The European Union and India have signed a major trade deal to boost manufacturing ties and reduce their dependence on China. But signing the treaty is only the beginning: European companies worry about heavy bureaucracy and legal uncertainties in India, while New Delhi wants large-scale capital investments rather than simple tariff cuts. Making the agreement work will require painful compromises on regulation and foreign investment rules.",
      "urls": [
-      "https://www.lowyinstitute.org/the-interpreter/tianwen-2-china-s-asteroid-sample-is-only-the-first-step"
+      "https://ecfr.eu/article/factory-setting-how-the-eu-can-make-its-india-deal-work/",
+      "https://ecfr.eu/podcasts/episode/indias-turn-to-europe/"
      ]
     },
     {
-     "titre": "Pacific AI Diplomacy and Regional Technology Governance",
+     "titre": "Inefficacy of Maritime Sanctions on Russia's Shadow Oil Fleet",
      "theme": "Economy & Energy",
-     "zone": "Asia-Pacific",
-     "formel": "Pacific island nations and regional middle powers are increasingly focusing on artificial intelligence diplomacy to establish cooperative technology standards. Analysts suggest that the procedural framework of regional AI negotiations serves as a vital product in itself, fostering consensus among nations with disparate capacities. Effective diplomacy in this domain requires sustained patience to ensure inclusive digital governance guidelines.",
-     "en_clair": "Countries in the Asia-Pacific region are working together on artificial intelligence diplomacy to set common rules for new technologies. Experts point out that the process of talking and building trust together is just as important as the final rules they create. This matters because shaping how AI is governed globally requires cooperation between big and small nations alike.",
+     "zone": "Global / Russia",
+     "formel": "Western policy initiatives designed to interdict and sanction the Russian 'shadow fleet' of maritime crude tankers have achieved limited macroeconomic success. Despite price caps and selective maritime registry cancellations, Moscow has maintained stable export revenues by shifting logistics to non-Western flags, opaque ownership entities, and specialized transshipment hubs. Environmental and naval experts warn that aging, uninsured vessels navigating critical chokepoints pose severe maritime safety hazards. The continued flow of seaborne hydrocarbon exports highlights structural limitations in unilateral maritime enforcement regimes against sovereign commodities exporters.",
+     "en_clair": "Western nations have spent years trying to cut off Russian oil profits by sanctioning the 'shadow fleet'—an informal network of aging, obscurely owned tankers operating outside Western insurance systems. Evidence shows these efforts have largely failed to choke off Russia's export revenue, as oil continues reaching buyers through complex offshore ship-to-ship transfers. Meanwhile, using older, poorly insured vessels creates a growing risk of devastating oil spills in international waters.",
      "urls": [
-      "https://www.lowyinstitute.org/the-interpreter/in-pacific-ai-diplomacy-the-process-is-the-product"
+      "https://responsiblestatecraft.org/interdictions-russia-shadow-fleet/"
+     ]
+    },
+    {
+     "titre": "Proxy Entanglements and Ceasefire Deadlocks in Sudan",
+     "theme": "Conflicts & Security",
+     "zone": "Africa / Sudan",
+     "formel": "Diplomatic efforts led by US Secretary of State Marco Rubio calling for a 90-day humanitarian ceasefire in Sudan have failed to arrest the country's devastating civil war. The conflict between the Sudanese Armed Forces (SAF) and the Rapid Support Forces (RSF) is heavily exacerbated by regional proxy sponsorship, most notably continuous logistical and military backing from the United Arab Emirates to the RSF. Lacking direct economic or diplomatic leverage against external patrons, Western peace initiatives remain largely ineffectual on the battlefield. The sustained fighting has triggered one of the world's most catastrophic displacement and famine crises, threatening regional stability across the Sahel and Horn of Africa.",
+     "en_clair": "US calls for a temporary humanitarian truce in Sudan are failing because regional powers continue fueling the war from behind the scenes. In particular, the Rapid Support Forces militia receives steady external backing, especially from the United Arab Emirates, leaving local commanders little incentive to stop fighting. Until the United States and its allies put direct pressure on foreign governments supplying the weapons, ceasefire announcements will remain dead letters.",
+     "urls": [
+      "https://responsiblestatecraft.org/sudan-ceasefire-uae/",
+      "https://warontherocks.com/how-sudans-conflict-explains-the-world/"
+     ]
+    },
+    {
+     "titre": "Pentagon's Architectural Overhaul of AI and Military Kill Chains",
+     "theme": "Conflicts & Security",
+     "zone": "United States / Global",
+     "formel": "The US Department of Defense has accelerated its integration of artificial intelligence under the direction of Chief Superintelligence Officer Cameron Stanley, prioritizing frontline tactical algorithmic tools. Doctrinal discussions focus heavily on modernizing the military 'kill chain' by building resilient sensing and data-fusion layers to counter drone swarms and electromagnetic electronic warfare. However, reliance on commercial contractor-managed cloud networks was underscored following severe November disruptions that hit civilian tech firms and national security communications. Defense planners face mounting challenges in balancing proprietary contractor platforms with mission-critical operational sovereignty.",
+     "en_clair": "The Pentagon is rapidly overhauling how the US military fights by putting artificial intelligence directly into the hands of battlefield commanders. The goal is to connect radars, drones, and weapons into an automated network that can identify and strike targets in seconds. However, heavy reliance on private tech contractors creates serious security risks, as commercial network outages can instantly disrupt classified defense communications.",
+     "urls": [
+      "https://warontherocks.com/a-conversation-with-cameron-stanley-on-ai-and-the-next-generation-of-war/",
+      "https://warontherocks.com/cogs-of-war/the-sensing-and-fusion-layer-who-should-wire-the-kill-chain-together/"
+     ]
+    },
+    {
+     "titre": "European Strategic Imperatives in Libya's Diplomatic Vacuum",
+     "theme": "Politics & Diplomacy",
+     "zone": "North Africa / Libya",
+     "formel": "Persistent political paralysis in Libya represents an acute vulnerability for Southern European maritime security, energy supply, and migration management. A bilateral arrangement brokered under American auspices has proven insufficient to resolve fundamental rivalries between the Government of National Unity in Tripoli and eastern forces aligned with Khalifa Haftar. Strategic analysts argue that European institutions must abandon over-reliance on individual strongmen and instead establish institutional governance mechanisms with regional stakeholders. Without sustained diplomatic engagement from Brussels, Libya risks sliding into renewed armed partition and foreign mercenary proliferation.",
+     "en_clair": "Libya remains split between rival governments in the east and west, creating a power vacuum right across the Mediterranean from Southern Europe. Recent US diplomatic initiatives have failed to fix the country's deep political divides, leaving European borders exposed to uncontrolled migration and disrupted energy supplies. Experts argue that European governments must take the lead in building functional institutions rather than backing rival warlords.",
+     "urls": [
+      "https://ecfr.eu/article/systems-over-strongmen-why-europe-must-fill-libyas-diplomatic-vacuum/"
+     ]
+    },
+    {
+     "titre": "US Pressure Campaign and Spanish Conservative Pivot on Cuba",
+     "theme": "Politics & Diplomacy",
+     "zone": "Latin America & Caribbean / Cuba",
+     "formel": "The Trump administration has escalated coercive measures against Havana following the failure of a prolonged naval blockade to force constitutional concessions from the Cuban regime. Washington has signaled readiness for further economic and operational escalation, supported diplomatically by shifting leadership in Europe. In Spain, the November election victory of Alberto Núñez Feijóo's conservative People's Party ended eight years of socialist rule and brought Madrid's Latin America policy into close alignment with US Secretary of State Marco Rubio's hawkish stance. This transatlantic realignment severely isolates Havana, exacerbating the island's chronic energy blackouts and economic depression.",
+     "en_clair": "After an aggressive US naval blockade failed to collapse Cuba's government, the Trump administration is considering even harsher measures against the island. Washington has also gained a key European partner: Spain's new conservative government has dropped the previous socialist administration's softer approach to back a hardline policy. For ordinary Cubans, this tightening international squeeze deepens existing shortages of food, medicine, and electricity.",
+     "urls": [
+      "https://responsiblestatecraft.org/trump-cuba-invasion/",
+      "https://responsiblestatecraft.org/marco-rubio-cuba-spain/"
+     ]
+    },
+    {
+     "titre": "North Korea's Drone Warfare Doctrine Derived from the Ukraine War",
+     "theme": "Conflicts & Security",
+     "zone": "East Asia / North Korea",
+     "formel": "Deepening military collaboration between Pyongyang and Moscow has facilitated significant doctrinal innovations within the Korean People's Army, notably in unmanned aerial vehicle operations. North Korean defense strategists have integrated operational lessons from the Ukrainian theater, focusing on low-cost first-person-view (FPV) attack drones and loitering munitions to offset conventional airpower deficiencies. This technological modernization poses novel deterrence challenges for South Korean and American air defenses along the Demilitarized Zone. The rapid diffusion of tactical drone swarms alters asymmetric warfare dynamics across the Northeast Asian theater.",
+     "en_clair": "By sending military equipment and personnel to support Russia in Ukraine, North Korea has gained invaluable, real-world combat experience in modern drone warfare. Pyongyang is now using these lessons to mass-produce cheap attack drones designed to overwhelm advanced South Korean and US defense radars. This shift allows North Korea to threaten its neighbors effectively without relying solely on its nuclear arsenal.",
+     "urls": [
+      "https://warontherocks.com/north-koreas-emerging-drone-enabled-way-of-war/"
      ]
     }
    ],
    "articles": [
+    {
+     "titre": "Trump may own the swamp but he doesn't quite control it",
+     "url": "https://responsiblestatecraft.org/us-foreign-policy-2026/",
+     "resume": "Midterm voters had plenty of issues to motivate their decisions, but the Iran War factored among the top issues for people on both sides of the political aisle. No one should have been terribly surprised to see how voters reacted to the war because it became such a drag on the economy . Pocketbook issues have always played the greatest role in American voting habits. This tie-in with affordability",
+     "date": "2026-12-22T05:05:03+00:00",
+     "image": "https://responsiblestatecraft.org/media-library/washington-swamp.jpg?id=68965629&width=980",
+     "source": "Responsible Statecraft (Quincy Institute)"
+    },
+    {
+     "titre": "Sudan truce is meaningless unless Rubio pressures friends fueling it",
+     "url": "https://responsiblestatecraft.org/sudan-ceasefire-uae/",
+     "resume": "Earlier this month, U.S. Secretary of State Marco Rubio called for a 90-day humanitarian ceasefire in Sudan. The demand, while admirable, will do little to move the needle toward peace. Although the U.S. has urged regional states to pressure the Sudanese Armed Forces (SAF) on one side of the conflict and the Rapid Support Forces (RSF) on the other, the Trump administration lacks a sound strategy f",
+     "date": "2026-12-22T05:05:03+00:00",
+     "image": "https://responsiblestatecraft.org/media-library/batte-of-dilling-sudan-war.jpg?id=68968716&width=980",
+     "source": "Responsible Statecraft (Quincy Institute)"
+    },
+    {
+     "titre": "If Eisenkot wants to win over Trump, he should start with Syria",
+     "url": "https://responsiblestatecraft.org/eisenkot-trump/",
+     "resume": "Israeli fire killed at least four Nepali U.N. peacekeepers in the buffer zone between Syria and the Israeli-occupied Golan Heights last week, just days before newly elected Prime Minister Gadi Eisenkot is set to visit the United States for the first time since taking office. Israel said the artillery shell \"inadvertently\" struck the U.N. post in the demilitarized area of separation established in ",
+     "date": "2026-12-22T05:05:03+00:00",
+     "image": "https://responsiblestatecraft.org/media-library/israeli-prime-minister-gadi-eisenkot-attends-a-session-of-the-knesset.jpg?id=68975984&width=980",
+     "source": "Responsible Statecraft (Quincy Institute)"
+    },
+    {
+     "titre": "After killing defense bill, Dems have a historic opportunity",
+     "url": "https://responsiblestatecraft.org/ndaa-defense-bill-senate-vote/",
+     "resume": "The Senate adjourned over the weekend without passing the annual defense authorization bill, leaving the incoming Democratic-led Congress with an unusually long list of unfinished foreign policy business. Four Democrats and one independent joined all voting Republicans in supporting the motion to advance the defense policy bill, or NDAA, which nonetheless fell four votes short of the 60 required t",
+     "date": "2026-12-21T20:43:32+00:00",
+     "image": "https://responsiblestatecraft.org/media-library/ndaa-vote.png?id=68976430&width=980",
+     "source": "Responsible Statecraft (Quincy Institute)"
+    },
+    {
+     "titre": "At Year’s End, How Much Ukrainian Endurance Is Left?",
+     "url": "https://warontherocks.com/at-years-end-how-much-ukrainian-endurance-is-left/",
+     "resume": "Welcome to The Ukraine Compass, a weekly digest of Ukrainian commentary and analysis from across the political spectrum, only for War on the Rocks members. Each week, we bring you a curated selection of articles from Ukrainian media offering insight into how Ukrainians themselves debate the issues shaping their country.Western coverage often narrows the view to the battlefield — these pieces widen",
+     "date": "2026-12-21T19:15:18+00:00",
+     "image": null,
+     "source": "War on the Rocks"
+    },
+    {
+     "titre": "A Conversation with Cameron Stanley on AI and the Next Generation of War",
+     "url": "https://warontherocks.com/a-conversation-with-cameron-stanley-on-ai-and-the-next-generation-of-war/",
+     "resume": "As the Pentagon’s chief superintelligence officer (formerly the chief artificial intelligence and data officer), Cameron Stanley leads the Defense Department’s push to put AI tools in the hands of warfighters. He joins Ryan to explain why “artificial intelligence” got a new name, what his office is building and enabling, and the risks that worry him the most. This episode was recorded at an event ",
+     "date": "2026-12-21T18:23:33+00:00",
+     "image": null,
+     "source": "War on the Rocks"
+    },
+    {
+     "titre": "Quitus diplomatique pour Eisenkot",
+     "url": "https://www.iris-france.org/quitus-diplomatique-pour-eisenkot/",
+     "resume": "Samedi 19 décembre, de violents heurts ont opposé manifestants et policiers à Tel-Aviv lors d’un rassemblement contre le gouvernement de Gadi Eisenkot, organisé à l’initiative de Benyamin Nétanyahou. Des slogans racistes visant les Palestiniens ont notamment été scandés par certains des partisans de l’ancien Premier ministre, qui cherche depuis l’arrivée au pouvoir d’Eisenkot, le 27 octobre 2026, ",
+     "date": "2026-12-21T16:10:22+00:00",
+     "image": null,
+     "source": "IRIS (France)"
+    },
+    {
+     "titre": "Factory setting: How the EU can make its India deal work",
+     "url": "https://ecfr.eu/article/factory-setting-how-the-eu-can-make-its-india-deal-work/",
+     "resume": "The EU and India have signed a landmark trade agreement. But Europeans must ensure that red tape and legal uncertainty do not prevent firms from building there",
+     "date": "2026-12-21T14:49:42+00:00",
+     "image": null,
+     "source": "ECFR (Europe)"
+    },
+    {
+     "titre": "Staying on track: How the EU can make the Lobito Corridor outlast Angola’s succession",
+     "url": "https://ecfr.eu/article/staying-on-track-how-the-eu-can-make-the-lobito-corridor-outlast-angolas-succession/",
+     "resume": "Angola’s presidential succession shows that the future of the Lobito Corridor depends on politics as much as on money. European leaders should widen their circle of partners in Angola and its neighbours before the 2027 election",
+     "date": "2026-12-21T14:23:28+00:00",
+     "image": null,
+     "source": "ECFR (Europe)"
+    },
     {
      "titre": "Systems over strongmen: Why Europe must fill Libya’s diplomatic vacuum",
      "url": "https://ecfr.eu/article/systems-over-strongmen-why-europe-must-fill-libyas-diplomatic-vacuum/",
@@ -2051,19 +2054,19 @@
      "source": "Responsible Statecraft (Quincy Institute)"
     },
     {
-     "titre": "'We are going to kill you': Pentagon is posting its own narcomantas",
-     "url": "https://responsiblestatecraft.org/narcoterrorism-pete-hegseth-lethality/",
-     "resume": "On December 14, Patrick Weaver , deputy chief of staff to Defense Secretary Pete Hegseth, posted a video on X showing Hegseth declaring that “narco-terrorists should die.” Weaver’s video concludes with an acronym he has used all month: WAGTKY. Ten days earlier, he posted a graphic of a U.S. service member with the words “Cartel de Sinaloa” and WAGTKY. “There is nowhere to hide. You will be hunted ",
-     "date": "2026-12-21T05:05:03+00:00",
-     "image": "https://responsiblestatecraft.org/media-library/patrick-weaver-x-posts-department-of-war.png?id=68963511&width=980",
-     "source": "Responsible Statecraft (Quincy Institute)"
-    },
-    {
      "titre": "Chad turns back to France as Sahel leaders weigh their options",
      "url": "https://responsiblestatecraft.org/chad-france-military/",
      "resume": "On December 14, the French military announced that it was conducting a training exercise in Chad with that country’s forces. The exercise follows a bilateral military agreement concluded in Paris in October, which marked a reconciliation after Chad – in late 2024 – withdrew from a half-century-old defense pact. The reconciliation not only underscores Chad’s vulnerability, but also the pragmatism t",
      "date": "2026-12-21T05:05:03+00:00",
      "image": "https://responsiblestatecraft.org/media-library/emmanuel-macron-and-mahamat-deby.jpg?id=68953812&width=980",
+     "source": "Responsible Statecraft (Quincy Institute)"
+    },
+    {
+     "titre": "'We are going to kill you': Pentagon is posting its own narcomantas",
+     "url": "https://responsiblestatecraft.org/narcoterrorism-pete-hegseth-lethality/",
+     "resume": "On December 14, Patrick Weaver , deputy chief of staff to Defense Secretary Pete Hegseth, posted a video on X showing Hegseth declaring that “narco-terrorists should die.” Weaver’s video concludes with an acronym he has used all month: WAGTKY. Ten days earlier, he posted a graphic of a U.S. service member with the words “Cartel de Sinaloa” and WAGTKY. “There is nowhere to hide. You will be hunted ",
+     "date": "2026-12-21T05:05:03+00:00",
+     "image": "https://responsiblestatecraft.org/media-library/patrick-weaver-x-posts-department-of-war.png?id=68963511&width=980",
      "source": "Responsible Statecraft (Quincy Institute)"
     },
     {
@@ -2307,14 +2310,6 @@
      "source": "Lowy Institute (Australie)"
     },
     {
-     "titre": "Un monde sans loi. Avec Gallagher Fenwick",
-     "url": "https://www.iris-france.org/un-monde-sans-loi-avec-gallagher-fenwick/",
-     "resume": "Face à l’affaiblissement des principaux organes multilatéraux, ciblés frontalement par les États-Unis de Donald Trump, la scène internationale est marquée par un recul du droit international au profit du rapport de force entre grandes puissances et d’une multiplication des conflits armés. La responsabilité des membres du Conseil de sécurité des Nations unies dans cette déliquescence est déterminan",
-     "date": "2026-12-16T16:52:18+00:00",
-     "image": null,
-     "source": "IRIS (France)"
-    },
-    {
      "titre": "Your top 10 most-read articles on The Interpreter, 2026",
      "url": "https://www.lowyinstitute.org/the-interpreter/your-top-10-most-read-articles-on-the-interpreter-2026",
      "resume": "Counting down a readership record.",
@@ -2467,113 +2462,57 @@
      "source": "ECFR (Europe)"
     },
     {
-     "titre": "Are we heading for world war three? No, but maybe for something just as dangerous",
-     "url": "https://ecfr.eu/article/are-we-heading-for-world-war-three-no-but-maybe-for-something-just-as-dangerous/",
-     "resume": "Yes, we should learn from history, but the new deadly threats are very different from those of 1914 or 1939",
-     "date": "2026-12-15T09:32:21+00:00",
-     "image": null,
-     "source": "ECFR (Europe)"
-    },
-    {
-     "titre": "Under Prabowo, Indonesia’s Foreign Policy is Failing",
-     "url": "https://warontherocks.com/under-prabowo-indonesias-foreign-policy-is-failing/",
-     "resume": "Mohammad Hatta, Indonesia’s first vice president, described his country’s foreign policy during the Cold War as “rowing between two reefs.” Successive leaders, including President Prabowo Subianto, have repeated Hatta’s guiding mantra of a “free and active” (bebas aktif) Indonesia as the country navigates a new era of great power competition between the United States and China. But under Prabowo’s",
-     "date": "2026-12-15T08:30:22+00:00",
-     "image": null,
-     "source": "War on the Rocks"
-    },
-    {
-     "titre": "Lebanon on the verge of a Shia revolt over Hezbollah arrests",
-     "url": "https://responsiblestatecraft.org/lebanon-protests-hezbollah/",
-     "resume": "Tensions continue to rise in Lebanon following the government’s decision to refer a Hezbollah arms shipment case to the Lebanese Judicial Council, the country’s highest security court. Supporters of the Lebanese Shiite group have staged daily protests since that decision was made during a cabinet session December 1. While the protest movement has been relatively peaceful, isolated clashes have tak",
-     "date": "2026-12-15T05:05:02+00:00",
-     "image": "https://responsiblestatecraft.org/media-library/hezbollah-protests-beirut.jpg?id=68928186&width=980",
-     "source": "Responsible Statecraft (Quincy Institute)"
-    },
-    {
-     "titre": "Attacks in the strait are spiking. So why are US gas prices dropping?",
-     "url": "https://responsiblestatecraft.org/oil-prices-iran-war/",
-     "resume": "Attacks on shipping in the Strait of Hormuz recently reached an intensity unseen since the summer, with Iran successfully striking 15 commercial vessels in the strait during the second half of November, according to the New York Times. Iran hit at least six more ships in the week that followed, and a December 7 strike on a Qatari LNG vessel suggests that the Islamic Revolutionary Guard Corps may b",
-     "date": "2026-12-15T05:05:02+00:00",
-     "image": "https://responsiblestatecraft.org/media-library/u-s-gas-prices-war-with-iran.jpg?id=68927425&width=980",
-     "source": "Responsible Statecraft (Quincy Institute)"
-    },
-    {
-     "titre": "Is Eisenkot willing to stop 'ethnic cleansing' of West Bank?",
-     "url": "https://responsiblestatecraft.org/eisenkot-west-bank-settlers/",
-     "resume": "UMM AL-KHAIR, West Bank — High on a hilltop south of Hebron, Israeli settlers are encircling a Palestinian village. Umm al-Khair, with its makeshift homes and corrugated metal roofs, sits near a glitzy Israeli settlement called Carmel. Over the past few years, under former Prime Minister Benjamin Netanyahu’s pro-settler government, Carmel has expanded to areas on both sides of the village, with so",
-     "date": "2026-12-15T05:05:02+00:00",
-     "image": "https://responsiblestatecraft.org/media-library/israeli-soldiers-secure-the-perimeter-during-the-demolition-of-a-palestinian-home.jpg?id=68925935&width=980",
-     "source": "Responsible Statecraft (Quincy Institute)"
-    },
-    {
-     "titre": "Germany and the AfD: When the firewall collapses",
-     "url": "https://www.lowyinstitute.org/the-interpreter/germany-and-the-afd-when-the-firewall-collapses",
-     "resume": "Saxony-Anhalt shows the far right can now win power in Germany, with lessons to be absorbed the world over.",
-     "date": "2026-12-15T13:00:00+11:00",
-     "image": "https://cdn.sanity.io/images/5dcouzig/production/ff185008645201b08af8d207cc7ddc8f2a43dcc4-5511x3674.jpg?rect=0,391,5511,2893&w=1200&h=630&fm=webp&q=85&fit=crop",
-     "source": "Lowy Institute (Australie)"
-    },
-    {
-     "titre": "China’s WTO quarter-century: the exception has become the rule",
-     "url": "https://www.lowyinstitute.org/the-interpreter/china-s-wto-quarter-century-the-exception-has-become-the-rule",
-     "resume": "Middle powers want to save the rules-based trading system, but lack the weight to force reform on it.",
-     "date": "2026-12-15T11:00:00+11:00",
-     "image": "https://cdn.sanity.io/images/5dcouzig/production/d579f2c540c6bc15d6252ab58b7c6effa55a18a4-5280x2970.jpg?rect=0,99,5280,2772&w=1200&h=630&fm=webp&q=85&fit=crop",
-     "source": "Lowy Institute (Australie)"
-    },
-    {
-     "titre": "India 2036: the hype, the hubris and the hard work ahead",
-     "url": "https://www.lowyinstitute.org/the-interpreter/india-2036-the-hype-the-hubris-and-the-hard-work-ahead",
-     "resume": "India has the scale to dominate this century, but complacency and policy drift could still let the moment pass it by.",
-     "date": "2026-12-15T08:52:00+11:00",
-     "image": "https://cdn.sanity.io/images/5dcouzig/production/eab881ec958497f9b52e33fcc42feb5dcb14f2db-2537x1691.jpg?rect=0,180,2537,1332&w=1200&h=630&fm=webp&q=85&fit=crop",
-     "source": "Lowy Institute (Australie)"
-    },
-    {
-     "titre": "The Information Front: Ukraine Looks to Europe as Elections Near",
-     "url": "https://warontherocks.com/the-information-front-ukraine-looks-to-europe-as-elections-near/",
-     "resume": "Welcome to The Ukraine Compass, a weekly digest of Ukrainian commentary and analysis from across the political spectrum, only for War on the Rocks members. Each week, we bring you a curated selection of articles from Ukrainian media offering insight into how Ukrainians themselves debate the issues shaping their country.Western coverage often narrows the view to the battlefield — these pieces widen",
-     "date": "2026-12-14T20:30:34+00:00",
-     "image": null,
-     "source": "War on the Rocks"
-    },
-    {
-     "titre": "New Caledonia: the Pacific territory waits on a French election",
-     "url": "https://www.lowyinstitute.org/the-interpreter/new-caledonia-the-pacific-territory-waits-on-a-french-election",
-     "resume": "Macron’s government has dropped its plan for New Caledonia – but a future course now rests on who succeeds him.",
-     "date": "2026-12-15T03:00:00+11:00",
-     "image": "https://cdn.sanity.io/images/5dcouzig/production/e6de591fc5edd0e883b80dbfd1dc65a701c336ae-5000x3333.jpg?rect=0,355,5000,2625&w=1200&h=630&fm=webp&q=85&fit=crop",
-     "source": "Lowy Institute (Australie)"
-    },
-    {
-     "titre": "Israel’s New Government: A Sigh of Relief and Then What?",
-     "url": "https://www.crisisgroup.org/stm/middle-east-north-africa/israelpalestine/israels-new-government-sigh-relief-and-then-what",
-     "resume": "The incoming Israeli government will hope for breathing room as it assumes office. As outside powers welcome it, they should not wait before pressing it to reset Israeli policy toward the Palestinians. They should say what they expect and what they will do if Israel baulks.",
+     "titre": "حرب اليمن: الحوثيون يشددون حصارهم على تعز",
+     "url": "https://www.crisisgroup.org/ar/cmt/middle-east-north-africa/yemen-saudi-arabia/yemen-war-houthis-tighten-their-siege-taiz",
+     "resume": "أصبحت تعز، المدينة الواقعة في جنوب وسط اليمن، ذات التاريخ في مقاومة تمدد الحوثيين، الجبهة الرئيسية في الصراع الدائر في البلاد. ويلجأ الحوثيون إلى أساليب تلحق أضراراً بالمدنيين في المقام الأول. لذلك، ينبغي لهم تخفيف قبضتهم الخانقة على المدينة، فيما يتعين على جميع الأطراف السماح بفتح ممرات إنسانية للتخفيف من معاناة السكان.",
      "date": null,
      "image": null,
      "source": "International Crisis Group"
     },
     {
-     "titre": "What Future for the Rohingya After the ICJ Genocide Ruling?",
-     "url": "https://www.crisisgroup.org/pod/asia-pacific/myanmar/what-future-rohingya-after-icj-genocide-ruling",
-     "resume": "This week on Hold Your Fire!, Richard speaks with Crisis Group’s Myanmar and Bangladesh expert Tom Kean about the ICJ ruling finding Myanmar responsible for genocide against the Rohingya and what comes next for Rohingya refugees.",
+     "titre": "Will Israel's New Government Change Course on Palestine?",
+     "url": "https://www.crisisgroup.org/pod/middle-east-north-africa/israelpalestine/will-israels-new-government-change-course-palestine",
+     "resume": "This week on Hold Your Fire!, Richard speaks with Crisis Group experts Mairav Zonszein, Max Rodenbeck and Amjad Iraqi about what to expect from Israel’s new government, particularly on the West Bank and Gaza.",
      "date": null,
      "image": null,
      "source": "International Crisis Group"
     },
     {
-     "titre": "Israel’s New Foreign Policy Should Start in Syria",
-     "url": "https://www.crisisgroup.org/opd/middle-east-north-africa/israelpalestine-syria/israels-new-foreign-policy-should-start-syria",
-     "resume": "How Eisenkot Can Make a Deal With Damascus",
+     "titre": "Yemen at War: The Houthis Tighten Their Siege on Taiz",
+     "url": "https://www.crisisgroup.org/cmt/middle-east-north-africa/yemen-saudi-arabia/yemen-war-houthis-tighten-their-siege-taiz",
+     "resume": "The primary front in Yemen’s conflict is now Taiz, a south-central city with a history of resisting Houthi expansion. The Houthis are using tactics that primarily hurt civilians. They should loosen their chokehold, while all sides should allow for opening humanitarian corridors to alleviate suffering.",
      "date": null,
      "image": null,
      "source": "International Crisis Group"
     },
     {
-     "titre": "Steering Bangladesh Off a Collision Course as Sheikh Hasina Seeks a Comeback",
-     "url": "https://www.crisisgroup.org/cmt/asia-pacific/bangladesh/steering-bangladesh-collision-course-sheikh-hasina-seeks-comeback",
-     "resume": "Former premier Sheikh Hasina has vowed to return to Bangladesh from exile. She is unlikely to do so, but her pledge is mobilising supporters and sparking violence. Her party should call off its ill-advised campaign, and the government should restore order while avoiding mass arrests.",
+     "titre": "After the Quad: What’s Next for Peace Efforts in Sudan?",
+     "url": "https://www.crisisgroup.org/qna/africa/sudan-united-arab-emirates/after-quad-whats-next-peace-efforts-sudan",
+     "resume": "The United Arab Emirates has exited the Quad, a group of countries that the U.S. convened to find a way to end Sudan’s civil war. In this Q&A, Crisis Group experts Alan Boswell and Yasmine Farouk analyse the decision and its implications for peacemaking initiatives.",
+     "date": null,
+     "image": null,
+     "source": "International Crisis Group"
+    },
+    {
+     "titre": "Prévenir l’enlisement de la mission militaire ougandaise en RDC",
+     "url": "https://www.crisisgroup.org/fr/rpt/africa/uganda-democratic-republic-congo/324-curbing-risk-ugandan-mission-creep-dr-congo",
+     "resume": "Les troupes ougandaises ont délogé les jihadistes d’une partie de l’est de la RDC. Leur mission semble toutefois dépasser son périmètre initial. En coordination avec Kinshasa et les Casques bleus de l’ONU, Kampala devrait recentrer ses efforts sur la recherche d’une issue durable à cette guerre, que la seule force militaire a peu de chances de régler.",
+     "date": null,
+     "image": null,
+     "source": "International Crisis Group"
+    },
+    {
+     "titre": "What’s at Stake as Uganda Expands Its Mission in DR Congo?",
+     "url": "https://www.crisisgroup.org/vid/africa/uganda/whats-stake-uganda-expands-its-mission-dr-congo",
+     "resume": "In this video, Richard Moncrieff, Crisis Group Project Director for the Great Lakes, explains how Uganda’s security concerns, economic interests and regional ambitions are shaping its role in eastern Congo, and why clear limits on its intervention are needed to prevent further instability.",
+     "date": null,
+     "image": null,
+     "source": "International Crisis Group"
+    },
+    {
+     "titre": "Curbing the Risk of Ugandan Mission Creep in DR Congo",
+     "url": "https://www.crisisgroup.org/rpt/africa/uganda-democratic-republic-congo/324-curbing-risk-ugandan-mission-creep-dr-congo",
+     "resume": "Ugandan troops have ousted jihadists from parts of the eastern Democratic Republic of Congo. But their expedition may be overstepping its bounds. Working with Kinshasa and UN peacekeepers, Kampala should refocus on finding ways out of a war it likely cannot win by force alone.",
      "date": null,
      "image": null,
      "source": "International Crisis Group"
@@ -2587,41 +2526,17 @@
      "source": "International Crisis Group"
     },
     {
-     "titre": "Decoding the Political Logic of Mass Starvation in South Sudan",
-     "url": "https://www.crisisgroup.org/cmt/africa/south-sudan/decoding-political-logic-mass-starvation-south-sudan",
-     "resume": "Recurring starvation in South Sudan is driven by its fractured elite’s tactics in waging war. Amid poverty and climate shocks, the government and affiliated armed groups routinely strip civilians of the means of survival. Understanding this connection is crucial for stopping further loss of life.",
+     "titre": "Army Killings of Militia Members Deepen Tensions in Northern Mozambique",
+     "url": "https://www.crisisgroup.org/anb/africa/mozambique/army-killings-militia-members-deepen-tensions-northern-mozambique",
+     "resume": "Crisis Group experts examine the killing of Naparama militia members by Mozambican soldiers, which has drawn widespread condemnation",
      "date": null,
      "image": null,
      "source": "International Crisis Group"
     },
     {
-     "titre": "Tehran Games: Khamenei, Rezaei, and the Remaking of Power in Iran",
-     "url": "https://www.crisisgroup.org/opd/middle-east-north-africa/iran/tehran-games-khamenei-rezaei-and-remaking-power-iran",
+     "titre": "In a World at War, Peacemakers Are Down but Not Out",
+     "url": "https://www.crisisgroup.org/opd/global/world-war-peacemakers-are-down-not-out",
      "resume": "",
-     "date": null,
-     "image": null,
-     "source": "International Crisis Group"
-    },
-    {
-     "titre": "The U.S. Backpedals in Somalia",
-     "url": "https://www.crisisgroup.org/pod/africa/somalia/us-backpedals-somalia",
-     "resume": "In this episode of The Horn , Alan talks with Crisis Group’s Somalia expert Omar Mahmood, about the U.S. decision to back another year of UN logistical support for the African Union mission fighting Al-Shabaab in Somalia and the country’s election standoff amid worsening security.",
-     "date": null,
-     "image": null,
-     "source": "International Crisis Group"
-    },
-    {
-     "titre": "Southeast Asia Is Stuck in the G-2",
-     "url": "https://www.crisisgroup.org/opd/asia-pacific/south-east-asia/southeast-asia-stuck-g-2",
-     "resume": "The Region Needs a New Strategy for the U.S.-China Détente",
-     "date": null,
-     "image": null,
-     "source": "International Crisis Group"
-    },
-    {
-     "titre": "Diez años después, una Colombia dividida reflexiona sobre la paz con las FARC",
-     "url": "https://www.crisisgroup.org/es/qna/latin-america-caribbean/colombia/decade-divided-colombia-reflects-peace-farc",
-     "resume": "El acuerdo de 2016 entre el gobierno colombiano y el grupo guerrillero de las FARC buscaba abordar las desigualdades estructurales que han mantenido vivo el conflicto en el país. En esta sección de preguntas y respuestas, Crisis Group hace un balance de su legado.",
      "date": null,
      "image": null,
      "source": "International Crisis Group"
