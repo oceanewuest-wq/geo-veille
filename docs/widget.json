@@ -1,86 +1,86 @@
 {
- "genere_le": "2026-12-23T12:06:13+00:00",
+ "genere_le": "2026-12-24T12:14:47+00:00",
  "url": "https://oceanewuest-wq.github.io/geo-veille/",
  "sujets": [
   {
    "emoji": "🕊️",
    "theme": "Politique & Diplomatie",
-   "titre": "Première rencontre entre Gadi Eisenkot et Donald Trump en Floride",
-   "zone": "Israël / États-Unis",
-   "resume": "Le nouveau dirigeant israélien, Gadi Eisenkot, est allé voir Donald Trump en Floride pour leur toute première discussion officielle. Ils ont notamment parlé de la situation à Gaza et averti l'Iran qu'il s'exposerait à de",
-   "source": "France 24 — Moyen-Orient · 23/12 11:03"
+   "titre": "Liban : suspension temporaire des manifestations du Hezbollah pour Noël",
+   "zone": "Liban / Moyen-Orient",
+   "resume": "Au Liban, le Hezbollah a décidé d'interrompre ses rassemblements contre le gouvernement durant les 24 et 25 décembre. Cette pause vise à respecter les célébrations de Noël dans un pays multi-confessionnel. Les tensions p",
+   "source": "Le Monde — International · 24/12 10:03"
   },
   {
    "emoji": "🕊️",
    "theme": "Politique & Diplomatie",
-   "titre": "Menaces de la Corée du Nord contre le Japon face à son réarmement",
-   "zone": "Corée du Nord / Japon",
-   "resume": "Pyongyang a mis en garde Tokyo après la décision du Japon d'augmenter significativement son budget de défense et de muscler ses capacités militaires. La Corée du Nord accuse cette politique de déstabiliser la région de l",
-   "source": "Le Monde — International · 23/12 02:15"
+   "titre": "Diplomatie : première rencontre entre Donald Trump et Gadi Eisenkot",
+   "zone": "Israël / Palestine / États-Unis",
+   "resume": "Le nouveau chef du gouvernement israélien, Gadi Eisenkot, est allé rencontrer Donald Trump aux États-Unis peu après son élection. Cet entretien diplomatique visait à réaffirmer le partenariat militaire et politique entre",
+   "source": "Le Monde — International · 23/12 18:26"
   },
   {
    "emoji": "🕊️",
    "theme": "Politique & Diplomatie",
-   "titre": "Vers une transition politique en Serbie sur fond de tensions",
-   "zone": "Serbie",
-   "resume": "La Serbie se trouve au cœur de turbulences après une terrible explosion dans une usine d'explosifs qui a fait 20 morts. Politiquement, le mouvement étudiant arrivé en tête des élections a choisi l'économiste pro-européen",
-   "source": "© Aleksa Stankovic, AFP · 22/12 22:27"
+   "titre": "ONU : nomination par intérim de Catherine Pollard au poste de Secrétaire générale",
+   "zone": "International / ONU",
+   "resume": "N'arrivant pas à se mettre d'accord sur le successeur d'António Guterres, les pays membres des Nations unies ont nommé Catherine Pollard pour diriger l'organisation temporairement. Elle occupera ce poste durant deux mois",
+   "source": "Le Monde — International · 23/12 21:04"
   },
   {
    "emoji": "🛡️",
    "theme": "Conflits & Sécurité",
-   "titre": "Intensification de la mobilisation du Hezbollah à Beyrouth",
-   "zone": "Liban",
-   "resume": "Au Liban, des partisans du mouvement armé Hezbollah ont bloqué des routes importantes à Beyrouth, y compris le chemin menant à l'aéroport. Ils protestent contre la décision du gouvernement de s'attaquer à leurs stocks d'",
-   "source": "France 24 — Moyen-Orient · 23/12 10:41"
-  },
-  {
-   "emoji": "🛡️",
-   "theme": "Conflits & Sécurité",
-   "titre": "Frappes russes massives en Ukraine avant la trêve de Noël",
+   "titre": "Ukraine : annonce d'une trêve de Noël sur fond de pilonnage à Zaporijia",
    "zone": "Ukraine / Russie",
-   "resume": "À quelques heures de la trêve de Noël, la Russie a frappé plusieurs villes ukrainiennes, dont Kiev, avec des vagues de missiles meurtrières qui ont provoqué des coupures de courant et tué au moins dix personnes. Les diri",
-   "source": "Le Monde — International · 23/12 10:24"
-  },
-  {
-   "emoji": "🛡️",
-   "theme": "Conflits & Sécurité",
-   "titre": "Frappes pakistanaises dans l'est de l'Afghanistan et bilan humain",
-   "zone": "Pakistan / Afghanistan",
-   "resume": "Le Pakistan a annoncé avoir bombardé des refuges des talibans pakistanais en territoire afghan, tuant 19 personnes selon ses dires. De leur côté, les autorités afghanes affirment que ces frappes ont surtout touché des ci",
-   "source": "Le Monde — International · 23/12 08:08"
+   "resume": "Un court cessez-le-feu de deux jours a été conclu entre Moscou et Kiev à l'occasion des fêtes de Noël. Mais sur le terrain, des frappes massives ont précédé l'accord, notamment sur la ville stratégique de Zaporijia. La v",
+   "source": "France 24 — Monde · 24/12 09:58"
   },
   {
    "emoji": "📈",
    "theme": "Économie & Énergie",
-   "titre": "SpaceX réussit une double récupération historique de sa fusée Starship",
-   "zone": "États-Unis / Texas",
-   "resume": "L'entreprise d'Elon Musk, SpaceX, a réussi un exploit technique en récupérant pour la première fois le deuxième étage de sa gigantesque fusée Starship au Texas. C'est un grand pas en avant vers la création de fusées enti",
-   "source": "Le Monde — International · 23/12 09:59"
+   "titre": "Iran : persistance d'une forte inflation un an après les manifestations",
+   "zone": "Iran / Moyen-Orient",
+   "resume": "Un an après les grandes manifestations en Iran, la situation économique du pays continue de s'aggraver. L'inflation atteint des niveaux record et rend les produits de base inaccessibles pour beaucoup d'habitants. Cette c",
+   "source": "France 24 — Moyen-Orient · 24/12 10:04"
   },
   {
    "emoji": "📈",
    "theme": "Économie & Énergie",
-   "titre": "Alerte de la BCE et vulnérabilité croissante face au tout-numérique",
-   "zone": "Union Européenne",
-   "resume": "À cause de la multiplication des cyberattaques contre les banques, la Banque centrale européenne conseille aux Européens de garder un peu d'argent liquide chez eux par précaution. Cette mesure souligne les failles de nos",
-   "source": "© Kin Cheung, AP · 22/12 20:14"
+   "titre": "Commerce mondial : prolongation de la trêve douanière sino-américaine",
+   "zone": "États-Unis / Chine",
+   "resume": "Washington et Pékin ont accepté de repousser la reprise de leur guerre commerciale en prolongeant le gel des droits de douane jusqu'à l'été. L'objectif est d'accorder du temps aux entreprises et d'éviter une hausse bruta",
+   "source": "Le Monde — International · 23/12 22:29"
+  },
+  {
+   "emoji": "🎭",
+   "theme": "Société",
+   "titre": "Cisjordanie : effondrement de la fréquentation touristique à Bethléem",
+   "zone": "Cisjordanie / Palestine / Moyen-Orient",
+   "resume": "À Bethléem, lieu symbolique des célébrations de Noël, les pèlerins et touristes étrangers sont quasi absents cette année. Les violences et la situation politique au Proche-Orient empêchent le retour des visiteurs. C'est ",
+   "source": "France 24 — Moyen-Orient · 24/12 09:49"
+  },
+  {
+   "emoji": "🎭",
+   "theme": "Société",
+   "titre": "Brésil : réforme de la semaine de travail à 42 heures et deux jours de repos",
+   "zone": "Brésil",
+   "resume": "Le Brésil a voté une réforme importante du travail qui abaisse la durée de travail hebdomadaire à 42 heures tout en assurant deux jours de repos par semaine. Les salariés conservent le même salaire malgré la baisse d'heu",
+   "source": "© Aliénor de Matos · 24/12 10:38"
+  },
+  {
+   "emoji": "🎭",
+   "theme": "Société",
+   "titre": "Corée du Sud : instauration de droits d'auteur pour les créations musicales par IA",
+   "zone": "Corée du Sud",
+   "resume": "La Corée du Sud s'apprête à devenir l'un des premiers pays à reconnaître des droits d'auteur sur la musique créée par des algorithmes. Après le succès de titres musicaux 100 % virtuels, l'État fixe de nouvelles règles po",
+   "source": "Le Monde — International · 24/12 11:26"
   },
   {
    "emoji": "⚽",
    "theme": "Sport",
-   "titre": "Condamnations judiciaires en Argentine pour la mort de Diego Maradona",
-   "zone": "Argentine",
-   "resume": "Quatre ans après la mort de Diego Maradona, la justice argentine a condamné six membres de son équipe médicale à des peines de prison de trois à dix ans. Les juges ont estimé que la star du football avait bénéficié de so",
-   "source": "France 24 — Monde · 23/12 07:26"
-  },
-  {
-   "emoji": "🎬",
-   "theme": "Presse · Cinéma · Mode",
-   "titre": "Disparition de Clint Eastwood, légende monumentale d'Hollywood",
-   "zone": "États-Unis",
-   "resume": "Le célèbre acteur et réalisateur américain Clint Eastwood est mort à l'âge de 96 ans. Connu mondialement pour ses westerns et ses polars musclés, il était devenu un réalisateur respecté et couronné aux Oscars. Sa dispari",
-   "source": "France 24 — Monde · 23/12 11:05"
+   "titre": "Football : Cristiano Ronaldo s'approche de la barre des 1 000 buts en carrière",
+   "zone": "Arabie Saoudite / International",
+   "resume": "Cristiano Ronaldo continue d'affoler les statistiques en marquant à nouveau sous les couleurs de son club saoudien. Il n'est plus qu'à 8 buts d'atteindre le chiffre mythique des 1 000 buts marqués dans sa carrière profes",
+   "source": "France 24 — Monde · 24/12 07:47"
   }
  ]
 }
