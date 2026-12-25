@@ -1,86 +1,86 @@
 {
- "genere_le": "2026-12-24T12:14:47+00:00",
+ "genere_le": "2026-12-25T12:07:01+00:00",
  "url": "https://oceanewuest-wq.github.io/geo-veille/",
  "sujets": [
   {
    "emoji": "🕊️",
    "theme": "Politique & Diplomatie",
-   "titre": "Liban : suspension temporaire des manifestations du Hezbollah pour Noël",
-   "zone": "Liban / Moyen-Orient",
-   "resume": "Au Liban, le Hezbollah a décidé d'interrompre ses rassemblements contre le gouvernement durant les 24 et 25 décembre. Cette pause vise à respecter les célébrations de Noël dans un pays multi-confessionnel. Les tensions p",
-   "source": "Le Monde — International · 24/12 10:03"
+   "titre": "Tensions entre Paris et Téhéran sur fond d'accusations de cyberattaques",
+   "zone": "Iran / France",
+   "resume": "La France accuse l'Iran d'être derrière des cyberattaques menées contre ses réseaux informatiques. Emmanuel Macron a directement appelé le président iranien pour exiger l'arrêt de ces manœuvres agressives. Cet épisode il",
+   "source": "France 24 — Moyen-Orient · 25/12 10:17"
   },
   {
    "emoji": "🕊️",
    "theme": "Politique & Diplomatie",
-   "titre": "Diplomatie : première rencontre entre Donald Trump et Gadi Eisenkot",
-   "zone": "Israël / Palestine / États-Unis",
-   "resume": "Le nouveau chef du gouvernement israélien, Gadi Eisenkot, est allé rencontrer Donald Trump aux États-Unis peu après son élection. Cet entretien diplomatique visait à réaffirmer le partenariat militaire et politique entre",
-   "source": "Le Monde — International · 23/12 18:26"
+   "titre": "Mises en garde de la Chine face aux menaces américaines contre Cuba",
+   "zone": "États-Unis / Cuba / Chine",
+   "resume": "Donald Trump évoque une possible intervention militaire américaine à Cuba au cours des prochaines semaines. La Chine réagi fermement en demandant aux États-Unis de stopper leurs menaces armées et de supprimer le blocus i",
+   "source": "Le Monde — International · 25/12 08:25"
   },
   {
    "emoji": "🕊️",
    "theme": "Politique & Diplomatie",
-   "titre": "ONU : nomination par intérim de Catherine Pollard au poste de Secrétaire générale",
+   "titre": "Tensions sécuritaires au Bangladesh avant le retour de Sheikh Hasina",
+   "zone": "Bangladesh",
+   "resume": "L'ancienne dirigeante du Bangladesh Sheikh Hasina, qui avait fui le pouvoir et a été condamnée à mort par la justice, annonce son retour ce samedi. Cette nouvelle provoque des affrontements dans les rues entre ses partis",
+   "source": "France 24 — Monde · 25/12 11:04"
+  },
+  {
+   "emoji": "🕊️",
+   "theme": "Politique & Diplomatie",
+   "titre": "Impasse diplomatique autour de la succession d'Antonio Guterres à l'ONU",
    "zone": "International / ONU",
-   "resume": "N'arrivant pas à se mettre d'accord sur le successeur d'António Guterres, les pays membres des Nations unies ont nommé Catherine Pollard pour diriger l'organisation temporairement. Elle occupera ce poste durant deux mois",
-   "source": "Le Monde — International · 23/12 21:04"
+   "resume": "L'Organisation des Nations unies n'a toujours pas réussi à désigner la personne qui remplacera son secrétaire général Antonio Guterres, dont le mandat prend fin dans quelques jours. Les grandes puissances internationales",
+   "source": "© Eduardo Munoz / Reuters · 24/12 15:41"
   },
   {
    "emoji": "🛡️",
    "theme": "Conflits & Sécurité",
-   "titre": "Ukraine : annonce d'une trêve de Noël sur fond de pilonnage à Zaporijia",
+   "titre": "Crise humanitaire à Gaza et prières de Noël sous tension à Bethléem",
+   "zone": "Israël / Palestine",
+   "resume": "À Gaza, les habitants déplacés dorment sous la pluie dans des conditions de survie dramatiques. Au même moment à Bethléem, la tradition de Noël a été maintenue, mais les chefs religieux ont exprimé toute leur détresse fa",
+   "source": "France 24 — Moyen-Orient · 24/12 14:19"
+  },
+  {
+   "emoji": "🛡️",
+   "theme": "Conflits & Sécurité",
+   "titre": "Avancée des rébellions houthistes autour de la ville de Taëz",
+   "zone": "Moyen-Orient / Yémen",
+   "resume": "Au Yémen, les rebelles houthistes ont capturé une sommet rocheux stratégique qui surplombe la grande ville de Taëz. En tenant ce point haut, ils renforcent leur blocage de la ville et gênent l'acheminement des vivres ver",
+   "source": "Le Monde — International · 24/12 17:29"
+  },
+  {
+   "emoji": "🛡️",
+   "theme": "Conflits & Sécurité",
+   "titre": "Restrictions sur Starlink et trêve de Noël contestée en Ukraine",
    "zone": "Ukraine / Russie",
-   "resume": "Un court cessez-le-feu de deux jours a été conclu entre Moscou et Kiev à l'occasion des fêtes de Noël. Mais sur le terrain, des frappes massives ont précédé l'accord, notamment sur la ville stratégique de Zaporijia. La v",
-   "source": "France 24 — Monde · 24/12 09:58"
+   "resume": "L'entreprise SpaceX a volontairement réduit le réseau internet Starlink utilisé par l'armée ukrainienne, entravant certaines opérations militaires de Kiev. Dans le même temps, la trêve de 48 heures annoncée pour Noël est",
+   "source": "Le Monde — International · 25/12 10:35"
+  },
+  {
+   "emoji": "🛡️",
+   "theme": "Conflits & Sécurité",
+   "titre": "Offensive des rebelles du M23 vers Uvira dans le Sud-Kivu",
+   "zone": "République démocratique du Congo",
+   "resume": "Les rebelles du M23 ont lancé une grande attaque dans l'est de la RDC et se rapprochent de la ville clé d'Uvira. La situation est tellement dangereuse que le personnel des hôpitaux et les malades doivent abandonner les s",
+   "source": "Le Monde — International · 25/12 10:15"
   },
   {
    "emoji": "📈",
    "theme": "Économie & Énergie",
-   "titre": "Iran : persistance d'une forte inflation un an après les manifestations",
-   "zone": "Iran / Moyen-Orient",
-   "resume": "Un an après les grandes manifestations en Iran, la situation économique du pays continue de s'aggraver. L'inflation atteint des niveaux record et rend les produits de base inaccessibles pour beaucoup d'habitants. Cette c",
-   "source": "France 24 — Moyen-Orient · 24/12 10:04"
-  },
-  {
-   "emoji": "📈",
-   "theme": "Économie & Énergie",
-   "titre": "Commerce mondial : prolongation de la trêve douanière sino-américaine",
-   "zone": "États-Unis / Chine",
-   "resume": "Washington et Pékin ont accepté de repousser la reprise de leur guerre commerciale en prolongeant le gel des droits de douane jusqu'à l'été. L'objectif est d'accorder du temps aux entreprises et d'éviter une hausse bruta",
-   "source": "Le Monde — International · 23/12 22:29"
+   "titre": "Conséquences financières du blocus du détroit d'Ormuz sur le marché pétrolier",
+   "zone": "Détroit d'Ormuz / Golfe Persique",
+   "resume": "Les blocages dans le détroit d'Ormuz, un passage maritime clé par lequel transite une grande partie du pétrole mondial, font grimper le cours de l'énergie. Si les usagers paient leur carburant plus cher à la pompe, les c",
+   "source": "Le Monde — International · 25/12 07:00"
   },
   {
    "emoji": "🎭",
    "theme": "Société",
-   "titre": "Cisjordanie : effondrement de la fréquentation touristique à Bethléem",
-   "zone": "Cisjordanie / Palestine / Moyen-Orient",
-   "resume": "À Bethléem, lieu symbolique des célébrations de Noël, les pèlerins et touristes étrangers sont quasi absents cette année. Les violences et la situation politique au Proche-Orient empêchent le retour des visiteurs. C'est ",
-   "source": "France 24 — Moyen-Orient · 24/12 09:49"
-  },
-  {
-   "emoji": "🎭",
-   "theme": "Société",
-   "titre": "Brésil : réforme de la semaine de travail à 42 heures et deux jours de repos",
-   "zone": "Brésil",
-   "resume": "Le Brésil a voté une réforme importante du travail qui abaisse la durée de travail hebdomadaire à 42 heures tout en assurant deux jours de repos par semaine. Les salariés conservent le même salaire malgré la baisse d'heu",
-   "source": "© Aliénor de Matos · 24/12 10:38"
-  },
-  {
-   "emoji": "🎭",
-   "theme": "Société",
-   "titre": "Corée du Sud : instauration de droits d'auteur pour les créations musicales par IA",
-   "zone": "Corée du Sud",
-   "resume": "La Corée du Sud s'apprête à devenir l'un des premiers pays à reconnaître des droits d'auteur sur la musique créée par des algorithmes. Après le succès de titres musicaux 100 % virtuels, l'État fixe de nouvelles règles po",
-   "source": "Le Monde — International · 24/12 11:26"
-  },
-  {
-   "emoji": "⚽",
-   "theme": "Sport",
-   "titre": "Football : Cristiano Ronaldo s'approche de la barre des 1 000 buts en carrière",
-   "zone": "Arabie Saoudite / International",
-   "resume": "Cristiano Ronaldo continue d'affoler les statistiques en marquant à nouveau sous les couleurs de son club saoudien. Il n'est plus qu'à 8 buts d'atteindre le chiffre mythique des 1 000 buts marqués dans sa carrière profes",
-   "source": "France 24 — Monde · 24/12 07:47"
+   "titre": "Bilan dramatique après les inondations meurtrières à Kinshasa",
+   "zone": "République démocratique du Congo",
+   "resume": "Des pluies très violentes se sont abattues sur la capitale de la République démocratique du Congo, provoquant de gigantesques inondations qui ont fait au moins 115 victimes. Le manque de canaux d'évacuation d'eau a aggra",
+   "source": "Le Monde — International · 25/12 05:33"
   }
  ]
 }
