@@ -1,86 +1,86 @@
 {
- "genere_le": "2026-12-25T12:07:01+00:00",
+ "genere_le": "2026-12-26T11:33:55+00:00",
  "url": "https://oceanewuest-wq.github.io/geo-veille/",
  "sujets": [
   {
    "emoji": "🕊️",
    "theme": "Politique & Diplomatie",
-   "titre": "Tensions entre Paris et Téhéran sur fond d'accusations de cyberattaques",
-   "zone": "Iran / France",
-   "resume": "La France accuse l'Iran d'être derrière des cyberattaques menées contre ses réseaux informatiques. Emmanuel Macron a directement appelé le président iranien pour exiger l'arrêt de ces manœuvres agressives. Cet épisode il",
-   "source": "France 24 — Moyen-Orient · 25/12 10:17"
-  },
-  {
-   "emoji": "🕊️",
-   "theme": "Politique & Diplomatie",
-   "titre": "Mises en garde de la Chine face aux menaces américaines contre Cuba",
-   "zone": "États-Unis / Cuba / Chine",
-   "resume": "Donald Trump évoque une possible intervention militaire américaine à Cuba au cours des prochaines semaines. La Chine réagi fermement en demandant aux États-Unis de stopper leurs menaces armées et de supprimer le blocus i",
-   "source": "Le Monde — International · 25/12 08:25"
-  },
-  {
-   "emoji": "🕊️",
-   "theme": "Politique & Diplomatie",
-   "titre": "Tensions sécuritaires au Bangladesh avant le retour de Sheikh Hasina",
+   "titre": "Tensions politiques et violences au Bangladesh avant le retour de Sheikh Hasina",
    "zone": "Bangladesh",
-   "resume": "L'ancienne dirigeante du Bangladesh Sheikh Hasina, qui avait fui le pouvoir et a été condamnée à mort par la justice, annonce son retour ce samedi. Cette nouvelle provoque des affrontements dans les rues entre ses partis",
-   "source": "France 24 — Monde · 25/12 11:04"
+   "resume": "Des heurts violents ont éclaté au Bangladesh entre partisans et opposants à l'approche du retour programmé de l'ancienne dirigeante Sheikh Hasina, exilée en Inde. Ce retour potentiel ravive de fortes tensions politiques ",
+   "source": "France 24 — Monde · 26/12 10:53"
   },
   {
    "emoji": "🕊️",
    "theme": "Politique & Diplomatie",
-   "titre": "Impasse diplomatique autour de la succession d'Antonio Guterres à l'ONU",
-   "zone": "International / ONU",
-   "resume": "L'Organisation des Nations unies n'a toujours pas réussi à désigner la personne qui remplacera son secrétaire général Antonio Guterres, dont le mandat prend fin dans quelques jours. Les grandes puissances internationales",
-   "source": "© Eduardo Munoz / Reuters · 24/12 15:41"
+   "titre": "Le Pakistan retire sa licence à la chaîne Al Jazeera",
+   "zone": "Pakistan",
+   "resume": "Le Pakistan a interdit d'émettre la chaîne internationale Al Jazeera sur son territoire après un désaccord sur le traitement médiatique d'une attaque armée. Cette décision est vivement critiquée car elle restreint l'accè",
+   "source": "© ELVIS BARUKCIC / AFP/Archives · 25/12 16:49"
+  },
+  {
+   "emoji": "🕊️",
+   "theme": "Politique & Diplomatie",
+   "titre": "Appel du pape Léon XIV pour la paix dans les zones de conflits",
+   "zone": "Moyen-Orient",
+   "resume": "Lors de sa bénédiction de Noël, le pape Léon XIV a eu une pensée particulière pour les victimes des guerres à Gaza, en Ukraine et au Soudan. Il a rappelé l'urgence d'apporter aide et protection aux populations civiles pr",
+   "source": "REUTERS - Remo Casilli · 25/12 13:34"
   },
   {
    "emoji": "🛡️",
    "theme": "Conflits & Sécurité",
-   "titre": "Crise humanitaire à Gaza et prières de Noël sous tension à Bethléem",
-   "zone": "Israël / Palestine",
-   "resume": "À Gaza, les habitants déplacés dorment sous la pluie dans des conditions de survie dramatiques. Au même moment à Bethléem, la tradition de Noël a été maintenue, mais les chefs religieux ont exprimé toute leur détresse fa",
-   "source": "France 24 — Moyen-Orient · 24/12 14:19"
+   "titre": "Attaque revendiquée par un groupe pro-iranien au Koweït",
+   "zone": "Golfe Persique",
+   "resume": "Un groupe armé irakien proche de l'Iran a revendiqué une attaque au Koweït. Ce type d'action menée par des supplétifs de l'Iran vise souvent à déstabiliser la région et complique la sécurité locale. C'est important car c",
+   "source": "Le Monde — International · 25/12 22:12"
   },
   {
    "emoji": "🛡️",
    "theme": "Conflits & Sécurité",
-   "titre": "Avancée des rébellions houthistes autour de la ville de Taëz",
-   "zone": "Moyen-Orient / Yémen",
-   "resume": "Au Yémen, les rebelles houthistes ont capturé une sommet rocheux stratégique qui surplombe la grande ville de Taëz. En tenant ce point haut, ils renforcent leur blocage de la ville et gênent l'acheminement des vivres ver",
-   "source": "Le Monde — International · 24/12 17:29"
+   "titre": "Reprise des frappes russes en Ukraine après la trêve",
+   "zone": "Ukraine",
+   "resume": "La trêve de Noël en Ukraine s'est effondrée et les bombardements russes ont repris de plus belle, touchant notamment la capitale Kiev avec des missiles. Malgré des négociations de paix temporaires, les combats continuent",
+   "source": "© Daniel Yovkov, Hans Lucas via AFP · 26/12 06:07"
   },
   {
    "emoji": "🛡️",
    "theme": "Conflits & Sécurité",
-   "titre": "Restrictions sur Starlink et trêve de Noël contestée en Ukraine",
-   "zone": "Ukraine / Russie",
-   "resume": "L'entreprise SpaceX a volontairement réduit le réseau internet Starlink utilisé par l'armée ukrainienne, entravant certaines opérations militaires de Kiev. Dans le même temps, la trêve de 48 heures annoncée pour Noël est",
-   "source": "Le Monde — International · 25/12 10:35"
+   "titre": "La Finlande abats un missile russe et craint une nouvelle violation",
+   "zone": "Europe",
+   "resume": "La Finlande, devenue membre de l'OTAN, a abattu un missile russe qui avait pénétré dans son ciel, avant de suspecter une nouvelle intrusion aérienne peu après. Cet événement montre la nervosité croissante aux frontières ",
+   "source": "France 24 — Monde · 26/12 09:03"
   },
   {
    "emoji": "🛡️",
    "theme": "Conflits & Sécurité",
-   "titre": "Offensive des rebelles du M23 vers Uvira dans le Sud-Kivu",
-   "zone": "République démocratique du Congo",
-   "resume": "Les rebelles du M23 ont lancé une grande attaque dans l'est de la RDC et se rapprochent de la ville clé d'Uvira. La situation est tellement dangereuse que le personnel des hôpitaux et les malades doivent abandonner les s",
-   "source": "Le Monde — International · 25/12 10:15"
+   "titre": "Attaque meurtrière de Boko Haram au Tchad",
+   "zone": "Tchad",
+   "resume": "L'armée tchadienne a subi de lourdes pertes lors d'une offensive du groupe terroriste Boko Haram près du lac Tchad, faisant 56 morts dans ses rangs. Cet assaut brutal rappelle la persistance de la menace djihadiste dans ",
+   "source": "© Joris Bolomey, AFP · 26/12 07:31"
   },
   {
    "emoji": "📈",
    "theme": "Économie & Énergie",
-   "titre": "Conséquences financières du blocus du détroit d'Ormuz sur le marché pétrolier",
-   "zone": "Détroit d'Ormuz / Golfe Persique",
-   "resume": "Les blocages dans le détroit d'Ormuz, un passage maritime clé par lequel transite une grande partie du pétrole mondial, font grimper le cours de l'énergie. Si les usagers paient leur carburant plus cher à la pompe, les c",
-   "source": "Le Monde — International · 25/12 07:00"
+   "titre": "Record de chaleur hivernale en Israël",
+   "zone": "Israël",
+   "resume": "Israël a connu des températures estivales en pleine période de Noël, avec 30 °C mesurés à Tel-Aviv. Ces records de chaleur confirment les impacts directs du changement climatique et du phénomène El Niño sur les saisons.",
+   "source": "Le Monde — International · 25/12 15:05"
   },
   {
    "emoji": "🎭",
    "theme": "Société",
-   "titre": "Bilan dramatique après les inondations meurtrières à Kinshasa",
+   "titre": "Bilan aggravé des intempéries d'El Niño en Amérique latine",
+   "zone": "Amérique latine",
+   "resume": "Le phénomène météorologique El Niño provoque des pluies diluviennes et des coulées de boue dévastatrices en Amérique latine, faisant des dizaines de morts au Pérou et en Équateur. Les autorités locales peinent à faire fa",
+   "source": "© Paolo Pena, Pérou · 25/12 20:31"
+  },
+  {
+   "emoji": "🎭",
+   "theme": "Société",
+   "titre": "Épidémie historique d'Ebola en République démocratique du Congo",
    "zone": "République démocratique du Congo",
-   "resume": "Des pluies très violentes se sont abattues sur la capitale de la République démocratique du Congo, provoquant de gigantesques inondations qui ont fait au moins 115 victimes. Le manque de canaux d'évacuation d'eau a aggra",
-   "source": "Le Monde — International · 25/12 05:33"
+   "resume": "La République démocratique du Congo fait face à la plus grave épidémie d'Ebola de son histoire, avec déjà plus de 7 000 décès recensés. Cette situation d'urgence sanitaire critique met à rude épreuve les systèmes de sant",
+   "source": "© Sebastien Kitsa Musayi, AP Photo · 26/12 09:44"
   }
  ]
 }
