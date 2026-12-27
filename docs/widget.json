@@ -1,86 +1,86 @@
 {
- "genere_le": "2026-12-26T11:33:55+00:00",
+ "genere_le": "2026-12-27T11:45:28+00:00",
  "url": "https://oceanewuest-wq.github.io/geo-veille/",
  "sujets": [
   {
    "emoji": "🕊️",
    "theme": "Politique & Diplomatie",
-   "titre": "Tensions politiques et violences au Bangladesh avant le retour de Sheikh Hasina",
-   "zone": "Bangladesh",
-   "resume": "Des heurts violents ont éclaté au Bangladesh entre partisans et opposants à l'approche du retour programmé de l'ancienne dirigeante Sheikh Hasina, exilée en Inde. Ce retour potentiel ravive de fortes tensions politiques ",
-   "source": "France 24 — Monde · 26/12 10:53"
-  },
-  {
-   "emoji": "🕊️",
-   "theme": "Politique & Diplomatie",
-   "titre": "Le Pakistan retire sa licence à la chaîne Al Jazeera",
-   "zone": "Pakistan",
-   "resume": "Le Pakistan a interdit d'émettre la chaîne internationale Al Jazeera sur son territoire après un désaccord sur le traitement médiatique d'une attaque armée. Cette décision est vivement critiquée car elle restreint l'accè",
-   "source": "© ELVIS BARUKCIC / AFP/Archives · 25/12 16:49"
-  },
-  {
-   "emoji": "🕊️",
-   "theme": "Politique & Diplomatie",
-   "titre": "Appel du pape Léon XIV pour la paix dans les zones de conflits",
-   "zone": "Moyen-Orient",
-   "resume": "Lors de sa bénédiction de Noël, le pape Léon XIV a eu une pensée particulière pour les victimes des guerres à Gaza, en Ukraine et au Soudan. Il a rappelé l'urgence d'apporter aide et protection aux populations civiles pr",
-   "source": "REUTERS - Remo Casilli · 25/12 13:34"
-  },
-  {
-   "emoji": "🛡️",
-   "theme": "Conflits & Sécurité",
-   "titre": "Attaque revendiquée par un groupe pro-iranien au Koweït",
-   "zone": "Golfe Persique",
-   "resume": "Un groupe armé irakien proche de l'Iran a revendiqué une attaque au Koweït. Ce type d'action menée par des supplétifs de l'Iran vise souvent à déstabiliser la région et complique la sécurité locale. C'est important car c",
-   "source": "Le Monde — International · 25/12 22:12"
-  },
-  {
-   "emoji": "🛡️",
-   "theme": "Conflits & Sécurité",
-   "titre": "Reprise des frappes russes en Ukraine après la trêve",
-   "zone": "Ukraine",
-   "resume": "La trêve de Noël en Ukraine s'est effondrée et les bombardements russes ont repris de plus belle, touchant notamment la capitale Kiev avec des missiles. Malgré des négociations de paix temporaires, les combats continuent",
-   "source": "© Daniel Yovkov, Hans Lucas via AFP · 26/12 06:07"
-  },
-  {
-   "emoji": "🛡️",
-   "theme": "Conflits & Sécurité",
-   "titre": "La Finlande abats un missile russe et craint une nouvelle violation",
-   "zone": "Europe",
-   "resume": "La Finlande, devenue membre de l'OTAN, a abattu un missile russe qui avait pénétré dans son ciel, avant de suspecter une nouvelle intrusion aérienne peu après. Cet événement montre la nervosité croissante aux frontières ",
-   "source": "France 24 — Monde · 26/12 09:03"
-  },
-  {
-   "emoji": "🛡️",
-   "theme": "Conflits & Sécurité",
-   "titre": "Attaque meurtrière de Boko Haram au Tchad",
-   "zone": "Tchad",
-   "resume": "L'armée tchadienne a subi de lourdes pertes lors d'une offensive du groupe terroriste Boko Haram près du lac Tchad, faisant 56 morts dans ses rangs. Cet assaut brutal rappelle la persistance de la menace djihadiste dans ",
-   "source": "© Joris Bolomey, AFP · 26/12 07:31"
-  },
-  {
-   "emoji": "📈",
-   "theme": "Économie & Énergie",
-   "titre": "Record de chaleur hivernale en Israël",
+   "titre": "Manifestations antigouvernementales et heurts à Tel-Aviv",
    "zone": "Israël",
-   "resume": "Israël a connu des températures estivales en pleine période de Noël, avec 30 °C mesurés à Tel-Aviv. Ces records de chaleur confirment les impacts directs du changement climatique et du phénomène El Niño sur les saisons.",
-   "source": "Le Monde — International · 25/12 15:05"
+   "resume": "De graves affrontements ont éclaté à Tel-Aviv entre des milliers de manifestants anti-gouvernement et la police, blessant plus de trente agents. La situation politique israélienne est extrêmement tendue, d'autant que l'a",
+   "source": "France 24 — Moyen-Orient · 27/12 11:02"
   },
   {
-   "emoji": "🎭",
-   "theme": "Société",
-   "titre": "Bilan aggravé des intempéries d'El Niño en Amérique latine",
-   "zone": "Amérique latine",
-   "resume": "Le phénomène météorologique El Niño provoque des pluies diluviennes et des coulées de boue dévastatrices en Amérique latine, faisant des dizaines de morts au Pérou et en Équateur. Les autorités locales peinent à faire fa",
-   "source": "© Paolo Pena, Pérou · 25/12 20:31"
+   "emoji": "🕊️",
+   "theme": "Politique & Diplomatie",
+   "titre": "Élection présidentielle en Serbie sur fond de tensions",
+   "zone": "Serbie",
+   "resume": "La Serbie vote pour élire son président juste après une explosion dramatique dans une usine d'armement près de la capitale. Ce scrutin est crucial car il doit mesurer la force réelle du mouvement étudiant entré en politi",
+   "source": "France 24 — Monde · 27/12 10:28"
   },
   {
-   "emoji": "🎭",
-   "theme": "Société",
-   "titre": "Épidémie historique d'Ebola en République démocratique du Congo",
-   "zone": "République démocratique du Congo",
-   "resume": "La République démocratique du Congo fait face à la plus grave épidémie d'Ebola de son histoire, avec déjà plus de 7 000 décès recensés. Cette situation d'urgence sanitaire critique met à rude épreuve les systèmes de sant",
-   "source": "© Sebastien Kitsa Musayi, AP Photo · 26/12 09:44"
+   "emoji": "🕊️",
+   "theme": "Politique & Diplomatie",
+   "titre": "Teddy Riner se lance en politique et tient son premier meeting en Guadeloupe",
+   "zone": "France / Guadeloupe",
+   "resume": "Le célèbre judoka Teddy Riner a entamé sa reconversion en politique en organisant son premier meeting en Guadeloupe. En quête de soutien face à des sondages pour l'instant peu favorables, il cherche à mobiliser les élect",
+   "source": "© Brian Nocandy, AFP · 27/12 10:30"
+  },
+  {
+   "emoji": "🕊️",
+   "theme": "Politique & Diplomatie",
+   "titre": "Restauration du patrimoine mésopotamien à Mossoul avec l'aide française",
+   "zone": "Irak / France",
+   "resume": "La France aide l'Irak à réparer les immenses dégâts culturels commis par Daesh dans le musée de Mossoul. Près de douze ans après le saccage des antiquités mésopotamiennes, les équipes s'activent pour permettre la réouver",
+   "source": "France 24 — Moyen-Orient · 27/12 10:46"
+  },
+  {
+   "emoji": "🛡️",
+   "theme": "Conflits & Sécurité",
+   "titre": "Frappes israéliennes et mort d'un haut responsable du Hezbollah au Liban",
+   "zone": "Liban / Israël",
+   "resume": "Israël a intensifié ses bombardements au Liban après avoir éliminé un haut gradé du Hezbollah près de Beyrouth. Face aux tensions, le Hezbollah a finalement rouvert les routes de l'aéroport qu'il bloquait pour protester ",
+   "source": "Le Monde — International · 27/12 05:02"
+  },
+  {
+   "emoji": "🛡️",
+   "theme": "Conflits & Sécurité",
+   "titre": "Frappes à Gaza et tensions géopolitiques régionales",
+   "zone": "Israël / Palestine",
+   "resume": "Malgré la trêve, des frappes israéliennes ont tué neuf personnes à Gaza, incluant un responsable du Hamas. Cette situation humanitaire et militaire continue d'éroder le soutien des alliés historiques d'Israël en Europe, ",
+   "source": "© Hassan Salem, Middle East Images via AFP · 26/12 20:04"
+  },
+  {
+   "emoji": "🛡️",
+   "theme": "Conflits & Sécurité",
+   "titre": "Renforcement de la présence militaire américaine près de Cuba",
+   "zone": "Cuba / États-Unis",
+   "resume": "Les États-Unis ont rapproché des avions militaires et des navires de guerre des côtes cubaines, accentuant la pression sur le régime de La Havane déjà étouffé par un blocus pétrolier. Le gouvernement cubain a immédiateme",
+   "source": "© Jack GUEZ / AFP/File · 27/12 03:15"
+  },
+  {
+   "emoji": "🛡️",
+   "theme": "Conflits & Sécurité",
+   "titre": "Enquête 'StravaLeaks' sur les déplacements de Vladimir Poutine",
+   "zone": "Russie / Ukraine",
+   "resume": "Des journalistes ont réussi à suivre les faits et gestes des gardes du corps de Vladimir Poutine en consultant l'application sportive Strava. Une bévue numérique qui permet de cartographier précisément où se cache le dir",
+   "source": "Le Monde — International · 27/12 11:00"
+  },
+  {
+   "emoji": "🛡️",
+   "theme": "Conflits & Sécurité",
+   "titre": "Attaque de Boko Haram et lourdes pertes pour l'armée tchadienne",
+   "zone": "Tchad",
+   "resume": "L'armée tchadienne a essuyé l'un de ses pires revers récents en perdant 56 militaires dans une embuscade tendue par Boko Haram. Le chef de l'État a juré de continuer la lutte armée pour éliminer la menace jihadiste dans ",
+   "source": "France 24 — Monde · 26/12 15:54"
+  },
+  {
+   "emoji": "🛡️",
+   "theme": "Conflits & Sécurité",
+   "titre": "Dommages collatéraux de la géopolitique et frappes houthistes en Arabie saoudite",
+   "zone": "Arabie saoudite / Yémen",
+   "resume": "La capitale saoudienne a été touchée par des débris de missile intercepté en provenance du Yémen, causant la mort de deux civils. Cette frappe des rebelles houthis rappelle que le royaume reste directement vulnérable aux",
+   "source": "Le Monde — International · 26/12 15:45"
   }
  ]
 }
