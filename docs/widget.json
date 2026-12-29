@@ -1,86 +1,86 @@
 {
- "genere_le": "2026-12-28T13:55:33+00:00",
+ "genere_le": "2026-12-29T13:23:12+00:00",
  "url": "https://oceanewuest-wq.github.io/geo-veille/",
  "sujets": [
   {
    "emoji": "🕊️",
    "theme": "Politique & Diplomatie",
-   "titre": "Élection de Radomir Saicic à la présidence de la Serbie",
-   "zone": "Serbie / Europe",
-   "resume": "Un jeune candidat porté par les mouvements étudiants, Radomir Saicic, a largement remporté l'élection présidentielle en Serbie. Malgré sa victoire éclatante au premier tour, le scrutin a été marqué par une très forte abs",
-   "source": "France 24 — Monde · 28/12 10:30"
+   "titre": "Frappes américaines sur Cuba : réactions internationales et posture de Moscou",
+   "zone": "Amérique latine et Caraïbes",
+   "resume": "Les États-Unis ont bombardé le port de La Havane à Cuba, affirmant agir en prévision d'une menace contre leur territoire. Bien que Moscou et Pékin haussent le ton, la Russie a précisé qu'elle garderait le contact avec Wa",
+   "source": "Le Monde — International · 29/12 12:11"
   },
   {
    "emoji": "🕊️",
    "theme": "Politique & Diplomatie",
-   "titre": "Blocage du retour d'exil de l'ancienne Première ministre Sheikh Hasina",
-   "zone": "Bangladesh / Asie",
-   "resume": "L'ex-Première ministre du Bangladesh Sheikh Hasina, actuellement réfugiée en Inde, a tenté de regagner son pays mais a été bloquée par le gouvernement. Condamnée par la justice de son pays après son éviction du pouvoir, ",
-   "source": "France 24 — Monde · 28/12 09:58"
+   "titre": "Intronisation spirituelle en Mongolie : un défi géopolitique face à Pékin",
+   "zone": "Asie orientale",
+   "resume": "La Mongolie a officiellement reconnu un jeune garçon comme le chef de la communauté bouddhiste locale, avec la bénédiction du dalaï-lama. Cette décision déplaît fortement à Pékin, qui cherche à encadrer la succession des",
+   "source": "Le Monde — International · 29/12 11:18"
   },
   {
    "emoji": "🛡️",
    "theme": "Conflits & Sécurité",
-   "titre": "Frappes militaires américaines sur le port de La Havane",
-   "zone": "Cuba / États-Unis",
-   "resume": "Les États-Unis ont bombardé des infrastructures militaires dans le port de La Havane, affirmant neutraliser une menace liée à des drones cubains. Cet événement est marquant car il s'agit de la première frappe militaire d",
-   "source": "Le Monde — International · 28/12 09:18"
+   "titre": "Bilan de la guerre à Gaza : le seuil des 75 000 morts franchi selon le Hamas",
+   "zone": "Moyen-Orient",
+   "resume": "Les autorités sanitaires de Gaza indiquent que plus de 75 000 personnes ont perdu la vie depuis le début du conflit entre Israël et le Hamas. Malgré une accalmie relative depuis la trêve négociée par Washington à l'autom",
+   "source": "Le Monde — International · 29/12 07:47"
   },
   {
    "emoji": "🛡️",
    "theme": "Conflits & Sécurité",
-   "titre": "Explosions à Beyrouth et frappes militaires contre le Hezbollah",
-   "zone": "Liban / Moyen-Orient",
-   "resume": "La banlieue sud de Beyrouth a été secouée par d'importantes explosions dont l'origine exacte fait l'objet d'explications contradictoires. Cet incident intervient dans un contexte de vive tension au Liban, marqué par une ",
+   "titre": "Enquête militaire après de violentes explosions au sud de Beyrouth",
+   "zone": "Moyen-Orient",
+   "resume": "De fortes explosions ont secoué la banlieue sud de Beyrouth, un bastion du groupe armé libanais Hezbollah. L'armée libanaise cherche à déterminer l'origine de l'incident et évoque pour l'instant la piste d'un incendie ac",
    "source": "© Anadolu via AFP - Houssam Shbaro · 28/12 13:16"
   },
   {
    "emoji": "🛡️",
    "theme": "Conflits & Sécurité",
-   "titre": "Attaques russes sur le réseau électrique et utilisation du missile FP-7 par l'Ukraine",
-   "zone": "Ukraine / Russie",
-   "resume": "L'Ukraine a déployé un nouveau missile balistique de fabrication nationale pour toucher des cibles en Russie. Dans le même temps, les bombardements russes intensifs sur les centrales ukrainiennes ont privé d'électricité ",
-   "source": "France 24 — Monde · 28/12 10:53"
+   "titre": "Offensive russe en Ukraine : frappes meurtrières et pannes de courant à Zaporijia",
+   "zone": "Europe de l'Est",
+   "resume": "La Russie a mené de nouvelles frappes contre la ville de Zaporijia et les infrastructures électriques ukrainiennes, faisant trois morts et privant de nombreuses localités de courant. Moscou poursuit sa tactique consistan",
+   "source": "Le Monde — International · 29/12 09:37"
+  },
+  {
+   "emoji": "🛡️",
+   "theme": "Conflits & Sécurité",
+   "titre": "Difficultés de mobilisation russe : détenues et recrues d'Asie du Sud-Est",
+   "zone": "Russie / Asie",
+   "resume": "Pour combler ses lourdes pertes en hommes en Ukraine, la Russie recrute désormais par tous les moyens, y compris en envoyant des femmes détenues au front. Moscou attire ou piège également des citoyens d'Asie du Sud-Est s",
+   "source": "Le Monde — International · 29/12 07:00"
   },
   {
    "emoji": "📈",
    "theme": "Économie & Énergie",
-   "titre": "Le FMI achève son programme d'aide financière à l'Égypte",
-   "zone": "Égypte / Moyen-Orient",
-   "resume": "Le FMI vient d'accorder son dernier versement de 2,3 milliards de dollars à l'Égypte, clôturant un plan de soutien financier initié en 2022. Bien que le pays montre des signes de reprise économique, l'organisation rappel",
-   "source": "Le Monde — International · 28/12 08:00"
+   "titre": "Mutation du modèle économique allemand sous la pression industrielle chinoise",
+   "zone": "Europe",
+   "resume": "Pendant des décennies, l'Allemagne s'est enrichie grâce à ses usines et ses exportations vers le reste du monde. Face à la concurrence féroce de la Chine, notamment dans la voiture électrique et les technologies de point",
+   "source": "Le Monde — International · 29/12 05:00"
   },
   {
    "emoji": "📈",
    "theme": "Économie & Énergie",
-   "titre": "Mise en place de l'embargo de l'Union européenne sur le GNL russe",
-   "zone": "Union européenne / Russie",
-   "resume": "Les pays européens arrêtent définitivement d'importer du gaz naturel liquéfié produit en Russie dès ce début d'année. Cette décision vise à couper les revenus énergétiques de Moscou, mais elle oblige les acteurs du secte",
-   "source": "Le Monde — International · 28/12 05:12"
-  },
-  {
-   "emoji": "📈",
-   "theme": "Économie & Énergie",
-   "titre": "Impact du changement climatique sur la filière cacao en Côte d'Ivoire",
-   "zone": "Côte d'Ivoire / Afrique",
-   "resume": "En Côte d'Ivoire, les agriculteurs qui cultivent le cacao souffrent du dérèglement du climat et de maladies qui détruisent leurs arbres. Comme le pays fournit une grande partie du chocolat mondial, ces pertes menacent le",
-   "source": "Le Monde — International · 28/12 11:30"
+   "titre": "Filière du cacao en Côte d'Ivoire : défaillances et opacité de la labellisation",
+   "zone": "Afrique de l'Ouest",
+   "resume": "Pour aider les producteurs de cacao ivoiriens et garantir des pratiques respectueuses des forêts et des travailleurs, des labels attribuent des primes financières. Dans la réalité, ces bonus n'arrivent souvent pas jusqu'",
+   "source": "Le Monde — International · 29/12 10:41"
   },
   {
    "emoji": "🎭",
    "theme": "Société",
-   "titre": "Recrudescence des agressions racistes visant les citoyens arabes en Israël",
-   "zone": "Israël / Moyen-Orient",
-   "resume": "Les citoyens arabes israéliens signalent une hausse inquiétante du racisme et des agressions dans le pays. Cette situation s'est aggravée en raison des tensions politiques actuelles et des manifestations organisées par l",
-   "source": "Le Monde — International · 28/12 05:00"
+   "titre": "Recrudescence des exécutions capitales au Japon sous le gouvernement Takaichi",
+   "zone": "Asie orientale",
+   "resume": "Le Japon a exécuté trois condamnés à mort en 2026, marquant une hausse notable des pendaisons par rapport aux années précédentes. Tokyo reste l'une des rares démocraties industrialisées à appliquer la peine capitale, con",
+   "source": "Le Monde — International · 29/12 11:13"
   },
   {
    "emoji": "🎭",
    "theme": "Société",
-   "titre": "Bousculade mortelle au concert du rappeur Tiakola à Yaoundé",
-   "zone": "Cameroun / Afrique",
-   "resume": "Un concert du rappeur français Tiakola au Cameroun a tourné au drame lorsqu'un mouvement de foule à l'entrée du stade a coûté la vie à plus de 20 personnes. L'événement souffrait de graves failles de sécurité, ce qui a p",
-   "source": "France 24 — Monde · 28/12 13:16"
+   "titre": "L'ONU alerte sur le recul mondial des droits des minorités LGBTQ+",
+   "zone": "International",
+   "resume": "Le Haut-Commissaire aux droits de l'homme de l'ONU avertit que la multiplication des lois hostiles aux personnes LGBTQ+ fragilise l'ensemble des régimes démocratiques. Dans plusieurs régions du monde, la stigmatisation d",
+   "source": "© Eva Massy / RFI · 28/12 19:41"
   }
  ]
 }
