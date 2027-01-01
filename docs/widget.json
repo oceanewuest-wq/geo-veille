@@ -1,86 +1,86 @@
 {
- "genere_le": "2026-12-31T12:58:20+00:00",
+ "genere_le": "2027-01-01T13:41:01+00:00",
  "url": "https://oceanewuest-wq.github.io/geo-veille/",
  "sujets": [
   {
    "emoji": "🕊️",
    "theme": "Politique & Diplomatie",
-   "titre": "Crise diplomatique et sécuritaire à Cuba après les frappes américaines",
-   "zone": "Cuba / États-Unis",
-   "resume": "Après des bombardements américains sur sa capitale, le gouvernement cubain durcit le ton en arrêtant des dissidents et en appelant à la résistance nationale. La situation s'est aussi invitée à l'ONU où les grandes puissa",
-   "source": "Le Monde — International · 31/12 05:33"
+   "titre": "Tensions diplomatiques américano-cubaines et démenti de l'Iran",
+   "zone": "Iran / Cuba / États-Unis",
+   "resume": "Les États-Unis accusent l'Iran de fournir une aide militaire à Cuba, ce que Téhéran dément fermement. En réponse aux sanctions et pressions américaines, le gouvernement cubain affirme sa capacité à résister, ravivant les",
+   "source": "Le Monde — International · 01/01 10:33"
   },
   {
    "emoji": "🕊️",
    "theme": "Politique & Diplomatie",
-   "titre": "Fin du mandat d'António Guterres et réorganisation onusienne",
-   "zone": "ONU / International",
-   "resume": "Le chef de l'ONU António Guterres cède sa place après dix ans à la tête de l'organisation internationale. Son insistance sur l'urgence climatique lui a valu de solides oppositions géopolitiques parmi certains pays. C'est",
-   "source": "RFI — Monde · 31/12 09:47"
+   "titre": "Reprise en main des milices pro-iraniennes en Irak",
+   "zone": "Irak / Moyen-Orient",
+   "resume": "Le gouvernement irakien tente de reprendre le contrôle sur les milices armées financées et soutenues par l'Iran. Avec l'appui de Washington, Bagdad veut imposer l'autorité de l'État, mais se heurte au refus de ces groupe",
+   "source": "Le Monde — International · 31/12 17:30"
   },
   {
-   "emoji": "🛡️",
-   "theme": "Conflits & Sécurité",
-   "titre": "Tensions américano-iraniennes et frappes envisagées",
-   "zone": "Iran / États-Unis",
-   "resume": "L'Iran affirme se préparer à une éventuelle guerre face aux États-Unis, tandis que la presse rapporte que Donald Trump réfléchit à de nouvelles frappes militaires. Cette escalade verbale et stratégique fait craindre une ",
-   "source": "France 24 — Monde · 31/12 11:46"
-  },
-  {
-   "emoji": "🛡️",
-   "theme": "Conflits & Sécurité",
-   "titre": "Frappe israélienne dans le nord du Liban et avenir de la Finul",
-   "zone": "Israël / Liban",
-   "resume": "Israël a bombardé un car au Liban en assurant qu'il transportait des armes pour le Hezbollah, ce que ce dernier conteste. Cet événement survient au moment critique où les Casques bleus de l'ONU (la Finul) quittent le sud",
-   "source": "France 24 — Moyen-Orient · 31/12 03:18"
-  },
-  {
-   "emoji": "🛡️",
-   "theme": "Conflits & Sécurité",
-   "titre": "Trêve du Nouvel An et échange de prisonniers entre la Russie et l'Ukraine",
-   "zone": "Ukraine / Russie",
-   "resume": "Une courte trêve de deux jours a débuté entre l'Ukraines et la Russie pour le Nouvel An, bien que Moscou accuse déjà Kiev de multiples violations. Malgré ces combats persistants, les deux pays ont réussi à échanger un to",
-   "source": "Le Monde — International · 31/12 10:18"
-  },
-  {
-   "emoji": "🛡️",
-   "theme": "Conflits & Sécurité",
-   "titre": "Le Soudan et l'Éthiopie entraînés dans une spirale de violences transfrontalières",
-   "zone": "Soudan / Éthiopie",
-   "resume": "La guerre civile soudane déborde désormais ses frontières en impliquant l'Éthiopie voisine, avec des frappes militaires croisées. Un récent bombardement de drone a notamment coûté la vie à un journaliste d'Al Jazeera dan",
-   "source": "Le Monde — International · 31/12 10:06"
-  },
-  {
-   "emoji": "📈",
-   "theme": "Économie & Énergie",
-   "titre": "Défis économiques européens face à la concurrence chinoise et à l'IA",
-   "zone": "Europe / Chine",
-   "resume": "L'Europe aborde l'année 2027 sous la menace de la puissance industrielle chinoise et des bouleversements technologiques liés à l'intelligence artificielle. Ces dynamiques posent la question de la souveraineté économique ",
-   "source": "Le Monde — International · 31/12 11:00"
-  },
-  {
-   "emoji": "📈",
-   "theme": "Économie & Énergie",
-   "titre": "Suspension du site des permis de conduire après une cyberattaque en France",
+   "emoji": "🕊️",
+   "theme": "Politique & Diplomatie",
+   "titre": "Derniers vœux présidentiels d'Emmanuel Macron avant l'échéance de 2027",
    "zone": "France",
-   "resume": "La France a préféré couper temporairement son site de gestion des permis de conduire à la suite d'une alerte au piratage. Cet événement rappelle la vulnérabilité croissante des services administratifs en ligne face aux c",
-   "source": "© Teresa Suarez, AP · 31/12 06:29"
+   "resume": "Emmanuel Macron a adressé ses derniers vœux de Nouvel An en tant que président de la République avant de céder sa place au printemps. Ce discours marque l'ouverture d'une année électorale cruciale pour le paysage politiq",
+   "source": "France 24 — Monde · 01/01 11:38"
+  },
+  {
+   "emoji": "🛡️",
+   "theme": "Conflits & Sécurité",
+   "titre": "Frappes israéliennes meurtrières dans la bande de Gaza",
+   "zone": "Bande de Gaza / Israël",
+   "resume": "Des bombardements israéliens ont de nouveau frappé la bande de Gaza, faisant au moins 15 morts parmi la population civile. Malgré les appels au calme, la violence se poursuit sur le terrain, compliquant la situation déjà",
+   "source": "© Eyad BABA / AFP · 01/01 11:44"
+  },
+  {
+   "emoji": "🛡️",
+   "theme": "Conflits & Sécurité",
+   "titre": "Blocages routiers à Beyrouth par le Hezbollah",
+   "zone": "Liban / Moyen-Orient",
+   "resume": "Au Liban, le Hezbollah bloque de grands axes de circulation à Beyrouth pour maintenir la pression sur le gouvernement. Ces blocages paralysent la capitale alors que le pays traverse une crise politique et financière prol",
+   "source": "France 24 — Moyen-Orient · 01/01 11:42"
+  },
+  {
+   "emoji": "🛡️",
+   "theme": "Conflits & Sécurité",
+   "titre": "Violations de la trêve du Nouvel An en Ukraine",
+   "zone": "Ukraine / Russie",
+   "resume": "La trêve décrétée pour les fêtes entre la Russie et l'Ukraine reste très fragile et est entachée par de nouveaux tirs de drones. Sur le plan militaire, le front est resté quasi immobile durant toute l'année 2026.",
+   "source": "Le Monde — International · 01/01 10:19"
+  },
+  {
+   "emoji": "📈",
+   "theme": "Économie & Énergie",
+   "titre": "Entrée en vigueur de l'embargo européen sur le GNL russe",
+   "zone": "Union européenne / Russie",
+   "resume": "L'Union européenne interdit désormais l'importation de gaz naturel liquéfié russe. L'objectif est d'assécher les revenus énergétiques de Moscou, mais cela oblige les pays européens à trouver rapidement d'autres fournisse",
+   "source": "Le Monde — International · 01/01 12:30"
+  },
+  {
+   "emoji": "📈",
+   "theme": "Économie & Énergie",
+   "titre": "Durcissement des barrières douanières américaines sur l'automobile",
+   "zone": "États-Unis / Chine / Canada",
+   "resume": "Les États-Unis renforcent leur protectionnisme en interdisant les voitures chinoises jusqu'en 2042 et en taxant davantage les véhicules canadiens. Cette décision suscite la colère de Pékin et d'Ottawa qui menacent de rip",
+   "source": "© Indranil Mukherjee, AFP · 01/01 05:44"
   },
   {
    "emoji": "🎭",
    "theme": "Société",
-   "titre": "Avalanche mortelle dans le Cachemire sous une tempête hivernale",
-   "zone": "Inde / Cachemire",
-   "resume": "Une terrible avalanche a endeuillé le Cachemire indien, faisant plus de 65 victimes au cœur de la tempête hivernale. Les difficultés de communication dans cette zone montagneuse ont ralenti l'arrivée des secours. C'est u",
-   "source": "Le Monde — International · 31/12 11:46"
+   "titre": "Entrée en vigueur de l'interdiction générationnelle du tabac au Royaume-Uni",
+   "zone": "Royaume-Uni",
+   "resume": "Le Royaume-Uni interdit désormais définitivement la vente de cigarettes aux personnes nées dès 2009, y compris lorsqu'elles seront majeures. C'est une mesure inédite destinée à éradiquer progressivement la cigarette du p",
+   "source": "Le Monde — International · 01/01 12:26"
   },
   {
    "emoji": "🎭",
    "theme": "Société",
-   "titre": "Accident d'autocar meurtrier en Turquie sur une route verglacée",
-   "zone": "Turquie",
-   "resume": "Un bus transportant des voyageurs a glissé sur le verglas en Turquie avant de basculer dans un ravin, provoquant la mort de 23 personnes. Vingt-cinq autres passagers ont été blessés dans cet accident dramatique. Les cond",
-   "source": "France 24 — Moyen-Orient · 31/12 10:13"
+   "titre": "Hommage officiel aux victimes du drame de Crans-Montana",
+   "zone": "Suisse",
+   "resume": "La Suisse a rendu hommage aux victimes un an après l'incendie meurtrier du bar Le Constellation dans la station de Crans-Montana. Le président suisse a promis aux familles que la justice irait jusqu'au bout pour établir ",
+   "source": "France 24 — Monde · 01/01 10:39"
   }
  ]
 }
