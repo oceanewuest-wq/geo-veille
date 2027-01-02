@@ -1,86 +1,86 @@
 {
- "genere_le": "2027-01-01T13:41:01+00:00",
+ "genere_le": "2027-01-02T12:02:43+00:00",
  "url": "https://oceanewuest-wq.github.io/geo-veille/",
  "sujets": [
   {
    "emoji": "🕊️",
    "theme": "Politique & Diplomatie",
-   "titre": "Tensions diplomatiques américano-cubaines et démenti de l'Iran",
-   "zone": "Iran / Cuba / États-Unis",
-   "resume": "Les États-Unis accusent l'Iran de fournir une aide militaire à Cuba, ce que Téhéran dément fermement. En réponse aux sanctions et pressions américaines, le gouvernement cubain affirme sa capacité à résister, ravivant les",
-   "source": "Le Monde — International · 01/01 10:33"
+   "titre": "Politique et diplomatie internationale autour de la crise iranienne",
+   "zone": "États-Unis / Iran / ONU",
+   "resume": "Donald Trump défend les bombardements contre l'Iran en parlant de légitime défense face au Congrès américain. Cette escalade militaire met à rude épreuve l'ONU et sa nouvelle dirigeante par intérim, qui peinent à apaiser",
+   "source": "France 24 — Monde · 02/01 09:56"
   },
   {
    "emoji": "🕊️",
    "theme": "Politique & Diplomatie",
-   "titre": "Reprise en main des milices pro-iraniennes en Irak",
-   "zone": "Irak / Moyen-Orient",
-   "resume": "Le gouvernement irakien tente de reprendre le contrôle sur les milices armées financées et soutenues par l'Iran. Avec l'appui de Washington, Bagdad veut imposer l'autorité de l'État, mais se heurte au refus de ces groupe",
-   "source": "Le Monde — International · 31/12 17:30"
+   "titre": "La Hongrie sous l'ère Orbán et le scandale de corruption à Kisvárda",
+   "zone": "Hongrie",
+   "resume": "En Hongrie, la petite ville de Kisvárda est devenue le symbole des dérives financières du gouvernement de Viktor Orbán. On y trouve des structures luxueuses et totalement absurdes, comme des écuries sans chevaux ou une m",
+   "source": "Le Monde — International · 01/01 17:56"
   },
   {
    "emoji": "🕊️",
    "theme": "Politique & Diplomatie",
-   "titre": "Derniers vœux présidentiels d'Emmanuel Macron avant l'échéance de 2027",
-   "zone": "France",
-   "resume": "Emmanuel Macron a adressé ses derniers vœux de Nouvel An en tant que président de la République avant de céder sa place au printemps. Ce discours marque l'ouverture d'une année électorale cruciale pour le paysage politiq",
-   "source": "France 24 — Monde · 01/01 11:38"
+   "titre": "Cuba confirme la fabrication de drones défensifs dans des sites visés par Washington",
+   "zone": "Cuba / États-Unis",
+   "resume": "Le gouvernement cubain a admis que les bâtiments bombardés par les Américains à La Havane servaient à fabriquer des dizaines de petits drones militaires défensifs. Cette déclaration confirme l'implication des sites touch",
+   "source": "Le Monde — International · 01/01 16:53"
   },
   {
    "emoji": "🛡️",
    "theme": "Conflits & Sécurité",
-   "titre": "Frappes israéliennes meurtrières dans la bande de Gaza",
-   "zone": "Bande de Gaza / Israël",
-   "resume": "Des bombardements israéliens ont de nouveau frappé la bande de Gaza, faisant au moins 15 morts parmi la population civile. Malgré les appels au calme, la violence se poursuit sur le terrain, compliquant la situation déjà",
-   "source": "© Eyad BABA / AFP · 01/01 11:44"
+   "titre": "Frappes israélo-américaines massives et riposte iranienne",
+   "zone": "Iran / Israël / Moyen-Orient",
+   "resume": "L'armée américaine et Israël ont lancé de gigantesques bombardements en Iran, provoquant des dizaines de morts et touchant des sites nucléaires sensibles. En réponse, l'Iran a riposté en tirant des missiles sur Israël et",
+   "source": "© Vahid Bayat, SNN via Reuters · 02/01 00:30"
   },
   {
    "emoji": "🛡️",
    "theme": "Conflits & Sécurité",
-   "titre": "Blocages routiers à Beyrouth par le Hezbollah",
-   "zone": "Liban / Moyen-Orient",
-   "resume": "Au Liban, le Hezbollah bloque de grands axes de circulation à Beyrouth pour maintenir la pression sur le gouvernement. Ces blocages paralysent la capitale alors que le pays traverse une crise politique et financière prol",
-   "source": "France 24 — Moyen-Orient · 01/01 11:42"
-  },
-  {
-   "emoji": "🛡️",
-   "theme": "Conflits & Sécurité",
-   "titre": "Violations de la trêve du Nouvel An en Ukraine",
+   "titre": "Fin de la trêve du Nouvel An et accusations mutuelles en Ukraine",
    "zone": "Ukraine / Russie",
-   "resume": "La trêve décrétée pour les fêtes entre la Russie et l'Ukraine reste très fragile et est entachée par de nouveaux tirs de drones. Sur le plan militaire, le front est resté quasi immobile durant toute l'année 2026.",
-   "source": "Le Monde — International · 01/01 10:19"
+   "resume": "La courte pause militaire observée en Ukraine pour le Nouvel An est terminée. Les deux camps s'accusent mutuellement d'avoir rompu le cessez-le-feu à des milliers de reprises, et les combats reprennent de plus belle près",
+   "source": "France 24 — Monde · 02/01 09:59"
+  },
+  {
+   "emoji": "🛡️",
+   "theme": "Conflits & Sécurité",
+   "titre": "Risques mortels liés aux munitions non explosées dans le sud du Liban",
+   "zone": "Liban",
+   "resume": "Dans le sud du Liban, les bombes et munitions non exploseés laissées par les combats passés continuent de tuer et de blesser des civils malgré le cessez-le-feu. L'armée et des associations tentent tant bien que mal de sé",
+   "source": "Le Monde — International · 02/01 05:30"
   },
   {
    "emoji": "📈",
    "theme": "Économie & Énergie",
-   "titre": "Entrée en vigueur de l'embargo européen sur le GNL russe",
-   "zone": "Union européenne / Russie",
-   "resume": "L'Union européenne interdit désormais l'importation de gaz naturel liquéfié russe. L'objectif est d'assécher les revenus énergétiques de Moscou, mais cela oblige les pays européens à trouver rapidement d'autres fournisse",
-   "source": "Le Monde — International · 01/01 12:30"
-  },
-  {
-   "emoji": "📈",
-   "theme": "Économie & Énergie",
-   "titre": "Durcissement des barrières douanières américaines sur l'automobile",
-   "zone": "États-Unis / Chine / Canada",
-   "resume": "Les États-Unis renforcent leur protectionnisme en interdisant les voitures chinoises jusqu'en 2042 et en taxant davantage les véhicules canadiens. Cette décision suscite la colère de Pékin et d'Ottawa qui menacent de rip",
-   "source": "© Indranil Mukherjee, AFP · 01/01 05:44"
+   "titre": "Impacts économiques de la demande en IA sur les fabricants de smartphones",
+   "zone": "Europe / Chine",
+   "resume": "Les marques chinoises de téléphones mobiles perdent du terrain en Europe. En cause : le coût élevé des puces électroniques, dont les prix s'envolent à cause de la forte demande mondiale pour l'intelligence artificielle.",
+   "source": "Le Monde — International · 02/01 09:00"
   },
   {
    "emoji": "🎭",
    "theme": "Société",
-   "titre": "Entrée en vigueur de l'interdiction générationnelle du tabac au Royaume-Uni",
+   "titre": "Conséquences de la tempête Éric et privations d'électricité en France",
+   "zone": "France",
+   "resume": "La tempête Éric s'éloigne et l'alerte maximale rouge a été levée dans le Sud-Ouest, même si treize départements restent en vigilance orange. Des centaines de milliers de foyers n'ont toujours pas retrouvé le courant élec",
+   "source": "© Jeremias Gonzalez, AP · 02/01 08:19"
+  },
+  {
+   "emoji": "🎭",
+   "theme": "Société",
+   "titre": "Entrée en vigueur d'une législation pionnière contre le tabac au Royaume-Uni",
    "zone": "Royaume-Uni",
-   "resume": "Le Royaume-Uni interdit désormais définitivement la vente de cigarettes aux personnes nées dès 2009, y compris lorsqu'elles seront majeures. C'est une mesure inédite destinée à éradiquer progressivement la cigarette du p",
-   "source": "Le Monde — International · 01/01 12:26"
+   "resume": "Le Royaume-Uni applique une règle inédite en Europe : interdire définitivement l'achat de tabac aux jeunes nés après 2008. L'objectif gouvernemental est d'empêcher l'apparition de toute une génération de fumeurs.",
+   "source": "© Justin Tallis, AFP · 01/01 20:15"
   },
   {
    "emoji": "🎭",
    "theme": "Société",
-   "titre": "Hommage officiel aux victimes du drame de Crans-Montana",
-   "zone": "Suisse",
-   "resume": "La Suisse a rendu hommage aux victimes un an après l'incendie meurtrier du bar Le Constellation dans la station de Crans-Montana. Le président suisse a promis aux familles que la justice irait jusqu'au bout pour établir ",
-   "source": "France 24 — Monde · 01/01 10:39"
+   "titre": "Avalanches meurtrières dans le Cachemire indien",
+   "zone": "Inde / Cachemire",
+   "resume": "De gigantesques avalanches ont frappé des villages isolés du Cachemire indien à la suite de chutes de neige records. Le drame a fait plus de 70 morts, ce qui en fait le pire bilan de ce genre depuis deux décennies dans c",
+   "source": "Le Monde — International · 01/01 18:19"
   }
  ]
 }
